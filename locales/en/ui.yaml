@@ -1,0 +1,88 @@
+bookTitle: "Riichi Mahjong: A Family Guide"
+bookSubtitle: Learning Real Japanese Mahjong Together, Step by Step
+editionBadge: English Edition
+familyLine: "For {player2}, {player1}, and {player3}"
+tocTitle: Contents
+pagePrefix: p.
+stepLabel: Step {n}
+welcomeLabel: Welcome
+appendixLabel: Reference
+answerKeyTitle: "Riichi Mahjong: Answer Key"
+answerKeySubtitle: Complete solutions and explanations for every practice exercise in Steps 1–11.
+calloutLabels:
+  family_scene: Example Round
+  tip: Helpful Hint
+  poker_bridge: Card-Game Parallel
+  watch_out: Watch Out
+  rule_box: Official Rule
+trainingGameLabels:
+  heading: Training Game
+  players: Players
+  goal: Goal
+  setup: Setup
+  rules: How to Play
+  winCondition: How You Win
+puzzleLabels:
+  heading: Quick Exercises
+  answerKeyHeading: Answer Key
+  questionPrefix: Q
+  showAnswerHint: Check the separate Answer Key PDF when everyone is ready.
+  separateAnswerKeyNote: Answers and step-by-step explanations are in the separate **Answer Key** booklet so nobody sees them by accident.
+  answerLabel: Answer
+tileCaptions:
+  1m: 1 Man
+  2m: 2 Man
+  3m: 3 Man
+  4m: 4 Man
+  5m: 5 Man
+  0m: Red 5
+  6m: 6 Man
+  7m: 7 Man
+  8m: 8 Man
+  9m: 9 Man
+  1p: 1 Pin
+  2p: 2 Pin
+  3p: 3 Pin
+  4p: 4 Pin
+  5p: 5 Pin
+  0p: Red 5
+  6p: 6 Pin
+  7p: 7 Pin
+  8p: 8 Pin
+  9p: 9 Pin
+  1s: 1 Sou
+  2s: 2 Sou
+  3s: 3 Sou
+  4s: 4 Sou
+  5s: 5 Sou
+  0s: Red 5
+  6s: 6 Sou
+  7s: 7 Sou
+  8s: 8 Sou
+  9s: 9 Sou
+  1z: East
+  2z: South
+  3z: West
+  4z: North
+  5z: White
+  6z: Green
+  7z: Red
+drawnLabels:
+  win: Win
+  tsumo: Tsumo!
+  ron: Ron!
+  draw: Draw
+tenbouLabels:
+  title: Scoring Sticks (Tenbou)
+  values:
+    10000: "10,000 pts"
+    5000: "5,000 pts"
+    1000: "1,000 pts"
+    100: "100 pts"
+  nicknames:
+    10000: Large dotted stick
+    5000: Five dots
+    1000: One red dot (Riichi stick)
+    100: Eight small dots
+runningFooterLeft: "Riichi Mahjong: A Family Guide"
+runningFooterRight: Family Study Book

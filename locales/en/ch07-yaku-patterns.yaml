@@ -1,0 +1,64 @@
+title: "Winning Patterns (Yaku) & Avoiding the No-Yaku Trap"
+subtitle: Building on the two patterns you already know and adding four more everyday starter Yaku.
+intro: "You can now build real walls and finish 14-tile hands! Time to make the **[[Yaku]] (winning pattern)** rule official — and the best part is, you already learned the two most useful patterns back in Steps 2, 3, and 4!"
+
+golden_rule_heading: "The Golden Rule: At Least 1 [[Yaku]]"
+golden_rule_p1: "In full Riichi Mahjong, 4 [[Meld]]s + 1 Pair is only half the job — your hand must also contain **at least 1 [[Yaku]] (recognized winning pattern)**. Every [[Yaku]] earns **[[Han]] (scoring units)**, and hands can stack multiple [[Yaku]] together! From now on, keep our **Visual Cheat Sheet** right beside your seat."
+
+author_note_title: "Reassurance From the Author"
+author_note_body: "Don't try to memorize all twenty patterns on the Cheat Sheet! The co-author doesn't know half the Japanese Yaku names by heart and glances at the Cheat Sheet whenever she plays — and she still wins plenty of hands. Knowing just four or five everyday patterns below covers almost every game!"
+
+poker_yaku_title: "Card-Game Parallel: Like a Real Poker Hand"
+poker_yaku_body: "Think of 4 Melds + 1 Pair as holding 5 cards, and a **[[Yaku]]** as having an actual Poker hand like a Flush or Straight. Five mismatched cards don't win — and a 14-tile Mahjong hand with zero [[Yaku]] cannot win."
+
+already_know_heading: "Two Open-OK Patterns You Already Know — Plus Four New Ones!"
+already_know_p1: "You ALREADY know **All Simples (Tanyao · 1 Han · Open OK)** from Step 2 (only 2–8) and **Yakuhai (Value Honor Triplet · 1 Han · Open OK)** from Steps 3–4 (any Dragon, your Seat Wind, or the Round Wind)! Now add four more everyday patterns — notice whether each says **Open OK** or **Closed Only**:"
+
+pinfu_heading: "1. Pinfu — All Sequences (1 Han · Closed Only)"
+pinfu_p1: "Keep a **[[Closed Hand]] (zero called discards)** with **4 Sequences**, a **non-value Pair** (not a Dragon, not your Seat Wind, not Round Wind), and win on a **two-sided wait** (like `2-3s` waiting on `1s` or `4s`)."
+pinfu_title: "Pinfu Example (Closed Only · 1 Han)"
+pinfu_caption: "Closed hand, 4 Sequences, neutral `5-5m` pair, and winning `4s` on the two-sided `2-3s` wait."
+
+chiitoitsu_heading: "2. Chiitoitsu — Seven Pairs (2 Han · Closed Only)"
+chiitoitsu_p1: "A fun special shape that ignores the 4-meld rule! Collect **seven completely different Pairs** (14 tiles) in a closed hand — worth **2 Han** right away. (Four identical tiles do NOT count as two pairs.)"
+chiitoitsu_title: "Seven Pairs Example (Closed Only · 2 Han)"
+chiitoitsu_caption: "Seven distinct pairs (`11m`, `33m`, `55p`, `77p`, `22s`, `99s`, `66z`). Always Closed Only."
+
+honitsu_tsumo_heading: "3. Honitsu (Half Flush) & 4. Menzen Tsumo (Closed Self-Draw)"
+honitsu_tsumo_p1: "**Honitsu (Half Flush — 3 Han closed / 2 Han open):** Build your entire hand from just **one numbered suit** (say, only Circles) plus any Winds and Dragons! And anytime you keep a **[[Closed Hand]]** and draw your own winning tile by **[[Tsumo]]**, you automatically earn **Menzen Tsumo (1 Han · Closed Only)** — even with zero other patterns! *(In Step 9, declaring **[[Riichi]]** will add another easy 1 Han for closed hands.)*"
+honitsu_title: "Honitsu / Half Flush Example (3 Han Closed · 2 Han Open)"
+honitsu_caption: "Only Circles (`1-2-3p`, `5-5-5p`, `7-8-9p`) plus Honors (`East-East`, `Green-Green-Green`)."
+
+no_yaku_trap_title: "The #1 Beginner Trap: Opening Your Hand Without a [[Yaku]]"
+no_yaku_trap_p1: "Suppose {player1} calls [[Chii]] early on `3-4-5s`, opening his hand. Later he completes `1-2-3m`, `4-5-6p`, `6-7-8s`, and `4-4p`. He has 4 Melds + 1 Pair — **but ZERO [[Yaku]]!** `1m` ruined All Simples, opening his hand turned off Pinfu and Menzen Tsumo, and he has no Dragon or Wind triplet!"
+no_yaku_trap_p2: "**Golden habit:** Before calling [[Pon]] or [[Chii]], ask yourself: *\"Which Open-OK [[Yaku]] am I building?\"* (Usually **All Simples**, **Yakuhai**, or **Half Flush**.) If the answer is \"none yet,\" keep your hand closed!"
+
+puzzles_title: Quick Exercises — Step 7
+puzzles_intro: "Test your Yaku radar on these five 14-tile hands before playing."
+p1_prompt: "{player1} called [[Chii]] on `3-4-5s` and now wants to call [[Ron]] on `8s` with this hand. Can he win?"
+p1_answer: "No — zero Yaku (illegal win)!"
+p1_explanation: "His hand is open (no Pinfu or Menzen Tsumo), `1m` breaks All Simples, and he has no Dragon/Wind triplet or Half Flush."
+p2_prompt: "{grandma} called [[Pon]] on White Dragon (`5z`) and claims `5s` by [[Ron]]. Does she have a valid [[Yaku]]?"
+p2_answer: "Yes — **Yakuhai** (White Dragon Triplet, 1 Han)!"
+p2_explanation: "Any Dragon triplet is an Open-OK [[Yaku]] worth 1 Han."
+p3_prompt: "{player2} kept her hand closed and drew `3z` (West) by [[Tsumo]]. Which special [[Yaku]] did she complete, and how many [[Han]] is it worth?"
+p3_answer: "**Seven Pairs (Chiitoitsu, 2 Han) + Menzen Tsumo (1 Han) = 3 Han!**"
+p3_explanation: "Seven different closed pairs score 2 Han, plus 1 Han for winning closed by self-draw ([[Tsumo]])."
+p4_prompt: "{player4} called [[Pon]] on East Wind and completes this hand of ONLY Bamboo tiles plus East & Green Dragons (`2-3-4s`, `5-6-7s`, `8-8s`, `East-East-East`, `Green-Green-Green`). Which big Open-OK [[Yaku]] did he make?"
+p4_answer: "**Half Flush (Honitsu, 2 Han open)** + Green Dragon Yakuhai (1 Han) + East Wind (1 Han) = **4 Han**!"
+p4_explanation: "One numbered suit (Bamboo) plus Honors = Half Flush (2 Han when open), stacking with his Honor triplets!"
+p5_prompt: "{player3} called [[Chii]] on `3-4-5p` and wins by [[Ron]] on `6s` with `2-3-4m`, `4-5-6p`, `6-7-8s`, `6-6s`. Is this legal even though her hand is open?"
+p5_answer: "Yes — **All Simples (Tanyao, 1 Han · Open OK)**!"
+p5_explanation: "Every single tile is between `2` and `8`, and All Simples works open!"
+
+tg7_title: "Training Game 7: Yaku Hunters (4 Players)"
+tg7_subtitle: Full 13-tile walls and dice — now every winning hand needs at least 1 real Yaku!
+tg7_players: "4 players"
+tg7_goal: "Win full 14-tile hands with **at least 1 [[Yaku]]** and tally total **[[Han]]** on paper."
+tg7_setup_1: "Set up with the Square 4-Player Compass, 4 yellow-backed walls (`17 × 2`), 2 dice, and 13 tiles each (14 for East)."
+tg7_setup_2: "Keep the **Visual Cheat Sheet** open on the table so anyone can check Open-OK vs. Closed-Only patterns!"
+tg7_rule_1: "Play standard 13-tile turns with [[Pon]], [[Chii]], [[Tsumo]], and [[Ron]]."
+tg7_rule_2: "Before claiming [[Tsumo]] or [[Ron]], name at least one **[[Yaku]]** in your hand!"
+tg7_rule_3: "Write down the hand's total **[[Han]]** on a notepad (e.g., All Simples + Pinfu = 2 points; Half Flush = 3 points)."
+tg7_win_condition: "Play one full East Round (4 hands) — highest total [[Han]] wins!"
+tg7_example_caption: "Closed win: All Simples (1 Han) + Pinfu (1 Han) = **2 Han**!"

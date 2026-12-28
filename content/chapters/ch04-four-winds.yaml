@@ -1,0 +1,122 @@
+id: ch04-four-winds
+stepNumber: 4
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - type: heading
+    level: 2
+    textKey: winds_heading
+  - type: paragraph
+    textKey: winds_intro
+  - type: mnemonic_grid
+    titleKey: winds_grid_title
+    columns: 2
+    items:
+      - { tile: 1z, nameKey: w_east_name, readingKey: w_east_read, mnemonicKey: w_east_tip }
+      - { tile: 2z, nameKey: w_south_name, readingKey: w_south_read, mnemonicKey: w_south_tip }
+      - { tile: 3z, nameKey: w_west_name, readingKey: w_west_read, mnemonicKey: w_west_tip }
+      - { tile: 4z, nameKey: w_north_name, readingKey: w_north_read, mnemonicKey: w_north_tip }
+
+  - type: callout
+    variant: tip
+    titleKey: east_west_cosmology_title
+    bodyKeys:
+      - east_west_cosmology_p1
+      - east_west_cosmology_p2
+
+  - type: callout
+    variant: watch_out
+    titleKey: winds_ink_title
+    bodyKeys:
+      - winds_ink_body
+
+  - type: heading
+    level: 2
+    textKey: seat_wind_yaku_heading
+  - type: paragraph
+    textKey: seat_wind_yaku_p1
+  - type: hand_diagram
+    titleKey: wind_yaku_title
+    captionKey: wind_yaku_caption
+    dsl: 234p 678s 5p + ron(5p) | pon(1z,left)
+    tileWidth: 42
+    showCaptions: true
+
+  - type: puzzle_set
+    id: ch04-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch04-p1-east
+        promptKey: p1_prompt
+        tiles: [2z, 1z, 3z, 4z]
+        showCaptions: false
+        questionType: identify
+        choices:
+          - { label: A, tile: 2z }
+          - { label: B, tile: 1z }
+          - { label: C, tile: 3z }
+          - { label: D, tile: 4z }
+        acceptedAnswers: ["B"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch04-p2-north
+        promptKey: p2_prompt
+        tiles: [1z, 3z, 4z, 2z]
+        showCaptions: false
+        questionType: identify
+        choices:
+          - { label: A, tile: 1z }
+          - { label: B, tile: 3z }
+          - { label: C, tile: 4z }
+          - { label: D, tile: 2z }
+        acceptedAnswers: ["C"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch04-p3-seating
+        promptKey: p3_prompt
+        questionType: general
+        acceptedAnswers: ["north"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch04-p4-wind-yaku
+        promptKey: p4_prompt
+        handDsl: 345p 678s 2p + tsumo(2p) | pon(3z,across)
+        showCaptions: true
+        questionType: yaku
+        acceptedAnswers: ["yes"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch04-p5-wait-10
+        promptKey: p5_prompt
+        handDsl: 234p 567s 111z 8p
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 1z }
+          - { label: B, tile: 8p }
+          - { label: C, tile: 9p }
+          - { label: D, tile: 5s }
+        acceptedAnswers: ["B"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg04-four-winds
+    titleKey: tg4_title
+    subtitleKey: tg4_subtitle
+    playersKey: tg4_players
+    goalKey: tg4_goal
+    setupKeys:
+      - tg4_setup_1
+      - tg4_setup_2
+      - tg4_setup_3
+    rulesKeys:
+      - tg4_rule_1
+      - tg4_rule_2
+      - tg4_rule_3
+    winConditionKey: tg4_win_condition
+    exampleHandDsl: 234p 567s 9s + ron(9s) | pon(1z,right)
+    exampleCaptionKey: tg4_example_caption

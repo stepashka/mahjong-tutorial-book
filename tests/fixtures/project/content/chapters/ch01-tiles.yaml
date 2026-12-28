@@ -1,0 +1,60 @@
+id: ch01-tiles
+stepNumber: 1
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - { type: heading, level: 2, textKey: h.manzu }
+  - type: mnemonic_grid
+    titleKey: grid.title
+    columns: 3
+    items:
+      - { tile: 1z, nameKey: grid.east.name, readingKey: grid.east.reading, mnemonicKey: grid.east.hint }
+      - { tile: 5z, nameKey: grid.white.name, readingKey: grid.white.reading, mnemonicKey: grid.white.hint }
+      - { tile: 1s, nameKey: grid.bird.name, readingKey: grid.bird.reading, mnemonicKey: grid.bird.hint }
+  - type: tile_row
+    titleKey: row.title
+    captionKey: row.caption
+    items:
+      - { tile: 1m }
+      - { tile: 2m }
+      - { tile: 3m }
+      - { tile: 0m, highlighted: true, badgeKey: row.redBadge }
+  - type: hand_diagram
+    titleKey: hand.title
+    captionKey: hand.caption
+    dsl: "123m 456p 789s 11z 22z + tsumo(2z)"
+    showCaptions: false
+    brackets:
+      - { startIndex: 0, endIndex: 2, labelKey: hand.sequence }
+      - { startIndex: 9, endIndex: 10, labelKey: hand.pair }
+  - type: callout
+    variant: tip
+    titleKey: tip.title
+    bodyKeys: [tip.body]
+  - type: dead_wall_diagram
+    titleKey: wall.title
+    doraIndicator: 3p
+    labelsKey: wall.labels
+  - type: dora_cycle_diagram
+    captionKey: cycle.caption
+    labelsKey: cycle.labels
+  - type: training_game
+    id: tile-hunt
+    titleKey: game.title
+    subtitleKey: game.subtitle
+    playersKey: game.players
+    goalKey: game.goal
+    setupKeys: [game.setup1, game.setup2]
+    rulesKeys: [game.rule1, game.rule2]
+    winConditionKey: game.win
+    exampleHandDsl: "111z 234m"
+    exampleCaptionKey: game.example
+  - type: puzzle_set
+    id: first-look
+    titleKey: puzzles.title
+    introKey: puzzles.intro
+    puzzles:
+      - { id: q1, promptKey: puzzles.q1.prompt, tiles: [6z], questionType: identify, acceptedAnswers: [green dragon, 6z], answerKey: puzzles.q1.answer, explanationKey: puzzles.q1.why }
+      - { id: q2, promptKey: puzzles.q2.prompt, handDsl: "234m 567p 99s 345s 11z", showCaptions: false, questionType: valid_hand, answerKey: puzzles.q2.answer, explanationKey: puzzles.q2.why }

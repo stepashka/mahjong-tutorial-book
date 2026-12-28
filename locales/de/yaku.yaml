@@ -1,0 +1,121 @@
+tierTitles:
+  starter: "Alltags-Starter-Yaku (1 Han)"
+  mid: "Mittelklasse- & Kombi-Yaku (2–3 Han)"
+  big: "Große Farb- & Doppelhände (3–6 Han)"
+  yakuman: "Legendäre Yakuman (13-Han-Limithände)"
+tierIntros:
+  starter: "Lerne zuerst diese sechs – sie machen die allermeisten Gewinnhände am Tisch aus."
+  mid: "Lohnende Ziele, wenn deine Starthand schon Paare, Drillinge oder eine Hauptfarbe zeigt."
+  big: "Seltene, spektakuläre Hände, die schon ganz allein Mangan oder mehr einbringen."
+  yakuman: "Einmalige Traumhände für die höchste Auszahlung im gesamten Spiel."
+badges:
+  openOk: "Auch offen"
+  closedOnly: "Nur geschlossen"
+  hanLabel: "Han"
+  yakumanLabel: "Yakuman"
+  closedLabel: "Geschlossen"
+  openLabel: "Offen"
+  riichiLabel: "Riichi angesagt"
+  ippatsuLabel: "Ippatsu"
+  seatWindLabel: "Sitzwind"
+  roundWindLabel: "Rundenwind"
+  doraLabel: "Dora"
+  uraDoraLabel: "Ura-Dora"
+  tipLabel: "Tipp"
+entries:
+  riichi:
+    name: "Riichi (Fertig-Ansage)"
+    summary: "Sage „Riichi!“ an, wenn deiner komplett geschlossenen Hand nur noch ein Stein fehlt, und setze ein 1.000-Punkte-Stäbchen."
+    tip: "Deine Hand ist danach fest eingefroren, und ein Sieg schaltet geheime Ura-Dora frei."
+  menzen-tsumo:
+    name: "Verdeckter Selbstzug (Menzen Tsumo)"
+    summary: "Ziehe deinen Siegesstein selbst aus der Mauer (Tsumo) mit komplett geschlossener Hand (ohne offenes Pon oder Chii)."
+  tanyao:
+    name: "Nur Mittelsteine (Tanyao)"
+    summary: "Verwende ausschließlich Zahlensteine von 2 bis 8 – keine Einsen, keine Neunen, keine Winde und keine Drachen."
+    tip: "Funktioniert geschlossen und offen (Kuitan) und ist die schnellste Alltagshand."
+  pinfu:
+    name: "Reine Folgenhand (Pinfu)"
+    summary: "Geschlossene Hand mit 4 Folgen, einem neutralen Paar (kein Drache, nicht dein Sitz- oder der Rundenwind) und zweiseitigem Warten."
+    tip: "Kombiniert sich wunderbar mit Riichi und Tsumo."
+  yakuhai:
+    name: "Wertvoller Ehren-Drilling (Yakuhai)"
+    summary: "Ein Drilling (oder Vierling) aus beliebigen Drachen, deinem eigenen Sitzwind oder dem aktuellen Rundenwind."
+    tip: "Ein Pon auf einen Drachen oder deinen Wind sichert sofort ein gültiges Yaku!"
+  iipeikou:
+    name: "Reine Doppelfolge (Iipeikou)"
+    summary: "Zwei völlig identische Folgen in derselben Farbe (z. B. zweimal 2-3-4 Zeichen), nur mit geschlossener Hand."
+  chiitoitsu:
+    name: "Sieben Paare (Chiitoitsu)"
+    summary: "Sieben verschiedene Paare (14 Steine insgesamt) in geschlossener Hand – durchbricht die übliche 4-Figuren-Regel!"
+    tip: "Zählt immer genau 25 Fu; vier gleiche Steine zählen NICHT als zwei Paare."
+  toitoi:
+    name: "Nur Drillinge (Toitoi)"
+    summary: "Vier Drillinge (oder Vierlinge) und ein Paar, ganz ohne Folgen – offen oder geschlossen."
+  sanshoku-doujun:
+    name: "Gemischte Dreifachfolge (Sanshoku Doujun)"
+    summary: "Dieselbe dreistellige Zahlenfolge in allen drei Farben (z. B. 3-4-5m, 3-4-5p und 3-4-5s)."
+  ittsuu:
+    name: "Reine Straße 1 bis 9 (Ittsuu)"
+    summary: "Die drei Folgen 1-2-3, 4-5-6 und 7-8-9 allesamt in einer einzigen Zahlenfarbe."
+  chanta:
+    name: "Halbe Außenhand (Chanta)"
+    summary: "Jede einzelne Figur und das Paar enthält eine 1, eine 9 oder einen Ehrenstein – mit mindestens einer Folge und einem Ehrenstein."
+  sanankou:
+    name: "Drei verdeckte Drillinge"
+    summary: "Drei Drillinge komplett selbst gezogen (die 4. Figur darf offen sein; ein durch Ron geschlossener Drilling zählt nicht als verdeckt)."
+  sanshoku-doukou:
+    name: "Dreifacher Drilling"
+    summary: "Drei Drillinge derselben Zahl in allen drei Zahlenfarben (z. B. 2-2-2m, 2-2-2p, 2-2-2s)."
+  sankantsu:
+    name: "Drei Vierlinge (Kan)"
+    summary: "Drei Kans (vier gleiche Steine – offen oder verdeckt) in einer Hand ansagen."
+  honroutou:
+    name: "Nur Rand- & Ehrensteine"
+    summary: "Jeder Stein ist eine 1, eine 9, ein Wind oder ein Drache (kombiniert sich stets mit Nur Drillinge oder Sieben Paare)."
+  shousangen:
+    name: "Kleine drei Drachen (Shousangen)"
+    summary: "Zwei Drachen-Drillinge plus ein Paar des dritten Drachens (zählt 2 Han plus 2 Han für die beiden Yakuhai-Drillinge = 4 Han!)."
+  honitsu:
+    name: "Halbe Farbe (Honitsu)"
+    summary: "Alle Steine stammen aus einer einzigen Zahlenfarbe, kombiniert mit beliebigen Winden und Drachen."
+    tip: "Besonders stark im 3-Personen-Sanma, weil die Zeichen 2–8 bereits aus dem Spiel sind!"
+  junchan:
+    name: "Volle Außenhand (Junchan)"
+    summary: "Jede Figur und das Paar enthält eine 1 oder eine 9, ganz ohne Winde oder Drachen und mit mindestens einer Folge."
+  ryanpeikou:
+    name: "Zweifache reine Doppelfolge (Ryanpeikou)"
+    summary: "Zwei separate Paare identischer Folgen in geschlossener Hand (wird nicht mit Sieben Paaren addiert)."
+  chinitsu:
+    name: "Reine Farbe (Chinitsu)"
+    summary: "Alle 14 Steine stammen aus einer einzigen Zahlenfarbe, komplett ohne Winde oder Drachen."
+  kokushi-musou:
+    name: "Dreizehn Waisen (Kokushi Musou)"
+    summary: "Je ein Exemplar aller dreizehn Rand- und Ehrensteine (1er, 9er, Winde und Drachen) plus ein Doppeltes von einem dieser dreizehn."
+  suuankou:
+    name: "Vier verdeckte Drillinge (Suuankou)"
+    summary: "Vier Drillinge und ein Paar komplett geschlossen gebildet (wartest du auf zwei Paare, musst du per Tsumo gewinnen)."
+  daisangen:
+    name: "Große drei Drachen (Daisangen)"
+    summary: "Vollständige Drillinge (offen oder geschlossen) aller drei Drachen – Weiß, Grün und Rot."
+  chuuren-poutou:
+    name: "Neun Tore (Chuuren Poutou)"
+    summary: "Geschlossene Hand einer Farbe 1-1-1-2-3-4-5-6-7-8-9-9-9 plus ein beliebiger Stein derselben Farbe."
+  shousuushii:
+    name: "Kleine vier Winde (Shousuushii)"
+    summary: "Drillinge dreier verschiedener Winde plus ein Paar des vierten Windes."
+  daisuushii:
+    name: "Große vier Winde (Daisuushii)"
+    summary: "Vollständige Drillinge (oder Vierlinge) aller vier Winde – Ost, Süd, West und Nord."
+  tsuuiisou:
+    name: "Nur Ehrensteine (Tsuuiisou)"
+    summary: "Die gesamte Hand besteht ausschließlich aus Winden und Drachen (keine Zahlensteine)."
+  chinroutou:
+    name: "Nur Randsteine (Chinroutou)"
+    summary: "Die gesamte Hand besteht ausschließlich aus 1ern und 9ern (keine Mittel- oder Ehrensteine)."
+  ryuuiisou:
+    name: "Alles Grün (Ryuuiisou)"
+    summary: "Nur rein grüne Steine: 2, 3, 4, 6, 8 Bambus und Grüner Drache."
+  suukantsu:
+    name: "Vier Vierlinge (Suukantsu)"
+    summary: "Vier Kans (vier gleiche Steine) plus ein Paar."

@@ -1,0 +1,63 @@
+title: Знакомство с тайлами
+subtitle: Масти, козыри и красные пятёрки
+intro: "Разложите по одному тайлу каждого вида. {player1} сортирует масти, {player2} ищет козыри."
+h.manzu: Как читать тайлы
+grid.title: Карточки-подсказки
+grid.east.name: Восточный ветер
+grid.east.reading: 東 · тон
+grid.east.hint: Солнце встаёт на востоке; здесь сидит дилер.
+grid.white.name: Белый дракон
+grid.white.reading: 白 · хаку
+grid.white.hint: Пустая рамка. Ничего не нарисовано, но это дракон.
+grid.bird.name: Единица бамбука
+grid.bird.reading: 一索 · и-соу
+grid.bird.hint: Вместо одной палочки нарисована птица.
+row.title: Иероглифы 1–3 и красная пятёрка
+row.caption: Красная пятёрка — обычная 5 плюс одна бонусная дора.
+row.redBadge: Дора
+hand.title: Готовая рука
+hand.caption: Четыре сета и пара.
+hand.sequence: Ряд
+hand.pair: Пара
+tip.title: Сортируйте сразу
+tip.body: Держите каждую масть вместе, слева направо.
+wall.title: Мёртвая стена
+wall.labels:
+  deadWall: Мёртвая стена
+  doraIndicator: Индикатор доры
+  replacement: Добор после кана
+  liveWall: Живая стена
+  dora: Дора
+cycle.caption: Дора — тайл, следующий за индикатором.
+cycle.labels:
+  numbersTitle: Числа
+  windsTitle: Ветра
+  dragonsTitle: Драконы
+  indicator: Индикатор
+  dora: Дора
+  numbersWrap: после 9 идёт 1
+  east: В
+  south: Ю
+  west: З
+  north: С
+  white: Белый
+  green: Зелёный
+  red: Красный
+game.title: Охота за тайлами
+game.subtitle: Разминка для 2–4 игроков
+game.players: 2–4
+game.goal: Первым собрать одну тройку и один ряд.
+game.setup1: Перемешайте тайлы рубашкой вверх.
+game.setup2: Каждый берёт 7 тайлов.
+game.rule1: Взяли один — сбросили один.
+game.rule2: Называйте сброшенный тайл вслух.
+game.win: вы показываете тройку и ряд.
+game.example: Победная рука в охоте за тайлами.
+puzzles.title: Первый взгляд
+puzzles.intro: Ответы — вверх ногами внизу.
+puzzles.q1.prompt: Что это за тайл?
+puzzles.q1.answer: Зелёный дракон
+puzzles.q1.why: Зелёный знак — это Хацу.
+puzzles.q2.prompt: "{player4} ждёт один тайл. Какой?"
+puzzles.q2.answer: 9s или 1z
+puzzles.q2.why: Любая из пар может стать тройкой.

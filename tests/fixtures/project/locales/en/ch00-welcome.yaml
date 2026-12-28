@@ -1,0 +1,39 @@
+title: Welcome to the table
+subtitle: What is in the box and how this book works
+intro: "This book teaches Riichi Mahjong one step at a time, so {player2} and {player1} can play a real game with {grandma} by Step 4."
+p1: "Each chapter adds **one or two** new ideas. Try the *training game* at the end before moving on. Hands are written like `123m`."
+scene.title: Sunday afternoon
+scene.body: "{grandpa} opens the box and {player2} counts the dragons: four red, four green, four white."
+box.title: What's in the box
+box.suits.name: Three suits
+box.suits.count: 108 tiles
+box.suits.desc: Characters, circles and bamboo, numbered 1 to 9, four of each.
+box.honors.name: Honor tiles
+box.honors.count: 28 tiles
+box.honors.desc: Four winds and three dragons.
+box.dice.name: Dice
+box.dice.count: "2"
+box.dice.desc: Used to choose where the wall is broken.
+box.sticks.name: Scoring sticks
+box.sticks.count: 4 kinds
+box.sticks.desc: Points change hands as sticks, never as paper.
+box.marker.name: Round marker
+box.marker.count: "1"
+box.marker.desc: Shows who started as dealer.
+sticks.title: The four sticks
+sticks.caption: Each player starts with 25,000 points.
+sticks.labels:
+  value10000: "10,000"
+  value5000: "5,000"
+  value1000: "1,000"
+  value100: "100"
+  nickname1000: one red dot
+table.title: Tile counts
+table.headers: [Group, Kinds, Tiles]
+table.rows:
+  - [Suits, "27", "108"]
+  - [Honors, "7", "28"]
+steps:
+  - "**Read** one chapter together."
+  - "**Play** the training game."
+  - "**Check** the puzzles."

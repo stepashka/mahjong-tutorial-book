@@ -1,0 +1,37 @@
+id: riichi-wind-compass
+version: "1.0.0"
+languages:
+  - en
+  - ru
+  - fr
+  - de
+pages:
+  4p:
+    faceSeats: true
+    rotationTileWidth: 36
+    setupSteps:
+      - id: roll-dice
+        icon: dice
+      - id: pick-wall
+        icon: wall
+      - id: count-stacks
+        icon: count
+      - id: deal-dead-wall
+        icon: dead_wall
+  3p:
+    faceSeats: true
+    rotationTileWidth: 38
+    reminders:
+      - id: remove-manzu
+        icon: tiles
+        tiles:
+          - 2m
+          - 8m
+      - id: no-chii
+        icon: no_chii
+      - id: kita-north
+        icon: kita
+        tiles:
+          - 4z
+      - id: sanma-stacks
+        icon: tenbou

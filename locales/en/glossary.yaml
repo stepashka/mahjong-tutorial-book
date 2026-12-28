@@ -1,0 +1,217 @@
+entries:
+  - id: aka-dora
+    term: Aka-Dora (Red Five)
+    reading: 赤ドラ
+    shortMeaning: All-red 5 tile worth +1 bonus Han
+    definition: Extra all-red 5 tiles in our box (one per numbered suit). Keep them aside in Steps 1–9; from Step 10 onward, swap one normal 5 of each suit out for its Red Five for +1 bonus Han per copy (never counts as a Yaku by itself).
+    introducedStep: 10
+  - id: chii
+    term: Chii
+    reading: チー
+    shortMeaning: Call a discard from your LEFT player for a Sequence
+    definition: Taking the tile just discarded by the player on your immediate left to finish a 3-in-a-row Sequence. Placed in your right corner with the stolen tile sideways on the left. Opens your hand; not allowed in 3-player Sanma.
+    introducedStep: 2
+  - id: closed-hand
+    term: Closed Hand (Menzen)
+    reading: 門前
+    shortMeaning: Hand with no called open melds
+    definition: A hand built solely from your own draws (a Closed Kan keeps your hand closed). Needed for Riichi, Pinfu, Seven Pairs, and Menzen Tsumo.
+    introducedStep: 2
+  - id: dead-wall
+    term: Dead Wall (Wanpai)
+    reading: 王牌
+    shortMeaning: The 14 reserved tiles at the back of the wall
+    definition: Seven double-high stacks (14 tiles) kept separate from normal draws. Holds the Dora indicators, Ura-Dora beneath them, and 4 replacement tiles for Kan and Kita.
+    introducedStep: 6
+  - id: dora
+    term: Dora
+    reading: ドラ
+    shortMeaning: Bonus tile (+1 Han) indicated by the Dead Wall
+    definition: The tile immediately following the face-up Dora indicator on the Dead Wall (wrapping 9→1, N→E, Red→White). Adds +1 Han per copy in a winning hand, but never replaces a Yaku.
+    introducedStep: 10
+  - id: fu
+    term: Fu
+    reading: 符
+    shortMeaning: Minipoints used for exact 1–4 Han scoring
+    definition: Small structural points based on your melds, pair, and wait shape (usually 30 or 40 Fu, or 25 Fu for Seven Pairs). Combined with Han below Mangan.
+    introducedStep: 9
+  - id: furiten
+    term: Furiten
+    reading: 振聴
+    shortMeaning: Sacred discard rule — cannot win by Ron
+    definition: You cannot claim another player's discard for Ron if any of your winning tiles is already in your own discard pile (or you passed on an earlier winning tile). You can always still win by Tsumo.
+    introducedStep: 11
+  - id: genbutsu
+    term: Genbutsu
+    reading: 現物
+    shortMeaning: 100% safe tile against a Riichi player
+    definition: Any tile already sitting in a Riichi player's discard pile (or discarded after they declared Riichi). Because of Furiten, they can never call Ron on it.
+    introducedStep: 11
+  - id: han
+    term: Han
+    reading: 翻
+    shortMeaning: Main scoring unit (doubles hand value)
+    definition: Points earned from Yaku and bonus Dora. Each extra Han roughly doubles your hand's payout up to Mangan (5 Han) and beyond.
+    introducedStep: 7
+  - id: hanchan
+    term: Hanchan
+    reading: 半荘
+    shortMeaning: Standard East + South full match
+    definition: A complete match lasting through one full East Round and one full South Round (8 hands minimum in 4-player, 6 in 3-player, plus any dealer repeats).
+    introducedStep: 11
+  - id: honba
+    term: Honba
+    reading: 本場
+    shortMeaning: Repeat-hand counter (+300 points)
+    definition: A 100-point stick placed by the dealer whenever East repeats or a hand ends in a draw. Each Honba adds 300 points to the next winner's Ron (or 100 per paying player on Tsumo).
+    introducedStep: 11
+  - id: honors
+    term: Honors (Jihai)
+    reading: 字牌
+    shortMeaning: The 7 non-numbered tiles (4 Winds & 3 Dragons)
+    definition: Winds and Dragons have no numbers, so they can never form Sequences — only Pairs and Triplets.
+    introducedStep: 3
+  - id: ippatsu
+    term: Ippatsu
+    reading: 一発
+    shortMeaning: +1 Han for winning within one turn of Riichi
+    definition: A bonus 1-Han Yaku awarded when you declare Riichi and win before your very next draw, provided nobody calls Pon, Chii, Kan, or Kita in between.
+    introducedStep: 11
+  - id: kan
+    term: Kan
+    reading: カン
+    shortMeaning: Meld of four identical tiles
+    definition: Declaring all four copies of one tile (Closed, Open, or Added to an open Pon). Immediately draw a replacement tile from the Dead Wall and flip a new Kan-Dora indicator.
+    introducedStep: 11
+  - id: kita
+    term: Kita (North Peel)
+    reading: 抜きドラ
+    shortMeaning: Setting a North Wind aside for +1 Dora in Sanma
+    definition: In 3-player Sanma, set a North Wind face-up beside your hand on your turn for +1 bonus Dora and draw a replacement tile from the Dead Wall. Keeps your hand closed.
+    introducedStep: 10
+  - id: mangan
+    term: Mangan
+    reading: 満貫
+    shortMeaning: First major limit payout (8,000 / 12,000 pts)
+    definition: Reached at 5 Han (or 4 Han with 40+ Fu). Pays 8,000 points for a non-dealer and 12,000 for East dealer.
+    introducedStep: 9
+  - id: manzu
+    term: Manzu (Characters / Numbers)
+    reading: 萬子
+    shortMeaning: Numbered suit with kanji 1–9 above 萬
+    definition: One of the three numbered suits, marked by a black Chinese numeral on top (including formal banker's 伍 for 5) and the red symbol 萬 below.
+    introducedStep: 5
+  - id: meld
+    term: Meld
+    reading: 面子
+    shortMeaning: A completed group of 3 tiles (Sequence or Triplet)
+    definition: Either three consecutive numbers in the same suit (Sequence) or three identical tiles (Triplet). A standard full hand needs 4 Melds + 1 Pair.
+    introducedStep: 1
+  - id: open-hand
+    term: Open Hand
+    reading: 副露
+    shortMeaning: Hand with at least one called Pon, Chii, or Open Kan
+    definition: A hand where you have claimed another player's discard and placed the meld face-up in your right corner. Faster to finish, but locks out Closed-Only Yaku like Riichi and Pinfu.
+    introducedStep: 2
+  - id: pinzu
+    term: Pinzu (Circles)
+    reading: 筒子
+    shortMeaning: Numbered suit showing 1 to 9 circles
+    definition: One of the three numbered suits, read by counting the circular coins/dots from 1 through 9.
+    introducedStep: 1
+  - id: pon
+    term: Pon
+    reading: ポン
+    shortMeaning: Call ANY player's discard to complete a Triplet
+    definition: Claiming a freshly discarded tile from any player to finish a Triplet of three identical tiles. Placed in your right corner with one tile turned sideways pointing toward the discarder.
+    introducedStep: 3
+  - id: renchan
+    term: Renchan
+    reading: 連荘
+    shortMeaning: Dealer stays East for another hand
+    definition: Happens when the East dealer wins or finishes an Exhaustive Draw in Tenpai. East stays dealer and adds one Honba repeat stick.
+    introducedStep: 11
+  - id: riichi
+    term: Riichi
+    reading: 立直
+    shortMeaning: Closed-hand ready bet (+1 Han Yaku)
+    definition: Declaring that your closed hand is one tile from winning (Tenpai), turning your discard sideways, and placing a 1,000-point stick. Locks your hand, guarantees +1 Han, and unlocks Ura-Dora and Ippatsu.
+    introducedStep: 9
+  - id: ron
+    term: Ron
+    reading: ロン
+    shortMeaning: Win by claiming another player's discard
+    definition: Calling "Ron!" when someone else discards the exact final tile that completes your winning hand. That player pays the full point value.
+    introducedStep: 1
+  - id: ryuukyoku
+    term: Ryuukyoku (Exhaustive Draw)
+    reading: 流局
+    shortMeaning: Round ends when the live wall runs out
+    definition: When the last playable tile is drawn and nobody wins, players reveal whether they are in Tenpai; non-Tenpai players pay a small shared penalty to Tenpai players.
+    introducedStep: 11
+  - id: sanma
+    term: Sanma
+    reading: 三麻
+    shortMeaning: Official 3-player Japanese Riichi Mahjong
+    definition: Fast 3-player variant played with 108 tiles (2m–8m removed, 3 walls × 18 stacks), Triangle Compass, no North seat, no Chii calls, 35,000 starting points, and Kita North peels.
+    introducedStep: 8
+  - id: simples
+    term: Simples (Chunchanpai)
+    reading: 中張牌
+    shortMeaning: Middle numbered tiles from 2 through 8
+    definition: All numbered tiles from 2 to 8 in Circles, Bamboo, and Characters — excluding Terminals (1s and 9s) and Honors (Winds and Dragons). Needed for Tanyao (All Simples).
+    introducedStep: 2
+  - id: souzu
+    term: Souzu (Bamboo)
+    reading: 索子
+    shortMeaning: Numbered suit showing a Peacock (1) and 2–9 bamboo sticks
+    definition: One of the three numbered suits. Count the bamboo sticks for 2–9; the 1 of Bamboo shows a proud little Peacock.
+    introducedStep: 1
+  - id: tenbou
+    term: Tenbou
+    reading: 点棒
+    shortMeaning: Dotted scoring sticks (10,000 / 5,000 / 1,000 / 100)
+    definition: Slender ivory-colored sticks used like chips to track points, place 1,000-point Riichi bets, and mark 100-point Honba repeats.
+    introducedStep: 9
+  - id: tenpai
+    term: Tenpai
+    reading: 聴牌
+    shortMeaning: Ready hand — one tile away from winning
+    definition: Your hand is completely shaped except for a single final tile. Any tile that completes your hand is called your wait.
+    introducedStep: 1
+  - id: terminals
+    term: Terminals (Routouhai)
+    reading: 老頭牌
+    shortMeaning: The edge 1s and 9s of the three numbered suits
+    definition: The 1 and 9 tiles of Circles, Bamboo, and Characters. Unlike Simples (2–8), Terminals sit at the ends of each suit and cannot form a sequence across the edge.
+    introducedStep: 2
+  - id: tonpuusen
+    term: Tonpuusen (East-Only Game)
+    reading: 東風戦
+    shortMeaning: Short half-match lasting one East Round
+    definition: A brisk match where each player gets one turn as East dealer (4 hands in 4-player, 3 in 3-player, plus repeats).
+    introducedStep: 9
+  - id: tsumo
+    term: Tsumo
+    reading: ツモ
+    shortMeaning: Win by drawing your own final tile
+    definition: Calling "Tsumo!" when the tile you draw from the wall completes your winning hand. Every other player shares the payout.
+    introducedStep: 1
+  - id: ura-dora
+    term: Ura-Dora
+    reading: 裏ドラ
+    shortMeaning: Secret bonus Dora underneath the indicator for Riichi wins
+    definition: Whenever you win after declaring Riichi, flip the tile directly underneath the Dora indicator on the Dead Wall for a surprise extra Dora bonus.
+    introducedStep: 11
+  - id: yaku
+    term: Yaku
+    reading: 役
+    shortMeaning: Required winning hand pattern
+    definition: A recognized pattern or condition (such as Tanyao All Simples, Yakuhai Dragon/Wind Triplet, or Riichi) required to win any full Riichi hand.
+    introducedStep: 2
+  - id: yonma
+    term: Yonma
+    reading: 四麻
+    shortMeaning: Standard 4-player Riichi Mahjong
+    definition: Classic 4-player Japanese Mahjong played with all 136 tiles (4 walls × 17 stacks), Square Compass, four seats (East, South, West, North), and 25,000 starting points.
+    introducedStep: 6

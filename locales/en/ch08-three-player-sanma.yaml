@@ -1,0 +1,57 @@
+title: "Playing With Three People — Sanma (108 Tiles)"
+subtitle: Official 3-player Japanese Riichi Mahjong using our Equilateral Triangle Wind Compass and 3 walls of 18 stacks.
+intro: "What if only three people want to play — say {player2}, {player1}, and {grandpa} after lunch? Japan has a beloved official 3-player game called **[[Sanma]] (3-player Riichi Mahjong)**, and it is brisk, punchy, and full of big hands!"
+
+why_sanma_heading: "Why [[Sanma]] (3-Player Mahjong) Feels So Lively"
+why_sanma_p1: "With 28 fewer tiles in the wall, pairs, triplets, and big Half Flush hands come together fast! Almost every rule stays identical — there are just three clean adjustments."
+
+remove_tiles_heading: "Rule 1 — Remove Characters 2 through 8 (108 Tiles Left)"
+remove_tiles_p1: "Before mixing, take out all four copies of **2, 3, 4, 5, 6, 7, and 8 of Characters (`2m–8m`)** — 28 tiles in total — and put them back in the box. **Keep 1 of Characters (`1m`) and 9 of Characters (`9m`)!** That leaves **108 tiles** (27 kinds × 4 copies)."
+removed_row_title: "Characters in [[Sanma]]: Keep 1 Man & 9 Man, Box 2–8 Man"
+removed_row_caption: "Dimmed middle Characters (`2m–8m`) stay in the box during 3-player games; `1m` and `9m` stay in play."
+
+triangle_compass_heading: "Rule 2 — The Triangle Wind Compass & 3 Walls of 18 Stacks"
+triangle_compass_p1: "Flip the **Tabletop Wind Compass** over to Page 2: the **Equilateral Triangle 3-Player Compass**! Place it in the center so each player directly faces one flat edge of the triangle."
+sanma_rules_list:
+  - "**Three seats only (no North seat):** Players sit as **East (dealer)**, **South (right of East)**, and **West (left of East)**. Play and dealer rotation still go **counter-clockwise** around the three sides."
+  - "**Wall size — 3 walls × 18 stacks:** Each player builds a yellow-backed wall **18 tiles wide and 2 tiles tall** (`36 × 3 = 108 tiles`)."
+  - "**3-seat dice wall break:** Count counter-clockwise around the 3 seats starting with East = 1 (`4, 7, 10` = East; `2, 5, 8, 11` = South; `3, 6, 9, 12` = West) — printed right on each edge of the Triangle Compass!"
+  - "**Discards along your triangle edge:** Lay neat 6-tile discard rows straight along the side of the triangle facing you."
+  - "**Deal & Dead Wall:** Leave the same **7-stack (14-tile) [[Dead Wall]]** to the right of the break and deal 13 tiles each (14 for East)."
+
+no_chii_title: "Rule 3 — No [[Chii]] Calls in [[Sanma]]!"
+no_chii_body: "Calling **[[Chii]] (sequence from left)** is **not allowed** in 3-player [[Sanma]]. You may still call **[[Pon]] (triplet from either opponent)** and **[[Ron]] (winning discard)** anytime — and of course you can still draw Sequences naturally!"
+
+sanma_hand_title: A Classic [[Sanma]] Half Flush Hand
+sanma_hand_caption: "With `2m–8m` removed, one-suit Circle or Bamboo Half Flushes (`2-3-4p`, `5-6-7p`, `8-8-8p`, `Green-Green`, `East-East`) happen much more often!"
+
+puzzles_title: Quick Exercises — Step 8
+puzzles_intro: "Check the three [[Sanma]] adjustments before shuffling 108 tiles."
+p1_prompt: "In 3-player [[Sanma]], {player3} is East dealer and rolls **3 + 5 = 8** on the two dice. Whose wall opens?"
+p1_answer: "South's wall (on East's right), 8 stacks from the right."
+p1_explanation: "Counting around 3 seats (East = 1, South = 2, West = 3): 1 E, 2 S, 3 W, 4 E, 5 S, 6 W, 7 E, **8 South**!"
+p2_prompt: "On the next hand, {grandpa} is East dealer in [[Sanma]] and rolls **4 + 5 = 9**. Whose wall opens?"
+p2_answer: "West's wall (on East's left), 9 stacks from the right."
+p2_explanation: "West's dice numbers on the Triangle Compass are **3, 6, 9, and 12**."
+p3_prompt: "{player1} holds these 13 tiles in 3-player [[Sanma]]. The player on his left discards `5p`. Can {player1} call **[[Chii]]** to finish `3-4-5p`?"
+p3_answer: "No — [[Chii]] is never allowed in 3-player [[Sanma]]!"
+p3_explanation: "You can only build sequences by drawing in [[Sanma]]. (If `5p` completed his **winning** 14th tile, he *could* call [[Ron]]!)"
+p4_prompt: "Which of these Character tiles stay **in the game** for 3-player [[Sanma]]?"
+p4_answer: "**A (`1m`)** and **C (`9m`)** stay in; **B (`4m`)** goes back in the box."
+p4_explanation: "Only `2m–8m` are removed — `1m` and `9m` always stay in the 108-tile set."
+p5_prompt: "How many double-high stacks does each player build for their wall in 3-player [[Sanma]] (compared to 4-player [[Yonma]])?"
+p5_answer: "**18 stacks** per wall in 3-player [[Sanma]] (versus **17 stacks** per wall in 4-player [[Yonma]])."
+p5_explanation: "`18 stacks × 2 high × 3 players = 108 tiles` (versus `17 × 2 × 4 = 136 tiles`)."
+
+tg8_title: "Training Game 8: Three at the Table ([[Sanma]])"
+tg8_subtitle: Fast 3-player Riichi hands with 108 tiles, the Triangle Compass, and Yaku!
+tg8_players: "3 players"
+tg8_goal: "Complete full 14-tile hands with **at least 1 [[Yaku]]** using [[Sanma]] rules."
+tg8_setup_1: "Put `2m–8m` (28 tiles) in the box, leaving **108 tiles**. Center the **Triangle 3-Player Compass**."
+tg8_setup_2: "Mix, flip yellow backs up, and build **three 18-stack walls** (36 tiles each) facing the three edges."
+tg8_setup_3: "East rolls 2 dice, opens the chosen wall, marks the 7-stack [[Dead Wall]], and deals 13 tiles each (14 for East)."
+tg8_rule_1: "Play counter-clockwise around the triangle, laying neat 6-tile discard rows along your triangle edge."
+tg8_rule_2: "Call **[[Pon]]** and **[[Ron]]**, but **never [[Chii]]**."
+tg8_rule_3: "Every winning hand needs at least **1 [[Yaku]]** — keep the Cheat Sheet open and tally total [[Han]]!"
+tg8_win_condition: "Play one full 3-hand East Round so everyone takes a turn as East dealer."
+tg8_example_caption: "Strong [[Sanma]] hand: `1-1-1m` + `3-4-5p` + `7-8-9p` + Green Dragon Triplet (Yakuhai) + Pair `9-9s` by [[Tsumo]] (2 Han!)."

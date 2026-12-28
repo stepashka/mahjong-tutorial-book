@@ -1,0 +1,93 @@
+docTitle: Tabletop Wind Compass & Dice Guide
+docSubtitle: Place in the center of the table and line up discards along your edge.
+windNames:
+  east: East
+  south: South
+  west: West
+  north: North
+dealerBadge: East
+fourPlayer:
+  headerTitle: 4-Player Square Wind Compass (Yonma)
+  headerBadge: 4 Players · 136 Tiles · 4 Walls × 17 Stacks
+  headerSubtitle: Point East toward the current dealer. Each wall is 17 stacks wide (2 tiles tall), and each edge faces its player for neat 6-tile discard rows.
+  compass:
+    centerTitle: "4-PLAYER\nWIND COMPASS"
+    centerSubtitle: Counter-clockwise · 4 walls × 17 stacks
+    cutoutSubtitle: Turns, dice count & dealer all go counter-clockwise
+    diceHint: 2-Dice Wall Break (East = 1)
+    startBadge: start
+    discardEdgeHint: "Place discards in rows of 6 along this edge"
+    seats:
+      east:
+        name: EAST
+        role: Dealer (Self)
+        positionHint: Start count · rolls 5, 9
+      south:
+        name: SOUTH
+        role: Right of East
+        positionHint: Next turn · rolls 2, 6, 10
+      west:
+        name: WEST
+        role: Across from East
+        positionHint: Opposite · rolls 3, 7, 11
+      north:
+        name: NORTH
+        role: Left of East
+        positionHint: Before East · rolls 4, 8, 12
+  setupStripTitle: Four Steps to Break the Wall & Deal (4 Walls × 17 Stacks)
+  setupSteps:
+    - number: "1"
+      title: Roll 2 Dice
+      detail: East rolls both dice and adds the two numbers (total 2–12).
+    - number: "2"
+      title: Pick That Wall
+      detail: Find the dice total on the square compass to see which 17-stack wall opens.
+    - number: "3"
+      title: Count From Right
+      detail: On that wall, count that many stacks from the right end and split there.
+    - number: "4"
+      title: Deal & Dead Wall
+      detail: Leave 7 stacks (14 tiles) to the right as the Dead Wall. Deal 13 tiles each (14 to East).
+  rotationTitle: Who Becomes East Next?
+  rotationCaption: When someone else wins the hand, East (Dealer) passes one step counter-clockwise to the player on East's right.
+
+threePlayer:
+  headerTitle: 3-Player Triangle Wind Compass (Sanma)
+  headerBadge: 3 Players · 108 Tiles · 3 Walls × 18 Stacks
+  headerSubtitle: Each player builds an 18-stack wall (2 tiles tall) and faces one flat side of the triangle to line discards along it.
+  compass:
+    centerTitle: "3-PLAYER\nSANMA COMPASS"
+    centerSubtitle: Counter-clockwise · 3 walls × 18 stacks
+    cutoutSubtitle: Turns, dice count & dealer all go counter-clockwise
+    diceHint: 2-Dice Wall Break (3 seats, East = 1)
+    startBadge: start
+    discardEdgeHint: "Place discards in rows of 6 along this edge"
+    seats:
+      east:
+        name: EAST
+        role: Dealer (Self)
+        positionHint: Start count · rolls 4, 7, 10
+      south:
+        name: SOUTH
+        role: Right of East
+        positionHint: Next turn · rolls 2, 5, 8, 11
+      west:
+        name: WEST
+        role: Left of East
+        positionHint: Before East · rolls 3, 6, 9, 12
+  remindersTitle: Four Sanma Rules to Remember (3 Walls × 18 Stacks)
+  reminders:
+    - badge: 108 Tiles
+      title: Remove 2–8 Characters
+      detail: Take out 2m–8m before mixing; build 3 walls of 18 stacks each. Keep 1m and 9m!
+    - badge: No Chii
+      title: Pon & Kan Only
+      detail: You may call Pon or Kan from discards, but you cannot call Chii for sequences.
+    - badge: Bonus Dora
+      title: Kita (North Peel)
+      detail: From Step 10 onward, set a North Wind aside face-up for +1 Dora and draw a replacement tile.
+    - badge: 35,000 pts
+      title: Higher Starting Stack
+      detail: From Step 9 onward, each player starts with 35,000 points instead of 25,000.
+  rotationTitle: Sanma Dealer Rotation
+  rotationCaption: After a non-dealer win, East passes counter-clockwise around the three sides (East → South → West → East).

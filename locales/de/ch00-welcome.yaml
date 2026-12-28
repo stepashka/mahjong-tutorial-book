@@ -1,0 +1,56 @@
+title: "Willkommen bei Riichi Mahjong"
+subtitle: "Was dieses Spiel ausmacht, wie eine Runde abläuft und wie wir echtes japanisches Mahjong Schritt für Schritt lernen."
+intro: "Mahjong zählt zu den großartigsten Gesellschaftsspielen der Welt – teils Musterbau, teils Spurenlesen auf dem Tisch, teils pure Spannung. Dieses Handbuch für Freunde und Familie führt in elf kurzen, gut verdaulichen Schritten in die echte japanische Variante ein: **Riichi Mahjong**."
+
+dedication_title: "Eine kleine Nachricht"
+dedication_p1: "Geschrieben für **{player2}**, **{player1}**, **{player3}**, **{player4}**, **{grandma}** und **{grandpa}** mit Hilfe der KI-Assistenten **Claude** und **Gemini**."
+dedication_p2: "Eine kleine Ermutigung vorweg: Man muss die Punkte nicht auswendig kennen, nicht alle japanischen Musternamen beherrschen und nicht die Bonusregeln aus dem letzten Kapitel anwenden, um spannende, freudvolle Partien zu spielen! Niemand muss das ganze Buch auswendig lernen, um loszulegen."
+
+big_picture_heading: "Das große Ganze – So funktioniert Mahjong"
+big_picture_p1: "Drei oder vier Personen sitzen um einen Tisch, jede mit einer verdeckten Reihe gravierter Spielsteine vor sich. (Unsere Übungsschritte in diesem Buch funktionieren übrigens auch wunderbar zu zweit bis zu viert, sodass ihr jederzeit üben könnt!) Ein vollständiges Mahjong-Set besteht aus **drei Zahlenfarben** sowie besonderen **Drachen-** und **Windsteinen**."
+big_picture_p2: "In deinem Zug ziehst du einen Stein aus der Mitte, ordnest deine Hand zu sauberen Dreiergruppen plus einem Paar und wirfst einen Stein offen ab. Weil Züge und Würfelzählung immer **gegen den Uhrzeigersinn** laufen und der Startplatz nach den Händen weiterwandert, fragen sich Einsteiger oft *„Wer ist jetzt dran?“* oder *„Wessen Mauer öffnen wir?“* – genau dafür liegt unser ausdruckbarer **Windkompass** mitten auf dem Tisch und zeigt alles auf einen Blick!"
+
+world_of_mahjong_heading: "Mahjong rund um die Welt"
+world_of_mahjong_p1: "Echtes Mahjong ist **nicht** das allein gespielte Stein-Paar-Solitär auf Handys oder Computern. Es ist ein geselliges Tischspiel – im Geist eher mit Rommé oder Poker verwandt, nur eben mit griffigen Spielsteinen statt Karten."
+world_of_mahjong_p2: "Im 19. Jahrhundert in China entstanden, breitete sich Mahjong über ganz Asien aus und begeistert heute Clubs sowie Spieleabende in ganz Europa und Amerika. Heute gibt es vier Hauptstile:"
+mahjong_styles_list:
+  - "**Chinesisches Klassisches & Turnier-Mahjong (MCR):** Die historischen Wurzeln und die moderne internationale Variante mit 81 Handmustern."
+  - "**Hongkong- (Kantonesisches) Mahjong:** Schnell, gesellig und beliebt in großer Runde."
+  - "**Amerikanisches Mahjong:** Gespielt mit Steinbänken, Jokern und einer jährlich wechselnden offiziellen Musterkarte."
+  - "**Japanisches Riichi Mahjong:** Weltweit berühmt für klare Strategie, kluge Verteidigung und nervenkitzelnde Fertig-Ansagen – genau die Variante in unserer Box."
+
+how_book_works_heading: "Wie dieses Handbuch funktioniert"
+how_book_works_p1: "Statt alle 136 Steine und jede Regel auf einmal auf den Tisch zu kippen, fügen wir jedes Mal nur ein kleines Puzzleteil hinzu:"
+book_structure_list:
+  - "**Die Steine wachsen Schritt für Schritt mit:** Schritt 1 startet mit nur **zwei leichten Farben (72 Steine)** und 4-Stein-Händen, sodass Runden in wenigen Minuten gelingen. Drachen kommen in Schritt 3, Winde in Schritt 4 und die letzte Zahlenfarbe in Schritt 5 dazu."
+  - "**Anschauen → Üben → Spielen:** Jeder Schritt beginnt mit klaren Bildbeispielen, bietet 5–6 kurze Übungen und schließt mit einer direkt spielbaren Trainingspartie ab."
+  - "**Markierte Fachbegriffe:** Offizielle japanische Begriffe erscheinen mit gepunkteter Unterstreichung – wie [[Tsumo]] –, werden sofort beim ersten Auftauchen erklärt und stehen alphabetisch im Glossar des Spickzettels."
+
+companions_heading: "Drei ausdruckbare Begleiter inklusive"
+companions_list:
+  - "**Quadratischer & Dreieckiger Windkompass (2 Seiten):** Legt Seite 1 (Quadrat, 4 Personen) oder Seite 2 (Dreieck, 3 Personen) direkt in die Tischmitte. Jede Kante zeigt zur jeweiligen Person, sodass alle ihre Würfelzahlen richtig herum lesen und ihre Abwürfe ordentlich an ihrer Seite aufreihen können."
+  - "**Spickzettel & Nachschlagewerk:** Unser kompakter Tischbegleiter mit großen einspaltigen Yaku-Handdiagrammen, Stein- & Zeichen-Entschlüsseler, Auszahlungstabellen für 4 und 3 Personen, optionaler Fu-Werkstatt und komplettem A–Z-Glossar."
+  - "**Separates Lösungsheft:** Hält alle Übungslösungen und Erklärungen in einer eigenen Datei bereit, damit niemand aus Versehen vorher spickt."
+
+roadmap_heading: "Die elf übersichtlichen Schritte"
+roadmap_intro: "Geht ganz in eurem eigenen Tempo vor – ihr könnt problemlos zwei oder drei Schritte an einem Nachmittag schaffen oder eine Lieblings-Trainingspartie so oft wiederholen, wie ihr Lust habt."
+roadmap_table_title: "Schritt-für-Schritt-Überblick"
+roadmap_headers:
+  - "Schritt"
+  - "Verwendete Steine"
+  - "Neue Idee & Trainingspartie"
+roadmap_rows:
+  - ["Schritt 1", "72 Steine (Kreise & Bambus)", "Box öffnen, erste Gruppen bauen, Warten erkennen und Gewinnhände rufen („Tsumo!“ & „Ron!“) → **4 + 1 Mini-Mahjong**"]
+  - ["Schritt 2", "72 Steine (Kreise & Bambus)", "Fremden Abwurf für eine Folge rufen (Chii) und das erste Mittelstein-Muster ausprobieren → **7 + 1 mit Chii**"]
+  - ["Schritt 3", "84 Steine (+ 3 Drachen)", "Die drei Drachen kennenlernen und von jedem einen Abwurf für einen Drilling rufen (Pon) → **Drachenjagd 7 + 1**"]
+  - ["Schritt 4", "100 Steine (+ 4 Winde)", "Die vier Winde, Sitzordnung am Tisch und warum Ost & West vertauscht wirken → **Vier Winde 10 + 1**"]
+  - ["Schritt 5", "136 Steine (+ Zeichen 1–9)", "Die letzte Farbe mit chinesischen Zahlzeichen 1–9 dazunehmen und mit allen 136 Steinen spielen → **Vollset 10 + 1**"]
+  - ["Schritt 6", "136 Steine (Vollset)", "Steine mischen, gemeinsam Mauern bauen, mit 2 Würfeln austeilen und volle 13-Stein-Hände spielen → **13-Stein-Warmup**"]
+  - ["Schritt 7", "136 Steine", "Echte Gewinnmuster (Yaku) bauen und nicht ohne Yaku steckenbleiben → **Yaku-Jäger**"]
+  - ["Schritt 8", "108 Steine (2m–8m raus)", "Flotte 3-Personen-Partien mit dem Dreieckskompass spielen (Sanma) → **Zu dritt am Tisch**"]
+  - ["Schritt 9", "136 oder 108 Steine", "„Riichi!“ ansagen, Punktestäbchen auspacken und echte Punkte auszahlen → **Erste Ost-Runde**"]
+  - ["Schritt 10", "136 oder 108 Steine", "Bonus-Dora freischalten, die roten Fünfer eintauschen und im 3er-Spiel Nordwinde ablegen → **Dora-Jagd**"]
+  - ["Schritt 11", "136 oder 108 Steine", "Geheime Bonussteine, Vierlinge, Unentschieden und sichere Verteidigung → **Vollständige Partie**"]
+
+pacing_tip_title: "Bereit, die Box zu öffnen?"
+pacing_tip_body: "Blättert direkt zu **Schritt 1** – holt nur Kreise und Bambus (72 Steine) heraus, lasst alles andere ordentlich in der Box, und schon in wenigen Minuten spielt ihr eure ersten echten 4-Stein-Hände!"

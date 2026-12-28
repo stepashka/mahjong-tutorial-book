@@ -1,0 +1,44 @@
+name: Build PDFs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Create example names files
+      run: |
+        for lang in en ru de fr; do
+          if [ ! -f "locales/$lang/names.yaml" ]; then
+            cp "locales/$lang/names.yaml.example" "locales/$lang/names.yaml"
+          fi
+        done
+    
+    - name: Run tests
+      run: npm test
+      
+    - name: Build PDFs
+      run: npm run build
+      
+    - name: Upload artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: pdfs
+        path: dist/*.pdf
+        retention-days: 30

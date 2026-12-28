@@ -1,0 +1,97 @@
+title: "\"Riichi!\" & Scoring Sticks (Tenbou)"
+subtitle: Unpacking the scoring sticks and rectangular East/South marker, declaring Riichi, and paying real points!
+intro: "Time to open the stick tray we kept tucked away since Step 1! Now you unpack the **[[Tenbou]] (scoring sticks)** and the **rectangular East / South marker**, learn the signature **\"[[Riichi]]!\"** declaration, and start paying real points."
+
+tenbou_heading: "Unpacking the Scoring Sticks ([[Tenbou]])"
+tenbou_p1: "The slender dotted sticks in our case are called **[[Tenbou]] (scoring sticks)** — they work like table chips so nobody needs a pen during play. Keep the **rectangular two-sided East / South marker** beside the starting East player showing **East**."
+tenbou_diagram_title: The Four Scoring Sticks (Tenbou)
+tenbou_diagram_caption: "Quick visual check: 100 has 8 tiny dots, 1,000 has one bright red dot (used for Riichi!), 5,000 has five dots, and 10,000 has a bold center mark."
+
+starting_stacks_title: Starting Stacks per Player
+starting_stacks_headers:
+  - Game Mode
+  - Starting Total
+  - Recommended Sticks per Player
+starting_stacks_rows:
+  - ["4-Player (Yonma)", "25,000 pts", "1 × 10,000 · 2 × 5,000 · 4 × 1,000 · 10 × 100"]
+  - ["3-Player (Sanma)", "35,000 pts", "2 × 10,000 · 2 × 5,000 · 4 × 1,000 · 10 × 100"]
+
+riichi_heading: "Declaring \"[[Riichi]]!\" (+1 Han Yaku)"
+riichi_p1: "Whenever you reach **[[Tenpai]] (one tile away)** with a completely **[[Closed Hand]] (no called [[Pon]] or [[Chii]])** and still have at least 1,000 points, you may declare **[[Riichi]] (ready bet)** on your turn!"
+riichi_steps:
+  - "**Say \"[[Riichi]]!\" aloud** clearly so everyone hears."
+  - "**Turn your discard sideways** (90 degrees) in your discard row to mark the turn you declared."
+  - "**Place one 1,000-point red-dot stick** in front of your discards (or into the Riichi slot on our 3D-printed compass base!). Whoever wins the hand collects all 1,000-point sticks on the table."
+  - "**Your hand is now locked:** You cannot swap tiles inside your hand. Each turn you draw 1 tile — if it wins, call **\"[[Tsumo]]!\"**; if not, immediately discard the tile you just drew!"
+  - "**Reward:** Calling [[Riichi]] guarantees a **1-Han [[Yaku]]** right away (so even a hand with zero other patterns can win!), and in Step 11 it will unlock surprise bonus tiles too."
+
+riichi_hand_title: "A Clean [[Riichi]] Hand"
+riichi_hand_caption: "Closed hand (`1-2-3m`, `4-5-6p`, `7-8-9s`, `8-8m`, `2-3p`). Calling [[Riichi]] before winning on `4p` gives Riichi (1 Han) + Pinfu (1 Han) = **2 Han**!"
+
+poker_riichi_title: "Card-Game Parallel: Putting Chips in the Pot"
+poker_riichi_body: "Declaring [[Riichi]] feels like pushing a bet into the pot in Poker: you risk 1,000 points and warn everyone that you are one tile away, in exchange for an automatic +1 [[Han]] bonus."
+
+quick_scoring_heading: "Quick Point Payouts ([[Han]] & [[Mangan]])"
+quick_scoring_p1: "Count total **[[Han]]** from all matching [[Yaku]]. Each extra [[Han]] roughly doubles the payout up to **[[Mangan]] (5 Han — 8,000 pts non-dealer / 12,000 pts dealer)**! On **[[Ron]]**, the discarder pays the *entire* amount; on **[[Tsumo]]**, every other player pays a share — and East (dealer) always pays and wins roughly 50% more. *(Just like the author, always keep the Cheat Sheet open to read numbers straight off the table!)*"
+
+score_4p_title: "4-Player ([[Yonma]]) Quick Scoring Table"
+score_4p_caption: "Uses the standard 30-Fu column. Optional exact [[Fu]] (minipoint) rules live in the Cheat Sheet whenever you want them."
+score_headers:
+  - Total Han / Tier
+  - Non-Dealer Ron
+  - Non-Dealer Tsumo (Other / East)
+  - East (Dealer) Ron
+  - East (Dealer) Tsumo (Each)
+score_4p_rows:
+  - ["1 Han (standard)", "1,000", "300 / 500", "1,500", "500 each"]
+  - ["2 Han (Seven Pairs · 25 Fu)", "1,600", "400 / 800", "2,400", "800 each"]
+  - ["2 Han (standard)", "2,000", "500 / 1,000", "2,900", "1,000 each"]
+  - ["3 Han (standard)", "3,900", "1,000 / 2,000", "5,800", "2,000 each"]
+  - ["4 Han (standard)", "7,700", "2,000 / 3,900", "11,600", "3,900 each"]
+  - ["Mangan (5 Han)", "8,000", "2,000 / 4,000", "12,000", "4,000 each"]
+  - ["Haneman (6–7 Han)", "12,000", "3,000 / 6,000", "18,000", "6,000 each"]
+  - ["Baiman (8–10 Han)", "16,000", "4,000 / 8,000", "24,000", "8,000 each"]
+  - ["Sanbaiman (11–12 Han)", "24,000", "6,000 / 12,000", "36,000", "12,000 each"]
+  - ["Yakuman (13+ Han)", "32,000", "8,000 / 16,000", "48,000", "16,000 each"]
+
+score_3p_title: "3-Player ([[Sanma]]) Quick Scoring Table"
+score_3p_caption: "Same per-player amounts — in 3-player Sanma, 2 opponents pay on Tsumo (modern standard rule)."
+score_3p_rows:
+  - ["1 Han (standard)", "1,000", "300 / 500", "1,500", "500 each (×2)"]
+  - ["2 Han (standard)", "2,000", "500 / 1,000", "2,900", "1,000 each (×2)"]
+  - ["3 Han (standard)", "3,900", "1,000 / 2,000", "5,800", "2,000 each (×2)"]
+  - ["4 Han (standard)", "7,700", "2,000 / 3,900", "11,600", "3,900 each (×2)"]
+  - ["Mangan (5 Han)", "8,000", "2,000 / 4,000", "12,000", "4,000 each (×2)"]
+  - ["Haneman (6–7 Han)", "12,000", "3,000 / 6,000", "18,000", "6,000 each (×2)"]
+  - ["Baiman (8–10 Han)", "16,000", "4,000 / 8,000", "24,000", "8,000 each (×2)"]
+  - ["Yakuman (13+ Han)", "32,000", "8,000 / 16,000", "48,000", "16,000 each (×2)"]
+
+puzzles_title: Quick Exercises — Step 9
+puzzles_intro: "Check Riichi eligibility and point payouts before dealing out the sticks."
+p1_prompt: "{player4} called [[Pon]] on Red Dragon earlier and is now one tile away ([[Tenpai]]). Can he declare **[[Riichi]]**?"
+p1_answer: "No — his hand is open!"
+p1_explanation: "[[Riichi]] requires a **[[Closed Hand]]** (zero called [[Pon]] or [[Chii]]). He can still win normally using Red Dragon Yakuhai."
+p2_prompt: "{player2} kept her hand completely closed (`1-2-3m`, `4-5-6p`, `7-8-9s`, `5-5m`, `2-3p`) and is waiting on `1p` or `4p`. Can she declare **[[Riichi]]**?"
+p2_answer: "Yes! Closed hand + in [[Tenpai]] = ready for [[Riichi]]!"
+p2_explanation: "She says \"Riichi!\", turns her discard sideways, and puts down a 1,000-point red-dot stick."
+p3_prompt: "In a 4-player game, {player2} (non-dealer) wins a **5-Han [[Mangan]]** hand by **[[Ron]]** off {player1}. How many points does {player1} hand over?"
+p3_answer: "**8,000 points** (paid entirely by {player1})."
+p3_explanation: "On a non-dealer [[Ron]], the discarder pays the entire 8,000-point Mangan payout."
+p4_prompt: "In 3-player [[Sanma]], {grandpa} is **East (dealer)** and wins a **5-Han [[Mangan]]** hand by **[[Tsumo]] (own draw)**. How much does each of the other two players pay?"
+p4_answer: "**4,000 points each** (8,000 points total)."
+p4_explanation: "Dealer Mangan Tsumo is 4,000 from every opponent — with 2 opponents in [[Sanma]], each pays 4,000."
+p5_prompt: "Which [[Tenbou]] stick do you lay down when declaring **[[Riichi]]**, and what dot pattern is on it?"
+p5_answer: "The **1,000-point stick** — the one with a **single red dot** in the center!"
+p5_explanation: "The single red-dot stick is worth 1,000 points and is famously known as the Riichi stick."
+
+tg9_title: "Training Game 9: First Real East Round ([[Tonpuusen]])"
+tg9_subtitle: Real Riichi calls, tenbou scoring sticks, and a full East Round in 3 or 4 players!
+tg9_players: "3 players (Sanma) or 4 players (Yonma)"
+tg9_goal: "Finish one full East Round (**[[Tonpuusen]]** — every player gets one turn as East dealer) with the most points."
+tg9_setup_1: "Deal **25,000 pts** each in 4-player (or **35,000 pts** in 3-player) in [[Tenbou]] sticks, and place the rectangular **East / South marker** showing **East** beside the starting dealer."
+tg9_setup_2: "Set up the Square (4P) or Triangle (3P) Wind Compass, build walls, roll 2 dice, and deal 13 tiles each."
+tg9_rule_1: "Any player in closed [[Tenpai]] may declare **\"[[Riichi]]!\"**, turn their discard sideways, and place a 1,000-point red-dot stick."
+tg9_rule_2: "Use the Cheat Sheet scoring table to pay the winner in [[Tenbou]] sticks after each hand (plus any 1,000-point Riichi sticks on the table)."
+tg9_rule_3: "If East wins, East stays dealer; otherwise rotate the compass counter-clockwise until everyone finishes their turn as East."
+tg9_win_condition: "Count your [[Tenbou]] sticks after the last East turn — highest score wins!"
+tg9_example_caption: "Closed Riichi (1) + Pinfu (1) + All Simples (1) = **3 Han** (3,900 pts non-dealer / 5,800 pts dealer)!"

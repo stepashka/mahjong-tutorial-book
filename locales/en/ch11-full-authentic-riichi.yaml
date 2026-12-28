@@ -1,0 +1,66 @@
+title: "Full Authentic Riichi — Ura-Dora, Furiten, Kan & Defense"
+subtitle: The final optional master layer bringing our family table to 100% official Japanese Riichi Mahjong.
+intro: "You can already play complete, thrilling games of Japanese Riichi Mahjong using Steps 1–10! Whenever your table is ready for the final official details, Step 11 unlocks secret **[[Ura-Dora]]**, **[[Ippatsu]]**, **[[Furiten]]**, **[[Kan]]**, exhaustive draws, and safe defense."
+
+author_step11_title: "No Rush — Even the Author Plays Happily Without Step 11!"
+author_step11_body: "Friendly reminder: the co-author hasn't even memorized Step 11's [[Ura-Dora]] and extra rules yet, and she still has a blast playing with everyone! Treat Step 11 as your bonus level — add these rules whenever the table feels curious."
+
+ura_ippatsu_heading: "Two Extra Thrills for [[Riichi]] Winners: [[Ura-Dora]] & [[Ippatsu]]"
+ura_ippatsu_p1: "Whenever you win after declaring **[[Riichi]]**, you unlock two exciting extras: first, lift the **tile hidden directly underneath the Dora indicator** on the [[Dead Wall]] — that secret tile is the **[[Ura-Dora]] (underneath Dora)** indicator, adding +1 bonus Han for every matching tile in your hand! Second, if you win *after declaring [[Riichi]]* before your very next draw (within one uninterrupted lap around the table with zero [[Pon]], [[Chii]], [[Kan]], or [[Kita]] calls), you also earn **[[Ippatsu]] (one-shot win — +1 Han Yaku)**!"
+
+furiten_heading: "The Sacred Discard Rule: [[Furiten]]"
+furiten_p1: "**[[Furiten]] (cannot win by [[Ron]])** is the rule that makes smart defense possible. It stops you from claiming another player's discard if you have already thrown away (or passed on) one of your own winning tiles:"
+furiten_rules_list:
+  - "**Discard Furiten:** If *any* tile that completes your hand is already sitting in your **own discard rows**, you are in [[Furiten]] and **cannot call [[Ron]]** on *any* of your waits — even a different wait you never discarded!"
+  - "**Temporary Furiten:** If someone discards your winning tile and you pass, you cannot call [[Ron]] on anyone else until your own next turn."
+  - "**Riichi Furiten:** If you pass on a winning tile *after* declaring [[Riichi]], you stay in [[Furiten]] for the rest of the hand."
+  - "**Good news — [[Tsumo]] ALWAYS works!** Even in [[Furiten]], you can **always win by [[Tsumo]] (drawing your own tile)**!"
+furiten_scene_title: "Example of [[Furiten]] in Action"
+furiten_scene_body: "{player1} waits on `3m` or `6m` (holding `4-5m`), and earlier he discarded a `3m`. Because `3m` sits in his own discards, he is in **[[Furiten]]** — he cannot call [[Ron]] if {player3} drops `6m`, **but** he still wins cleanly if he draws either `3m` or `6m` himself by **[[Tsumo]]**!"
+
+kan_heading: "Quads: Calling [[Kan]] (Four of a Kind)"
+kan_p1: "When you hold all **four identical copies** of a tile, you may declare **\"[[Kan]]!\" (quad)** — closed on your turn (**Closed Kan**: two tiles yellow-backs-up and two face-up, keeping your hand **closed**!), open from a discard (**Open Kan**), or added to an existing open [[Pon]] (**Added Kan**). After any [[Kan]], immediately draw 1 replacement tile from the **right end of the [[Dead Wall]]** and flip a **new Kan-Dora indicator** right next to the first Dora indicator!"
+kan_diagram_title: "A Closed [[Kan]] Keeps Your Hand Closed!"
+kan_diagram_caption: "A Closed [[Kan]] (`b 1z 1z b`) counts as 1 Meld, flips an extra Dora indicator, and still allows [[Riichi]] and Menzen Tsumo."
+
+draws_honba_hanchan_heading: "Draws, [[Honba]] Repeats & Full [[Hanchan]] Matches"
+draws_honba_hanchan_p1: "Here are the final three match-flow rules:"
+match_rules_list:
+  - "**[[Ryuukyoku]] (Exhaustive Draw):** If the live wall runs down to the 14-tile [[Dead Wall]] with no winner, everyone reveals whether they are in **[[Tenpai]] (one tile away)**. Players *not* in Tenpai pay a shared **3,000 pts** (4P) or **2,000 pts** (3P) split evenly among Tenpai players."
+  - "**[[Renchan]] (Dealer Repeat) & [[Honba]] (Repeat Counter):** Whenever **East wins** OR **East is Tenpai on a draw**, East stays dealer (**[[Renchan]]**) and sets one 100-point stick beside the compass as a **[[Honba]]** counter! Each [[Honba]] adds **+300 pts** to the next winner's [[Ron]] (or +100 pts per opponent on [[Tsumo]]). When a non-dealer wins, [[Honba]] clears to zero."
+  - "**[[Hanchan]] (Full East + South Match):** After everyone finishes their turn as East in the **East Round**, flip the **rectangular East / South marker** to **South** (now South Wind is the Round Wind!) and play one more full loop. Highest [[Tenbou]] stack at the end wins!"
+
+defense_heading: "Table Defense: Reading [[Genbutsu]] (100% Safe Tiles)"
+defense_p1: "Because of **[[Furiten]]**, any tile already sitting in a [[Riichi]] player's discard rows — or discarded by anyone *after* they declared [[Riichi]] — is called **[[Genbutsu]] (100% safe tile)**. They can **never** call [[Ron]] on it!"
+defense_tip_title: "When Someone Calls \"Riichi!\" — Pause and Peek"
+defense_tip_body: "If {grandpa} declares [[Riichi]] and your own hand is far from [[Tenpai]], look straight at {grandpa}'s discard rows along his edge of the compass and drop a matching **[[Genbutsu]] (100% safe tile)**!"
+
+puzzles_title: Quick Exercises — Step 11
+puzzles_intro: "Check Furiten, Closed Kan, Genbutsu defense, Honba, and Ippatsu before your first full Hanchan."
+p1_prompt: "{player1} holds this 13-tile hand (waiting on `3m` or `6m`). Earlier he discarded a `3m`. Now {player3} discards `6m`. How can {player1} legally win?"
+p1_answer: "By **[[Tsumo]] (own draw) only** — he cannot call [[Ron]] on {player3}'s `6m`."
+p1_explanation: "One of his waits (`3m`) is in his own discards, putting him in **[[Furiten]]** for ALL waits on [[Ron]], though [[Tsumo]] always stays legal."
+p2_prompt: "{player2} declared a **Closed [[Kan]]** of Green Dragons (`b 6z 6z b`) with no other calls and reaches [[Tenpai]]. Can she still declare **[[Riichi]]**?"
+p2_answer: "Yes! A Closed [[Kan]] keeps your hand closed."
+p2_explanation: "Only open calls open a hand; a Closed [[Kan]] preserves closed status and flips an extra Dora indicator."
+p3_prompt: "{player4} declared [[Riichi]] two turns ago. Looking at his discard rows, you see he already discarded `9s`, while `1z` and `5p` were never discarded. Which choice is **100% safe ([[Genbutsu]])**?"
+p3_answer: "**C (`9s`)** is 100% safe!"
+p3_explanation: "Because `9s` is in {player4}'s own discards, [[Furiten]] guarantees he cannot call [[Ron]] on `9s`."
+p4_prompt: "There are **2 [[Honba]]** repeat sticks beside the compass when {grandma} wins by **[[Ron]]**. How many extra points do the 2 Honba sticks add to her payout?"
+p4_answer: "**+600 points** (`2 × 300 pts`)."
+p4_explanation: "Each [[Honba]] repeat stick adds +300 points on [[Ron]] (or +100 per paying opponent on [[Tsumo]])."
+p5_prompt: "{player3} declares [[Riichi]] on her turn. Before play returns to her, {player1} calls **[[Pon]]** on `5s`, and then {player3} wins on her very next draw. Does {player3} still get **[[Ippatsu]]**?"
+p5_answer: "No — {player1}'s [[Pon]] **cancelled [[Ippatsu]]**!"
+p5_explanation: "Any [[Pon]], [[Chii]], [[Kan]], or [[Kita]] call interrupts the lap and cancels [[Ippatsu]] (she still gets Riichi + Menzen Tsumo!)."
+
+tg11_title: "Training Game 11: Full Family [[Hanchan]] (3 or 4 Players)"
+tg11_subtitle: 100% official Japanese Riichi Mahjong — East + South rounds with every rule unlocked!
+tg11_players: "3 players (Sanma) or 4 players (Yonma)"
+tg11_goal: "Finish a full **[[Hanchan]] (East + South match)** with the highest [[Tenbou]] stack!"
+tg11_setup_1: "Place the Square (4P) or Triangle (3P) Compass, swap in the Red Fives, deal starting [[Tenbou]] (25,000 / 35,000), set the rectangular marker to **East**, and flip the Dora indicator."
+tg11_setup_2: "Keep the **Visual Cheat Sheet** open nearby for Yaku, payouts, Fu, and Glossary lookups."
+tg11_rule_1: "All rules are live: [[Yaku]], [[Riichi]], [[Dora]] + Red Fives (+ [[Kita]] in 3P), [[Ura-Dora]], [[Ippatsu]], [[Furiten]], [[Kan]] + Kan-Dora, [[Ryuukyoku]] draws, and [[Honba]] sticks."
+tg11_rule_2: "When the East Round finishes, flip the rectangular marker to **South** (South becomes the Round Wind!) and play the second half."
+tg11_rule_3: "Short on time? Stop after the East Round for a brisk **[[Tonpuusen]]**!"
+tg11_win_condition: "Highest score after the final South hand wins the [[Hanchan]] — our family is playing complete Japanese Riichi Mahjong!"
+tg11_example_caption: "Dream finish: Riichi (1) + Ippatsu (1) + Pinfu (1) + Red Five `0p` (1) + Ura-Dora (1) = **5 Han [[Mangan]]** (8,000 / 12,000 pts)!"

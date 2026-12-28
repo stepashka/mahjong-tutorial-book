@@ -1,0 +1,121 @@
+id: ch11-full-authentic-riichi
+stepNumber: 11
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: callout
+    variant: family_scene
+    titleKey: author_step11_title
+    bodyKeys:
+      - author_step11_body
+
+  - type: heading
+    level: 2
+    textKey: ura_ippatsu_heading
+  - type: paragraph
+    textKey: ura_ippatsu_p1
+
+  - type: heading
+    level: 2
+    textKey: furiten_heading
+  - type: paragraph
+    textKey: furiten_p1
+  - type: list
+    itemsKey: furiten_rules_list
+  - type: callout
+    variant: family_scene
+    titleKey: furiten_scene_title
+    bodyKeys:
+      - furiten_scene_body
+
+  - type: heading
+    level: 2
+    textKey: kan_heading
+  - type: paragraph
+    textKey: kan_p1
+  - type: hand_diagram
+    titleKey: kan_diagram_title
+    captionKey: kan_diagram_caption
+    dsl: 234m 567p 88s 45s + tsumo(6s) | kan(1z,closed)
+    tileWidth: 36
+
+  - type: heading
+    level: 2
+    textKey: draws_honba_hanchan_heading
+  - type: paragraph
+    textKey: draws_honba_hanchan_p1
+  - type: list
+    itemsKey: match_rules_list
+
+  - type: heading
+    level: 2
+    textKey: defense_heading
+  - type: paragraph
+    textKey: defense_p1
+  - type: callout
+    variant: tip
+    titleKey: defense_tip_title
+    bodyKeys:
+      - defense_tip_body
+
+  - type: puzzle_set
+    id: ch11-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch11-p1-furiten
+        promptKey: p1_prompt
+        handDsl: 234m 567p 888s 33p 45m
+        questionType: general
+        acceptedAnswers: ["tsumo only"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch11-p2-kan-closed
+        promptKey: p2_prompt
+        handDsl: 234m 456p 78s 55p | kan(6z,closed)
+        questionType: general
+        acceptedAnswers: ["yes"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch11-p3-genbutsu
+        promptKey: p3_prompt
+        tiles: [1z, 5p, 9s]
+        questionType: general
+        choices:
+          - { label: A, tile: 1z }
+          - { label: B, tile: 5p }
+          - { label: C, tile: 9s }
+        acceptedAnswers: ["C"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch11-p4-honba
+        promptKey: p4_prompt
+        questionType: general
+        acceptedAnswers: ["+600 pts"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch11-p5-ippatsu
+        promptKey: p5_prompt
+        questionType: general
+        acceptedAnswers: ["cancelled"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg11-full-hanchan
+    titleKey: tg11_title
+    subtitleKey: tg11_subtitle
+    playersKey: tg11_players
+    goalKey: tg11_goal
+    setupKeys:
+      - tg11_setup_1
+      - tg11_setup_2
+    rulesKeys:
+      - tg11_rule_1
+      - tg11_rule_2
+      - tg11_rule_3
+    winConditionKey: tg11_win_condition
+    exampleHandDsl: 123m 406p 789s 23p 88m + ron(4p)
+    exampleCaptionKey: tg11_example_caption

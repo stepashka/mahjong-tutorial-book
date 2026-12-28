@@ -1,0 +1,13 @@
+id: riichi-yaku-booklet
+version: "1.0.0"
+languages:
+  - en
+  - ru
+  - fr
+  - de
+doraIndicator: 4p
+tiers:
+  - starter
+  - mid
+  - big
+  - yakuman

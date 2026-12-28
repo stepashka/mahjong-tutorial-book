@@ -1,0 +1,113 @@
+id: ch08-three-player-sanma
+stepNumber: 8
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: heading
+    level: 2
+    textKey: why_sanma_heading
+  - type: paragraph
+    textKey: why_sanma_p1
+
+  - type: heading
+    level: 2
+    textKey: remove_tiles_heading
+  - type: paragraph
+    textKey: remove_tiles_p1
+  - type: tile_row
+    titleKey: removed_row_title
+    captionKey: removed_row_caption
+    tileWidth: 42
+    showCaptions: false
+    items:
+      - { tile: 1m, highlighted: true }
+      - { tile: 2m, dimmed: true }
+      - { tile: 3m, dimmed: true }
+      - { tile: 4m, dimmed: true }
+      - { tile: 5m, dimmed: true }
+      - { tile: 6m, dimmed: true }
+      - { tile: 7m, dimmed: true }
+      - { tile: 8m, dimmed: true }
+      - { tile: 9m, highlighted: true }
+
+  - type: heading
+    level: 2
+    textKey: triangle_compass_heading
+  - type: paragraph
+    textKey: triangle_compass_p1
+  - type: list
+    itemsKey: sanma_rules_list
+
+  - type: callout
+    variant: watch_out
+    titleKey: no_chii_title
+    bodyKeys:
+      - no_chii_body
+
+  - type: hand_diagram
+    titleKey: sanma_hand_title
+    captionKey: sanma_hand_caption
+    dsl: 234p 567p 888p 66z 1z + ron(1z)
+    tileWidth: 38
+
+  - type: puzzle_set
+    id: ch08-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch08-p1-dice8
+        promptKey: p1_prompt
+        questionType: general
+        acceptedAnswers: ["south"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch08-p2-dice9
+        promptKey: p2_prompt
+        questionType: general
+        acceptedAnswers: ["west"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch08-p3-chii
+        promptKey: p3_prompt
+        handDsl: 34p 678s 222p 555z 99m
+        questionType: general
+        acceptedAnswers: ["no"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch08-p4-manzu
+        promptKey: p4_prompt
+        tiles: [1m, 4m, 9m]
+        questionType: identify
+        choices:
+          - { label: A, tile: 1m }
+          - { label: B, tile: 4m }
+          - { label: C, tile: 9m }
+        acceptedAnswers: ["A, C"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch08-p5-wall-size
+        promptKey: p5_prompt
+        questionType: general
+        acceptedAnswers: ["18 stacks"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg08-three-at-the-table
+    titleKey: tg8_title
+    subtitleKey: tg8_subtitle
+    playersKey: tg8_players
+    goalKey: tg8_goal
+    setupKeys:
+      - tg8_setup_1
+      - tg8_setup_2
+      - tg8_setup_3
+    rulesKeys:
+      - tg8_rule_1
+      - tg8_rule_2
+      - tg8_rule_3
+    winConditionKey: tg8_win_condition
+    exampleHandDsl: 111m 345p 789p 666z 9s + tsumo(9s)
+    exampleCaptionKey: tg8_example_caption

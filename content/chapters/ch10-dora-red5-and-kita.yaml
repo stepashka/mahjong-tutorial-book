@@ -1,0 +1,116 @@
+id: ch10-dora-red5-and-kita
+stepNumber: 10
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: heading
+    level: 2
+    textKey: dora_heading
+  - type: paragraph
+    textKey: dora_p1
+  - type: dead_wall_diagram
+    titleKey: dora_wall_title
+    captionKey: dora_wall_caption
+    doraIndicator: 4p
+    labelsKey: dora_wall_labels
+
+  - type: dora_cycle_diagram
+    titleKey: dora_cycle_title
+    captionKey: dora_cycle_caption
+    labelsKey: dora_cycle_labels
+
+  - type: heading
+    level: 2
+    textKey: red_fives_heading
+  - type: paragraph
+    textKey: red_fives_p1
+  - type: tile_row
+    titleKey: red_fives_row_title
+    captionKey: red_fives_caption
+    tileWidth: 46
+    showCaptions: false
+    items:
+      - { tile: 0m, highlighted: true }
+      - { tile: 0p, highlighted: true, gapBefore: 16 }
+      - { tile: 0s, highlighted: true, gapBefore: 16 }
+
+  - type: heading
+    level: 2
+    textKey: kita_heading
+  - type: paragraph
+    textKey: kita_p1
+  - type: hand_diagram
+    titleKey: kita_hand_title
+    captionKey: kita_hand_caption
+    dsl: 234p 406p 678s 555z 9s + tsumo(9s) | kita(4z)
+    tileWidth: 36
+
+  - type: callout
+    variant: watch_out
+    titleKey: dora_not_yaku_title
+    bodyKeys:
+      - dora_not_yaku_body
+
+  - type: puzzle_set
+    id: ch10-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch10-p1-wrap-num
+        promptKey: p1_prompt
+        tiles: [9m]
+        questionType: general
+        choices:
+          - { label: A, tile: 8m }
+          - { label: B, tile: 1m }
+          - { label: C, tile: 1p }
+          - { label: D, tile: 9p }
+        acceptedAnswers: ["B"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch10-p2-wrap-honors
+        promptKey: p2_prompt
+        tiles: [4z, 7z]
+        questionType: general
+        acceptedAnswers: ["1z, 5z"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch10-p3-swap-red5
+        promptKey: p3_prompt
+        questionType: general
+        acceptedAnswers: ["swap 1 normal 5 out for each red 5"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch10-p4-count-han
+        promptKey: p4_prompt
+        handDsl: 234m 406p 567s 33s 56m + ron(7m)
+        questionType: score
+        acceptedAnswers: ["4"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch10-p5-no-yaku
+        promptKey: p5_prompt
+        handDsl: 123m 406p 89s 99p + ron(7s) | chi(456s)
+        questionType: yaku
+        acceptedAnswers: ["no"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg10-dora-dash
+    titleKey: tg10_title
+    subtitleKey: tg10_subtitle
+    playersKey: tg10_players
+    goalKey: tg10_goal
+    setupKeys:
+      - tg10_setup_1
+      - tg10_setup_2
+    rulesKeys:
+      - tg10_rule_1
+      - tg10_rule_2
+      - tg10_rule_3
+    winConditionKey: tg10_win_condition
+    exampleHandDsl: 234m 406p 678s 33p 56m + ron(7m)
+    exampleCaptionKey: tg10_example_caption

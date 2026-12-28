@@ -1,0 +1,144 @@
+id: ch02-chii-and-simples
+stepNumber: 2
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - type: heading
+    level: 2
+    textKey: chii_heading
+  - type: paragraph
+    textKey: chii_p1
+  - type: table_setup
+    mode: called_meld
+    titleKey: chii_table_title
+    captionKey: chii_table_caption
+    callKind: chii
+    callerFrom: left
+    meldTiles: [2p, 3p, 4p]
+    bottomHand: [5s, 6s, 7s, 8p]
+    labelsKey: chii_table_labels
+
+  - type: hand_diagram
+    titleKey: chii_hand_title
+    captionKey: chii_hand_caption
+    dsl: 567s 8p + tsumo(8p) | chi(234p)
+    tileWidth: 44
+    showCaptions: true
+
+  - type: callout
+    variant: watch_out
+    titleKey: left_only_title
+    bodyKeys:
+      - left_only_body
+
+  - type: heading
+    level: 2
+    textKey: simples_heading
+  - type: paragraph
+    textKey: simples_p1
+  - type: tile_row
+    titleKey: simples_row_title
+    captionKey: simples_row_caption
+    tileWidth: 42
+    showCaptions: true
+    items:
+      - { tile: 1p, dimmed: true }
+      - { tile: 2p, highlighted: true }
+      - { tile: 3p, highlighted: true }
+      - { tile: 4p, highlighted: true }
+      - { tile: 5p, highlighted: true }
+      - { tile: 6p, highlighted: true }
+      - { tile: 7p, highlighted: true }
+      - { tile: 8p, highlighted: true }
+      - { tile: 9p, dimmed: true }
+
+  - type: callout
+    variant: rule_box
+    titleKey: tanyao_intro_title
+    bodyKeys:
+      - tanyao_intro_body
+
+  - type: puzzle_set
+    id: ch02-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch02-p1-chii-who
+        promptKey: p1_prompt
+        handDsl: 34p 678s 55p
+        showCaptions: true
+        questionType: general
+        acceptedAnswers: ["left only"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch02-p2-chii-tile
+        promptKey: p2_prompt
+        handDsl: 56s 234p 77s
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 4s }
+          - { label: B, tile: 7s }
+          - { label: C, tile: 1s }
+          - { label: D, tile: 9p }
+        acceptedAnswers: ["A, B"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch02-p3-simples-spot
+        promptKey: p3_prompt
+        tiles: [1s, 4p, 9p, 6s]
+        showCaptions: false
+        questionType: identify
+        choices:
+          - { label: A, tile: 1s }
+          - { label: B, tile: 4p }
+          - { label: C, tile: 9p }
+          - { label: D, tile: 6s }
+        acceptedAnswers: ["B, D"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch02-p4-tanyao-check
+        promptKey: p4_prompt
+        handDsl: 234p 567s 88p
+        showCaptions: true
+        questionType: yaku
+        acceptedAnswers: ["yes"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch02-p5-tanyao-broken
+        promptKey: p5_prompt
+        handDsl: 123p 456s 77s
+        showCaptions: true
+        questionType: yaku
+        acceptedAnswers: ["no"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: table_setup
+    mode: pile
+    titleKey: tg2_setup_diagram_title
+    captionKey: tg2_setup_diagram_caption
+    handCount: 7
+    bottomHand: [2p, 3p, 5p, 6p, 4s, 5s, 8s]
+    labelsKey: tg2_setup_labels
+
+  - type: training_game
+    id: tg02-seven-plus-chii
+    titleKey: tg2_title
+    subtitleKey: tg2_subtitle
+    playersKey: tg2_players
+    goalKey: tg2_goal
+    setupKeys:
+      - tg2_setup_1
+      - tg2_setup_2
+      - tg2_setup_3
+    rulesKeys:
+      - tg2_rule_1
+      - tg2_rule_2
+      - tg2_rule_3
+      - tg2_rule_4
+    winConditionKey: tg2_win_condition
+    exampleHandDsl: 567s 4p + ron(4p) | chi(234p)
+    exampleCaptionKey: tg2_example_caption

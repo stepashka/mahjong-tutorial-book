@@ -1,0 +1,97 @@
+title: "„Riichi!“ & Punktestäbchen (Tenbou)"
+subtitle: "Die Punktestäbchen und das rechteckige Ost-/Süd-Plättchen auspacken, Riichi ansagen und echte Punkte auszahlen!"
+intro: "Jetzt öffnen wir das Stäbchenfach, das seit Schritt 1 ordentlich verschlossen blieb! Ihr packt die **[[Tenbou]] (Punktestäbchen)** und das **dunkelrote rechteckige Ost-/Süd-Plättchen** aus, lernt die berühmte **„[[Riichi]]!“**-Ansage und zahlt echte Punkte aus."
+
+tenbou_heading: "Die Punktestäbchen auspacken ([[Tenbou]])"
+tenbou_p1: "Die schlanken gepunkteten Stäbchen in unserer Box heißen **[[Tenbou]] (Punktestäbchen)** – sie funktionieren wie Spielchips, damit während der Partie niemand mitschreiben muss. Legt das **dunkelrote (bordeauxrote) rechteckige doppelseitige Ost-/Süd-Plättchen** mit der Seite **Ost** nach oben neben den ersten Geber."
+tenbou_diagram_title: "Die vier Punktestäbchen (Tenbou)"
+tenbou_diagram_caption: "Schneller Blick-Check: 100 hat 8 winzige Punkte, 1.000 hat einen leuchtend roten Punkt (für Riichi!), 5.000 hat fünf Punkte, und 10.000 hat ein großes Muster in der Mitte."
+
+starting_stacks_title: "Startkapital pro Person"
+starting_stacks_headers:
+  - "Spielmodus"
+  - "Startsumme"
+  - "Empfohlene Stäbchen pro Person"
+starting_stacks_rows:
+  - ["4 Personen (Yonma)", "25.000 Pkt.", "1 × 10.000 · 2 × 5.000 · 4 × 1.000 · 10 × 100"]
+  - ["3 Personen (Sanma)", "35.000 Pkt.", "2 × 10.000 · 2 × 5.000 · 4 × 1.000 · 10 × 100"]
+
+riichi_heading: "„[[Riichi]]!“ ansagen (+1 Han Yaku)"
+riichi_p1: "Wann immer du mit einer komplett **[[geschlossenen Hand]] (kein gerufenes [[Pon]] oder [[Chii]])** im **[[Tenpai]] (nur noch ein Stein fehlt)** stehst und mindestens 1.000 Punkte besitzt, darfst du in deinem Zug **[[Riichi]] (Fertig-Einsatz)** ansagen!"
+riichi_steps:
+  - "**Rufe laut „[[Riichi]]!“**, damit es alle am Tisch deutlich hören."
+  - "**Drehe deinen Abwurf quer** (um 90 Grad) in deiner Abwurfreihe, um genau diesen Zug zu markieren."
+  - "**Lege ein 1.000-Punkte-Stäbchen mit rotem Punkt** vor deine Abwürfe (oder in den Riichi-Schlitz auf unserer 3D-gedruckten Kompass-Basis!). Wer die Hand gewinnt, kassiert alle 1.000-Punkte-Stäbchen auf dem Tisch ein."
+  - "**Deine Hand ist jetzt eingefroren:** Du darfst keine Steine mehr darin umbauen. In jedem Zug ziehst du 1 Stein – gewinnt er, rufst du **„[[Tsumo]]!“**; wenn nicht, wirfst du genau diesen gezogenen Stein sofort wieder ab!"
+  - "**Belohnung:** [[Riichi]] garantiert dir sofort ein **1-Han-[[Yaku]]** (damit kann selbst eine Hand ohne jedes andere Muster gewinnen!), und in Schritt 11 schaltet es zusätzlich geheime Bonussteine frei."
+
+riichi_hand_title: "Eine saubere [[Riichi]]-Hand"
+riichi_hand_caption: "Geschlossene Hand (`1-2-3m`, `4-5-6p`, `7-8-9s`, `8-8m`, `2-3p`). Mit [[Riichi]] vor dem Sieg auf `4p` ergibt das Riichi (1 Han) + Pinfu (1 Han) = **2 Han**!"
+
+poker_riichi_title: "Vergleich mit Kartenspielen: Chips in den Pot schieben"
+poker_riichi_body: "[[Riichi]] anzusagen fühlt sich an wie ein Einsatz beim Poker: Du riskierst 1.000 Punkte und warnst den ganzen Tisch, dass dir nur noch ein Stein fehlt – im Gegenzug bekommst du automatisch +1 [[Han]] Bonus."
+
+quick_scoring_heading: "Schnelle Punkteauszahlungen ([[Han]] & [[Mangan]])"
+quick_scoring_p1: "Zähle alle **[[Han]]** deiner passenden [[Yaku]] zusammen. Jedes weitere [[Han]] verdoppelt den Punktwert ungefähr bis zu **[[Mangan]] (5 Han – 8.000 Pkt. Nicht-Geber / 12.000 Pkt. Geber)**! Bei **[[Ron]]** zahlt die abwerfende Person den *gesamten* Betrag allein; bei **[[Tsumo]]** teilen sich alle anderen die Auszahlung – und Ost (Geber) zahlt und gewinnt immer rund 50 % mehr. *(Haltet genau wie die Autorin einfach immer den Spickzettel offen, um die Zahlen direkt abzulesen!)*"
+
+score_4p_title: "4 Personen ([[Yonma]]) – Schnelle Punktetabelle"
+score_4p_caption: "Nutzt die Standard-Spalte für 30 Fu. Optionale exakte [[Fu]]-(Minipunkte-)Regeln findest du jederzeit auf dem Spickzettel."
+score_headers:
+  - "Han gesamt / Stufe"
+  - "Nicht-Geber Ron"
+  - "Nicht-Geber Tsumo (Andere / Ost)"
+  - "Ost (Geber) Ron"
+  - "Ost (Geber) Tsumo (Alle)"
+score_4p_rows:
+  - ["1 Han (Standard)", "1.000", "300 / 500", "1.500", "500 je"]
+  - ["2 Han (Sieben Paare · 25 Fu)", "1.600", "400 / 800", "2.400", "800 je"]
+  - ["2 Han (Standard)", "2.000", "500 / 1.000", "2.900", "1.000 je"]
+  - ["3 Han (Standard)", "3.900", "1.000 / 2.000", "5.800", "2.000 je"]
+  - ["4 Han (Standard)", "7.700", "2.000 / 3.900", "11.600", "3.900 je"]
+  - ["Mangan (5 Han)", "8.000", "2.000 / 4.000", "12.000", "4.000 je"]
+  - ["Haneman (6–7 Han)", "12.000", "3.000 / 6.000", "18.000", "6.000 je"]
+  - ["Baiman (8–10 Han)", "16.000", "4.000 / 8.000", "24.000", "8.000 je"]
+  - ["Sanbaiman (11–12 Han)", "24.000", "6.000 / 12.000", "36.000", "12.000 je"]
+  - ["Yakuman (13+ Han)", "32.000", "8.000 / 16.000", "48.000", "16.000 je"]
+
+score_3p_title: "3 Personen ([[Sanma]]) – Schnelle Punktetabelle"
+score_3p_caption: "Dieselben Beträge pro Person – im 3-Personen-Sanma zahlen bei Tsumo 2 Gegenspielende (moderner Standard)."
+score_3p_rows:
+  - ["1 Han (Standard)", "1.000", "300 / 500", "1.500", "500 je (×2)"]
+  - ["2 Han (Standard)", "2.000", "500 / 1.000", "2.900", "1.000 je (×2)"]
+  - ["3 Han (Standard)", "3.900", "1.000 / 2.000", "5.800", "2.000 je (×2)"]
+  - ["4 Han (Standard)", "7.700", "2.000 / 3.900", "11.600", "3.900 je (×2)"]
+  - ["Mangan (5 Han)", "8.000", "2.000 / 4.000", "12.000", "4.000 je (×2)"]
+  - ["Haneman (6–7 Han)", "12.000", "3.000 / 6.000", "18.000", "6.000 je (×2)"]
+  - ["Baiman (8–10 Han)", "16.000", "4.000 / 8.000", "24.000", "8.000 je (×2)"]
+  - ["Yakuman (13+ Han)", "32.000", "8.000 / 16.000", "48.000", "16.000 je (×2)"]
+
+puzzles_title: "Kurze Übungen – Schritt 9"
+puzzles_intro: "Prüfe Riichi-Berechtigung und Punkteauszahlungen, bevor ihr die Stäbchen verteilt."
+p1_prompt: "{player4} hat vorhin [[Pon]] auf Rote Drachen gerufen und steht jetzt einen Stein vor dem Sieg ([[Tenpai]]). Darf er **[[Riichi]]** ansagen?"
+p1_answer: "Nein – seine Hand ist offen!"
+p1_explanation: "[[Riichi]] verlangt eine **[[geschlossene Hand]]** (kein gerufenes [[Pon]] oder [[Chii]]). Er kann natürlich trotzdem normal über Roter-Drache-Yakuhai gewinnen."
+p2_prompt: "{player2} hielt ihre Hand komplett geschlossen (`1-2-3m`, `4-5-6p`, `7-8-9s`, `5-5m`, `2-3p`) und wartet auf `1p` oder `4p`. Darf sie **[[Riichi]]** ansagen?"
+p2_answer: "Ja! Geschlossene Hand + im [[Tenpai]] = bereit für [[Riichi]]!"
+p2_explanation: "Sie sagt „Riichi!“, legt ihren Abwurf quer und setzt ein 1.000-Punkte-Stäbchen mit rotem Punkt."
+p3_prompt: "In einer 4-Personen-Partie gewinnt {player2} (Nicht-Geber) eine **5-Han-[[Mangan]]**-Hand per **[[Ron]]** von {player1}. Wie viele Punkte muss {player1} abgeben?"
+p3_answer: "**8.000 Punkte** (komplett von {player1} gezahlt)."
+p3_explanation: "Bei einem Nicht-Geber-[[Ron]] zahlt die abwerfende Person die gesamten 8.000 Punkte für Mangan allein."
+p4_prompt: "Im 3-Personen-[[Sanma]] sitzt {grandpa} als **Ost (Geber)** und gewinnt eine **5-Han-[[Mangan]]**-Hand per **[[Tsumo]] (Selbstzug)**. Wie viel zahlt jede der anderen beiden Personen?"
+p4_answer: "**Je 4.000 Punkte** (8.000 Punkte insgesamt)."
+p4_explanation: "Geber-Mangan-Tsumo kostet 4.000 von jeder gegnerischen Person – bei 2 Gegenspielenden im [[Sanma]] also jeweils 4.000."
+p5_prompt: "Welches [[Tenbou]]-Stäbchen legst du bei einer **[[Riichi]]**-Ansage auf den Tisch, und welches Punktmuster hat es?"
+p5_answer: "Das **1.000-Punkte-Stäbchen** – das mit dem **einzelnen roten Punkt** in der Mitte!"
+p5_explanation: "Das Stäbchen mit dem einzelnen roten Punkt ist 1.000 Punkte wert und weltweit als Riichi-Stäbchen bekannt."
+
+tg9_title: "Trainingspartie 9: Erste echte Ost-Runde ([[Tonpuusen]])"
+tg9_subtitle: "Echte Riichi-Ansagen, Tenbou-Punktestäbchen und eine komplette Ost-Runde zu dritt oder zu viert!"
+tg9_players: "3 Personen (Sanma) oder 4 Personen (Yonma)"
+tg9_goal: "Spielt eine volle Ost-Runde (**[[Tonpuusen]]** – jede Person ist einmal Geber (Ost)) und sammelt die meisten Punkte."
+tg9_setup_1: "Teilt jedem **25.000 Pkt.** zu viert (oder **35.000 Pkt.** zu dritt) in [[Tenbou]]-Stäbchen aus und legt das rechteckige **Ost-/Süd-Plättchen** mit **Ost** nach oben neben den Startgeber."
+tg9_setup_2: "Legt den Quadrat- (4P) oder Dreieckskompass (3P) aus, baut Mauern, werft 2 Würfel und teilt je 13 Steine aus."
+tg9_rule_1: "Wer im geschlossenen [[Tenpai]] steht, darf **„[[Riichi]]!“** ansagen, den Abwurf querlegen und ein 1.000-Punkte-Stäbchen mit rotem Punkt setzen."
+tg9_rule_2: "Zahlt nach jeder Hand mithilfe der Punktetabelle auf dem Spickzettel in [[Tenbou]]-Stäbchen aus (plus alle liegenden 1.000-Punkte-Riichi-Stäbchen)."
+tg9_rule_3: "Gewinnt Ost, bleibt Ost Geber; sonst dreht den Kompass gegen den Uhrzeigersinn weiter, bis alle einmal als Ost an der Reihe waren."
+tg9_win_condition: "Zählt nach dem letzten Ost-Zug eure [[Tenbou]]-Stäbchen – die höchste Punktzahl gewinnt!"
+tg9_example_caption: "Geschlossenes Riichi (1) + Pinfu (1) + Nur Mittelsteine (1) = **3 Han** (3.900 Pkt. Nicht-Geber / 5.800 Pkt. Geber)!"

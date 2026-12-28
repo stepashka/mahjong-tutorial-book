@@ -1,0 +1,63 @@
+title: Les tuiles
+subtitle: Familles, honneurs et cinq rouges
+intro: "Étalez une tuile de chaque sorte. {player1} trie les familles, {player2} cherche les honneurs."
+h.manzu: Lire les faces
+grid.title: Cartes mémoire
+grid.east.name: Vent d’Est
+grid.east.reading: 東 · ton
+grid.east.hint: Le soleil se lève à l’est ; le donneur commence ici.
+grid.white.name: Dragon Blanc
+grid.white.reading: 白 · haku
+grid.white.hint: Un cadre vide. Rien de peint, mais c’est un dragon.
+grid.bird.name: Un de bambou
+grid.bird.reading: 一索 · ii-sou
+grid.bird.hint: Un oiseau remplace l’unique baguette.
+row.title: Caractères 1 à 3 et le cinq rouge
+row.caption: Le cinq rouge compte comme un 5 normal et vaut une Dora bonus.
+row.redBadge: Dora
+hand.title: Une main complète
+hand.caption: Quatre combinaisons et une paire.
+hand.sequence: Suite
+hand.pair: Paire
+tip.title: Triez en piochant
+tip.body: Gardez chaque famille ensemble, de gauche à droite.
+wall.title: Le mur mort
+wall.labels:
+  deadWall: Mur mort
+  doraIndicator: Indicateur de Dora
+  replacement: Pioches de remplacement
+  liveWall: Mur vivant
+  dora: Dora
+cycle.caption: La tuile qui suit l’indicateur est la Dora.
+cycle.labels:
+  numbersTitle: Chiffres
+  windsTitle: Vents
+  dragonsTitle: Dragons
+  indicator: Indicateur
+  dora: Dora
+  numbersWrap: après 9 vient 1
+  east: E
+  south: S
+  west: O
+  north: N
+  white: Blanc
+  green: Vert
+  red: Rouge
+game.title: La chasse aux tuiles
+game.subtitle: Un échauffement de 2 à 4 joueurs
+game.players: 2–4
+game.goal: Réunir le premier un brelan et une suite.
+game.setup1: Mélangez toutes les tuiles face cachée.
+game.setup2: Chacun prend 7 tuiles.
+game.rule1: On pioche une, on défausse une.
+game.rule2: Annoncez votre défausse à voix haute.
+game.win: vous montrez un brelan et une suite.
+game.example: Une main gagnante de la chasse aux tuiles.
+puzzles.title: Premier coup d’œil
+puzzles.intro: Les réponses sont à l’envers en bas.
+puzzles.q1.prompt: Quelle est cette tuile ?
+puzzles.q1.answer: Dragon Vert
+puzzles.q1.why: Le caractère vert, c’est Hatsu.
+puzzles.q2.prompt: "{player4} attend une tuile. Laquelle ?"
+puzzles.q2.answer: 9s ou 1z
+puzzles.q2.why: Chaque paire peut devenir un brelan.

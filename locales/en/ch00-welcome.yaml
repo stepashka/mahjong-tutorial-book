@@ -1,0 +1,56 @@
+title: Welcome to Riichi Mahjong
+subtitle: What the game is, how a round works, and how we learn real Japanese Mahjong step by step.
+intro: "Mahjong is one of the world's great tabletop games — part pattern-building, part reading clues on the table, and part joyful suspense. This family guide walks through the real Japanese version, **Riichi Mahjong**, in eleven short, bite-sized steps."
+
+dedication_title: "A Note From the Author"
+dedication_p1: "Made for **{player2}**, **{player1}**, **{player3}**, **{player4}**, **{grandma}**, and **{grandpa}** with help from **Claude** and **Gemini**."
+dedication_p2: "A quick encouragement before we begin: I still look up scores on the cheat sheet, don't remember all the Japanese pattern names, and haven't mastered the very last chapter's bonus rules yet — and I still play full, lively games with everyone! You never have to memorize the whole book to jump in. I'm really looking forward to playing with all of you!"
+
+big_picture_heading: The Big Picture — How Mahjong Works
+big_picture_p1: "Three or four players sit around a table, each keeping a hidden row of carved tiles standing in front of them. (Our practice steps in this book also work nicely with 2 to 4 players so anyone can practice anytime!) A full Mahjong set has **three numbered suits** plus special **Dragon** and **Wind** tiles."
+big_picture_p2: "On your turn, you draw one tile from the center, try to organize your hand into neat groups of three plus one pair, and discard one tile face-up. Because turns and dice counting move **counter-clockwise** and the starting seat rotates between hands, new players often forget *\"whose turn is next?\"* or *\"whose wall do we open?\"* — that is exactly why our printable **Wind Compass** sits right in the middle of the table to remind everyone at a glance!"
+
+world_of_mahjong_heading: Mahjong Around the World
+world_of_mahjong_p1: "Real Mahjong is **not** the solo tile-matching solitaire puzzle on phones and computers. It is a social tabletop game — closer in spirit to Rummy or Poker, played with tactile tiles instead of cards."
+world_of_mahjong_p2: "Born in China in the 1800s, Mahjong spread across Asia and now has lively clubs and family tables all over Europe and the Americas. Four main styles exist today:"
+mahjong_styles_list:
+  - "**Chinese Classical & Competition Mahjong (MCR):** The traditional roots and modern international version with 81 hand patterns."
+  - "**Hong Kong (Cantonese) Mahjong:** Fast, social, and popular at family gatherings."
+  - "**American Mahjong:** Played with tile racks, jokers, and an official yearly pattern card."
+  - "**Japanese Riichi Mahjong:** Famous worldwide for its clean strategy, clever defense, and suspenseful ready calls — the version inside our box."
+
+how_book_works_heading: How This Guide Works
+how_book_works_p1: "Instead of pouring all 136 tiles and every rule onto the table at once, we add just one small piece at a time:"
+book_structure_list:
+  - "**Grow the tiles gradually:** Step 1 starts with only **two easy suits (72 tiles)** and 4-tile hands so rounds finish in minutes. We add Dragons in Step 3, Winds in Step 4, and the final numbered suit in Step 5."
+  - "**See it → Practice it → Play it:** Every step starts with clear visual examples, gives 5–6 bite-sized exercises, and finishes with a playable Training Game."
+  - "**Highlighted terms:** Official Japanese terms appear with a dotted underline — like [[Tsumo]] — are explained the moment they appear, and live alphabetically in the Cheat Sheet Glossary."
+
+companions_heading: Three Printable Companions Included
+companions_list:
+  - "**Square & Triangle Wind Compass (2 pages):** Put Page 1 (Square, 4 players) or Page 2 (Triangle, 3 players) right in the center of the table. Every edge faces its player so everyone reads their dice numbers right-side up and lines discards neatly along their side."
+  - "**Visual Cheat Sheet & Reference Booklet:** Our all-in-one tabletop guide with large 1-column Yaku hand diagrams, Tile & Kanji Decoder, 4P & 3P payout tables, optional Fu workshop, and complete A–Z Glossary."
+  - "**Separate Answer Key Booklet:** Keeps every exercise answer and explanation in its own file so nobody accidentally peeks."
+
+roadmap_heading: The Eleven Bite-Sized Steps
+roadmap_intro: "Go at your own pace — you can easily breeze through two or three steps in a single afternoon, or replay a favorite mini-game as often as you like."
+roadmap_table_title: Step-by-Step Progression
+roadmap_headers:
+  - Step
+  - Tiles Used
+  - New Idea & Training Game
+roadmap_rows:
+  - ["Step 1", "72 tiles (Circles & Bamboo)", "Open the box, build your first groups, spot waits, and call winning hands (\"Tsumo!\" & \"Ron!\") → **4 + 1 Mini-Mahjong**"]
+  - ["Step 2", "72 tiles (Circles & Bamboo)", "Claim another player's discard for a sequence (Chii) and try your first middle-number pattern → **7 + 1 With Chii**"]
+  - ["Step 3", "84 tiles (+ 3 Dragons)", "Meet the three Dragon tiles and claim discards from anyone to make a triplet (Pon) → **Dragon Hunt 7 + 1**"]
+  - ["Step 4", "100 tiles (+ 4 Winds)", "Meet the four Winds, table seating, and why East & West look swapped → **Four Winds 10 + 1**"]
+  - ["Step 5", "136 tiles (+ Numbers 1–9)", "Add the final suit of Chinese numerals 1–9 and play with all 136 tiles → **Full-Set 10 + 1**"]
+  - ["Step 6", "136 tiles (Full set)", "Mix tiles, build walls together, roll 2 dice to deal, and play full 13-tile hands → **13-Tile Warmup**"]
+  - ["Step 7", "136 tiles", "Build real winning hand patterns (Yaku) and avoid getting stuck without one → **Yaku Hunters**"]
+  - ["Step 8", "108 tiles (2m–8m out)", "Play fast 3-player matches using the Triangle Compass (Sanma) → **Three at the Table**"]
+  - ["Step 9", "136 or 108 tiles", "Declare \"Riichi!\" when ready, unpack scoring sticks, and pay real points → **First East Round**"]
+  - ["Step 10", "136 or 108 tiles", "Unlock bonus Dora tiles, swap in the red fives, and peel North Winds in 3-player → **Dora Dash**"]
+  - ["Step 11", "136 or 108 tiles", "Hidden bonus tiles, four-of-a-kind calls, draws, and safe defense → **Full Family Match**"]
+
+pacing_tip_title: Ready to Open the Box?
+pacing_tip_body: "Turn to **Step 1** right now — pull out only Circles and Bamboo (72 tiles), leave everything else neatly in the box, and you will be playing real 4-tile hands in minutes!"

@@ -1,0 +1,61 @@
+id: ch00-welcome
+stepNumber: null
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: callout
+    variant: family_scene
+    titleKey: dedication_title
+    bodyKeys:
+      - dedication_p1
+      - dedication_p2
+
+  - type: heading
+    level: 2
+    textKey: big_picture_heading
+  - type: paragraph
+    textKey: big_picture_p1
+  - type: paragraph
+    textKey: big_picture_p2
+
+  - type: heading
+    level: 2
+    textKey: world_of_mahjong_heading
+  - type: paragraph
+    textKey: world_of_mahjong_p1
+  - type: paragraph
+    textKey: world_of_mahjong_p2
+  - type: list
+    itemsKey: mahjong_styles_list
+
+  - type: heading
+    level: 2
+    textKey: how_book_works_heading
+  - type: paragraph
+    textKey: how_book_works_p1
+  - type: list
+    itemsKey: book_structure_list
+
+  - type: heading
+    level: 2
+    textKey: companions_heading
+  - type: list
+    itemsKey: companions_list
+
+  - type: heading
+    level: 2
+    textKey: roadmap_heading
+  - type: paragraph
+    textKey: roadmap_intro
+  - type: table
+    titleKey: roadmap_table_title
+    headersKey: roadmap_headers
+    rowsKey: roadmap_rows
+
+  - type: callout
+    variant: tip
+    titleKey: pacing_tip_title
+    bodyKeys:
+      - pacing_tip_body

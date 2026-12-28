@@ -1,0 +1,126 @@
+id: ch07-yaku-patterns
+stepNumber: 7
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: heading
+    level: 2
+    textKey: golden_rule_heading
+  - type: paragraph
+    textKey: golden_rule_p1
+  - type: callout
+    variant: family_scene
+    titleKey: author_note_title
+    bodyKeys:
+      - author_note_body
+  - type: callout
+    variant: poker_bridge
+    titleKey: poker_yaku_title
+    bodyKeys:
+      - poker_yaku_body
+
+  - type: heading
+    level: 2
+    textKey: already_know_heading
+  - type: paragraph
+    textKey: already_know_p1
+
+  - type: heading
+    level: 3
+    textKey: pinfu_heading
+  - type: paragraph
+    textKey: pinfu_p1
+  - type: hand_diagram
+    titleKey: pinfu_title
+    captionKey: pinfu_caption
+    dsl: 234m 345p 678s 55m 23s + ron(4s)
+    tileWidth: 38
+
+  - type: heading
+    level: 3
+    textKey: chiitoitsu_heading
+  - type: paragraph
+    textKey: chiitoitsu_p1
+  - type: hand_diagram
+    titleKey: chiitoitsu_title
+    captionKey: chiitoitsu_caption
+    dsl: 11m 33m 55p 77p 22s 99s 6z + ron(6z)
+    tileWidth: 38
+
+  - type: heading
+    level: 3
+    textKey: honitsu_tsumo_heading
+  - type: paragraph
+    textKey: honitsu_tsumo_p1
+  - type: hand_diagram
+    titleKey: honitsu_title
+    captionKey: honitsu_caption
+    dsl: 123p 555p 789p 11z 66z + ron(6z)
+    tileWidth: 38
+
+  - type: callout
+    variant: watch_out
+    titleKey: no_yaku_trap_title
+    bodyKeys:
+      - no_yaku_trap_p1
+      - no_yaku_trap_p2
+
+  - type: puzzle_set
+    id: ch07-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch07-p1-no-yaku
+        promptKey: p1_prompt
+        handDsl: 123m 456p 44p 67s + ron(8s) | chi(345s)
+        questionType: yaku
+        acceptedAnswers: ["no"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch07-p2-yakuhai
+        promptKey: p2_prompt
+        handDsl: 123m 789p 34s 99s + ron(5s) | pon(5z,across)
+        questionType: yaku
+        acceptedAnswers: ["yakuhai"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch07-p3-chiitoi
+        promptKey: p3_prompt
+        handDsl: 22m 44m 66p 88p 11s 99s 3z + tsumo(3z)
+        questionType: yaku
+        acceptedAnswers: ["chiitoitsu"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch07-p4-honitsu
+        promptKey: p4_prompt
+        handDsl: 234s 567s 88s 66z + ron(6z) | pon(1z,left)
+        questionType: yaku
+        acceptedAnswers: ["honitsu"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch07-p5-open-tanyao
+        promptKey: p5_prompt
+        handDsl: 234m 456p 66s 78s + ron(6s) | chi(345p)
+        questionType: yaku
+        acceptedAnswers: ["tanyao"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg07-yaku-hunters
+    titleKey: tg7_title
+    subtitleKey: tg7_subtitle
+    playersKey: tg7_players
+    goalKey: tg7_goal
+    setupKeys:
+      - tg7_setup_1
+      - tg7_setup_2
+    rulesKeys:
+      - tg7_rule_1
+      - tg7_rule_2
+      - tg7_rule_3
+    winConditionKey: tg7_win_condition
+    exampleHandDsl: 234m 456p 567s 66m 34p + ron(5p)
+    exampleCaptionKey: tg7_example_caption

@@ -1,0 +1,103 @@
+title: "Mixing, Building Walls Together, Dice & Full 13-Tile Hands"
+subtitle: Unpacking the two dice and Square 4-Player Wind Compass to build real walls and play full 4-Meld + 1-Pair hands.
+intro: "You now read all 136 tiles and know [[Tsumo]], [[Ron]], [[Pon]], and [[Chii]]! In Step 6 we bring out the **two dice** and our **Square 4-Player Wind Compass**, learn how everyone mixes and builds the four yellow-backed walls together, and step up to full **13 + 1 hands (4 Melds + 1 Pair)**."
+
+seats_and_compass_heading: "Picking Seats & Placing the Square Compass"
+seats_and_compass_p1: "Standard 4-player Riichi Mahjong is called **[[Yonma]] (4-player game)**. Lay Page 1 of the **Tabletop Wind Compass** — the **Square 4-Player Compass** — right in the center of the table so each side faces one player."
+seat_pick_steps:
+  - "Take one East, South, West, and North Wind tile, turn them yellow-backs-up, and mix them."
+  - "Each player draws one tile. Whoever draws **East (`東`)** is the first **dealer** — point the gold **EAST** side of the Square Compass directly toward that player."
+  - "South sits on East's **right**, West sits **across**, and North sits on East's **left** (going counter-clockwise)."
+
+mix_and_build_heading: "Mixing & Building the 4 Walls Together"
+mix_and_build_p1: "Mixing and building walls is a fun team ritual between every hand — nobody has to rush alone!"
+wall_build_steps:
+  - "**Chaotic mix first:** Push all 136 tiles into the middle and wash them around chaotically with flat hands so old melds break up completely."
+  - "**Flip all yellow backs up & give a gentle extra mix:** Flip every tile face-down (yellow side up) and swirl them gently once more so nobody remembers where any tile went."
+  - "**Build 4 walls together (`17 stacks × 2 high`):** Each player builds a straight row of **17 tiles wide and 2 tiles tall** (34 tiles per side × 4 = 136 tiles). If you finish your wall first, reach over and help whoever is still finishing theirs!"
+  - "**Roll 2 dice & find the starting wall:** East rolls both dice and adds the dots together. Count **counter-clockwise** around the table starting with **East = 1** (`East → South → West → North → East…`) to find whose wall opens — or simply glance at the numbers printed right on the Square Compass as a quick helper!"
+  - "**Count from the right edge & mark the 7-stack [[Dead Wall]]:** On the chosen wall, count the dice total starting from the **outer right edge** (1, 2, 3…) and push a clean gap right after that stack. The **7 double-high stacks (14 tiles)** immediately to the right of the gap form the **[[Dead Wall]]**. If fewer than 7 stacks remain on that wall, simply continue counting around the corner onto the neighboring wall!"
+
+wall_strip_title: "Four Visual Steps: Mix, Build, Roll & Split the Wall"
+wall_strip_caption: "Example with a roll of 1 + 4 = 5: East's wall opens (1, 5, 9). Count 5 stacks from the right edge to open the gap — then count 7 stacks to the right of the gap for the Dead Wall, wrapping 5 + 2 stacks cleanly around the corner onto the neighboring wall."
+wall_strip_labels:
+  step1Title: "Mix & flip yellow backs up"
+  step1Caption: "Wash chaotically, flip face-down, then give a gentle extra mix."
+  step2Title: "Build 4 walls (17 × 2)"
+  step2Caption: "17 stacks wide, 2 tiles tall — fast builders help teammates!"
+  step3Title: "Roll 2 dice → pick starting wall"
+  step3Caption: "Count counter-clockwise from East = 1 to find whose wall opens."
+  step3DiceCaption: "1 + 4 = 5 → East's wall!"
+  windE: "E"
+  windS: "S"
+  windW: "W"
+  windN: "N"
+  step4Title: "Count 5 from right & wrap Dead Wall"
+  step4Caption: "Dead Wall = 7 stacks right of split (5 + 2 around the corner)."
+  countArrowLabel: "Count 5 from right"
+  deadWallLabel: "Dead Wall: 7 stacks (5 + 2)"
+  drawArrowLabel: "← Deal 4-4-4-1 this way"
+
+full_table_heading: "The Full Playing Table Mid-Game (From Above)"
+full_table_p1: "Here is how the whole table looks about 6 turns into a real hand: players have already drawn tiles from the live walls (leaving empty spaces where stacks were taken), each player has lined up 6 discards neatly along their side of the Square Compass, and the 7-stack Dead Wall sits untouched at the top:"
+full_table_title: "Top-Down View of a 4-Player Table (6 Turns In)"
+full_table_caption: "All four layers in real play: 13-tile hands on the outside → partially drawn yellow walls (plus the 7-stack gold Dead Wall) → 6-tile discard rows right against each edge of the Square Compass → Square Compass in the center."
+full_table_labels:
+  seat0: "East (Dealer)"
+  seat1: "South"
+  seat2: "West"
+  seat3: "North"
+  wallLabel: "Walls (17 × 2)"
+  deadWallLabel: "Dead Wall (14)"
+  compassLabel: "Compass"
+  discardsLabel: "6-tile discards"
+  handsLabel: "13-tile hands"
+
+dead_wall_title: Close-Up of the 14-Tile [[Dead Wall]]
+dead_wall_caption: "The 7 stacks (14 tiles) to the right of the wall break stay untouched during normal play. In Step 10 we will flip the 3rd upper tile from the right face-up as a bonus indicator!"
+dead_wall_labels:
+  deadWall: "Dead Wall (7 stacks = 14 tiles)"
+  doraIndicator: "Bonus Indicator (Step 10)"
+  replacement: "Replacement Draws (4 tiles)"
+  liveWall: "Live Wall (draw ←)"
+
+dealing_and_rotation_heading: "How to Deal (4 + 4 + 4 + 1) & Rotating East"
+dealing_and_rotation_p1: "Dealing happens in fast, tidy blocks starting immediately to the **left of the split** (drawing clockwise around the wall while handing tiles counter-clockwise around the players): **Round 1:** East takes 2 stacks (4 tiles), then South takes 4, West takes 4, North takes 4. **Rounds 2 & 3:** Repeat twice more so everyone holds **12 tiles** (`4 + 4 + 4`). **Final touch:** East takes **2 tiles** (top tile of the 1st and 3rd stack, or simply the next 2 tiles → **14 tiles** to start!), then South, West, and North each take **1 final tile** (**13 tiles** each). East discards first! If East wins, East stays dealer; if anyone else wins, rotate the Square Compass one quarter-turn counter-clockwise."
+full_14_title: A Complete 13 + 1 Winning Hand (4 Melds + 1 Pair)
+full_14_caption: "Four completed melds (`1-2-3m`, `4-5-6p`, `7-8-9s`, `2-2-2p`) + Pair (`5-5s`) completed by [[Tsumo]] (own draw)."
+bracket_meld_1: Meld 1
+bracket_meld_2: Meld 2
+bracket_meld_3: Meld 3
+bracket_meld_4: Meld 4
+
+puzzles_title: Quick Exercises — Step 6
+puzzles_intro: "Check wall-breaking, Dead Wall size, and 14-tile hand counts before building your first walls."
+p1_prompt: "{player4} is East dealer and rolls **3 + 4 = 7** on the two dice. Which player's wall opens, and how many stacks from the right end do we count?"
+p1_answer: "West's wall (across from East), 7 stacks from the right."
+p1_explanation: "Counting counter-clockwise from East = 1: 1 East, 2 South, 3 West, 4 North, 5 East, 6 South, **7 West**!"
+p2_prompt: "On the next hand, {grandma} is East dealer and rolls **6 + 6 = 12**. Whose wall opens?"
+p2_answer: "North's wall (on East's left), 12 stacks from the right."
+p2_explanation: "North's dice totals on the 4-player Square Compass are **4, 8, and 12**."
+p3_prompt: "{player2} is East dealer and rolls **2 + 3 = 5**. Whose wall opens?"
+p3_answer: "East's own wall (her own wall!), 5 stacks from the right."
+p3_explanation: "1 East, 2 South, 3 West, 4 North, **5 East** — East's dice totals are **5 and 9**."
+p4_prompt: "After splitting the wall, how many double-high stacks (and how many total tiles) to the right of the break stay reserved as the **[[Dead Wall]]**?"
+p4_answer: "**7 stacks (14 tiles)** stay reserved as the [[Dead Wall]]."
+p4_explanation: "Always keep 7 stacks × 2 tiles = 14 tiles untouched to the right of the gap."
+p5_prompt: "{player2} called [[Pon]] on South Wind earlier and now claims `6s` by [[Ron]]. Does she have a valid 14-tile winning shape (4 Melds + 1 Pair)?"
+p5_answer: "Yes — valid 4 Melds + 1 Pair (14 tiles)!"
+p5_explanation: "`2-3-4m` (Meld 1), `5-6-7p` (Meld 2), `4-5-6s` (Meld 3), open [[Pon]] of South (Meld 4), and `8-8s` (Pair) = 14 tiles."
+
+tg6_title: "Training Game 6: Full 13-Tile Warmup (4 Players)"
+tg6_subtitle: Real yellow-backed walls, 2-dice breaks, Square Compass discard rows, and 4 Melds + 1 Pair!
+tg6_players: "4 players"
+tg6_goal: "Complete a full **13 + 1 hand (4 Melds + 1 Pair)** using real walls and dice."
+tg6_setup_1: "Put the **Square 4-Player Wind Compass** in the center and pick seats."
+tg6_setup_2: "Mix chaotically → flip yellow backs up → build four 17-stack walls together (help teammates!) → roll 2 dice → split wall → leave the 7-stack [[Dead Wall]] untouched → deal 13 tiles each (14 for East)."
+tg6_setup_3: "Place your discards in neat 6-tile rows straight along your side of the Square Compass."
+tg6_rule_1: "Play counter-clockwise: draw from the live wall, check for **[[Tsumo]]**, or discard 1 tile."
+tg6_rule_2: "Call **[[Pon]]** (ANY player), **[[Chii]]** (**LEFT** player only), or **[[Ron]]** (ANY player to win)."
+tg6_rule_3: "If the live wall runs down to the 14-tile [[Dead Wall]] with no winner, it is a draw — mix, rebuild walls, and rotate East."
+tg6_rule_4: "Keep a simple 1-point tally per win while wall building and 13-tile hands become second nature."
+tg6_win_condition: "First player to show **4 Melds + 1 Pair** wins the hand. Play one full loop so everyone tries being East!"
+tg6_example_caption: "Full 13 + 1 win by [[Tsumo]]: `2-3-4m` + `3-4-5p` + `6-7-8s` + `East-East-East` + Pair `4-4p`."

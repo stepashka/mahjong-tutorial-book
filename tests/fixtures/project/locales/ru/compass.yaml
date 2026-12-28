@@ -1,0 +1,47 @@
+docTitle: Настольный компас ветров
+docSubtitle: Кубики и рассадка
+windNames: { east: Восток, south: Юг, west: Запад, north: Север }
+dealerBadge: Д
+fourPlayer:
+  headerTitle: Четыре игрока · Ёнма
+  headerBadge: 4И
+  headerSubtitle: Положите лист в центр стола. Ходы идут против часовой стрелки.
+  compass:
+    centerTitle: "КОМПАС ВЕТРОВ\nНА 4 ИГРОКА"
+    centerSubtitle: Ходы — против часовой стрелки
+    diceHint: Дилер бросает оба кубика
+    startBadge: старт
+    seats:
+      east: { name: Восток, role: Дилер, positionHint: Бросает кубики первым }
+      south: { name: Юг, positionHint: Справа от дилера }
+      west: { name: Запад, positionHint: Напротив дилера }
+      north: { name: Север, positionHint: Слева от дилера }
+  setupStripTitle: Подготовка в четыре шага
+  setupSteps:
+    - { number: "1", title: Бросьте 2 кубика, detail: "Дилер считает места против часовой стрелки от Востока." }
+    - { number: "2", title: Выберите стену, detail: "Игрок, на котором закончился счёт, ломает свою стену." }
+    - { number: "3", title: Считайте справа, detail: "Отсчитайте столько же стопок от правого края стены." }
+    - { number: "4", title: Раздача и мёртвая стена, detail: "7 стопок слева от разлома — мёртвая стена из 14 тайлов." }
+  rotationTitle: Кто сдаёт дальше?
+  rotationCaption: Если дилер не выиграл, раздача переходит игроку справа.
+threePlayer:
+  headerTitle: Три игрока · Санма
+  headerBadge: 3И
+  headerSubtitle: Тот же стол, одно место пустое. Севера здесь нет.
+  compass:
+    centerTitle: "КОМПАС ВЕТРОВ\nНА 3 ИГРОКА"
+    centerSubtitle: Ходы — против часовой стрелки
+    diceHint: Дилер бросает оба кубика
+    startBadge: старт
+    seats:
+      east: { name: Восток, role: Дилер, positionHint: Бросает кубики первым }
+      south: { name: Юг, positionHint: Справа от дилера }
+      west: { name: Запад, positionHint: Слева от дилера }
+  remindersTitle: Памятка санмы
+  reminders:
+    - { badge: 2m–8m, title: Уберите эти тайлы, detail: "Отложите 2m–8m до того, как строить стену." }
+    - { badge: Без чии, title: Без последовательностей, detail: "Можно пон и кан, но никогда — чии." }
+    - { badge: Кита, title: Отложите Север, detail: "Отложите Север и доберите тайл. Он считается дорой." }
+    - { badge: Старт, title: Те же кубики, detail: "Бросок, счёт мест и разлом стены — как вчетвером." }
+  rotationTitle: Кто сдаёт дальше?
+  rotationCaption: Если дилер не выиграл, раздача переходит игроку справа.

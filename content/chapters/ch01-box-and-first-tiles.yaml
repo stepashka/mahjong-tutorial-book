@@ -1,0 +1,272 @@
+id: ch01-box-and-first-tiles
+stepNumber: 1
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - type: heading
+    level: 2
+    textKey: box_heading
+  - type: paragraph
+    textKey: box_intro
+  - type: box_inventory
+    titleKey: box_inventory_title
+    items:
+      - tiles: [1p, 1s, 1m, 0p]
+        nameKey: box_tiles_name
+        countKey: box_tiles_count
+        descKey: box_tiles_desc
+      - icon: tenbou
+        nameKey: box_tenbou_name
+        countKey: box_tenbou_count
+        descKey: box_tenbou_desc
+      - icon: dice
+        nameKey: box_dice_name
+        countKey: box_dice_count
+        descKey: box_dice_desc
+      - icon: marker
+        nameKey: box_marker_name
+        countKey: box_marker_count
+        descKey: box_marker_desc
+
+  - type: heading
+    level: 2
+    textKey: first_two_suits_heading
+  - type: paragraph
+    textKey: first_two_suits_p1
+  - type: callout
+    variant: tip
+    titleKey: labels_note_title
+    bodyKeys:
+      - labels_note_body
+
+  - type: heading
+    level: 3
+    textKey: pinzu_heading
+  - type: paragraph
+    textKey: pinzu_p1
+  - type: tile_row
+    titleKey: pinzu_row_title
+    tileWidth: 44
+    showCaptions: true
+    items:
+      - { tile: 1p }
+      - { tile: 2p }
+      - { tile: 3p }
+      - { tile: 4p }
+      - { tile: 5p }
+      - { tile: 6p }
+      - { tile: 7p }
+      - { tile: 8p }
+      - { tile: 9p }
+
+  - type: heading
+    level: 3
+    textKey: souzu_heading
+  - type: paragraph
+    textKey: souzu_p1
+  - type: tile_row
+    titleKey: souzu_row_title
+    tileWidth: 44
+    showCaptions: true
+    items:
+      - { tile: 1s, highlighted: true }
+      - { tile: 2s }
+      - { tile: 3s }
+      - { tile: 4s }
+      - { tile: 5s }
+      - { tile: 6s }
+      - { tile: 7s }
+      - { tile: 8s }
+      - { tile: 9s }
+
+  - type: callout
+    variant: watch_out
+    titleKey: ink_color_title
+    bodyKeys:
+      - ink_color_body
+
+  - type: heading
+    level: 2
+    textKey: building_blocks_heading
+  - type: paragraph
+    textKey: building_blocks_intro
+
+  - type: hand_diagram
+    titleKey: sequence_title
+    captionKey: sequence_caption
+    dsl: 234p
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 2, labelKey: bracket_sequence }
+
+  - type: hand_diagram
+    titleKey: triplet_title
+    captionKey: triplet_caption
+    dsl: 777s
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 2, labelKey: bracket_triplet }
+
+  - type: hand_diagram
+    titleKey: pair_title
+    captionKey: pair_caption
+    dsl: 66p
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 1, labelKey: bracket_pair }
+
+  - type: callout
+    variant: watch_out
+    titleKey: no_wrap_title
+    bodyKeys:
+      - no_wrap_body
+
+  - type: heading
+    level: 2
+    textKey: waits_and_win_heading
+  - type: paragraph
+    textKey: waits_and_win_p1
+
+  - type: hand_diagram
+    titleKey: wait_seq_title
+    captionKey: wait_seq_caption
+    dsl: 45s 88p
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 1, labelKey: bracket_wait_seq }
+      - { startIndex: 2, endIndex: 3, labelKey: bracket_pair }
+
+  - type: hand_diagram
+    titleKey: wait_pair_title
+    captionKey: wait_pair_caption
+    dsl: 234p 7s
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 2, labelKey: bracket_sequence }
+      - { startIndex: 3, endIndex: 3, labelKey: bracket_wait_pair }
+
+  - type: hand_diagram
+    titleKey: wait_trip_title
+    captionKey: wait_trip_caption
+    dsl: 22p 66s
+    tileWidth: 46
+    showCaptions: true
+    brackets:
+      - { startIndex: 0, endIndex: 1, labelKey: bracket_pair_a }
+      - { startIndex: 2, endIndex: 3, labelKey: bracket_pair_b }
+
+  - type: callout
+    variant: family_scene
+    titleKey: tsumo_ron_scene_title
+    bodyKeys:
+      - tsumo_ron_scene_p1
+      - tsumo_ron_scene_p2
+
+  - type: puzzle_set
+    id: ch01-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch01-p1-peacock
+        promptKey: p1_prompt
+        tiles: [1p, 1s, 6p, 8s]
+        showCaptions: false
+        questionType: identify
+        acceptedAnswers: ["1p, 1s, 6p, 8s"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch01-p2-wait-seq
+        promptKey: p2_prompt
+        handDsl: 56p 33s
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 4p }
+          - { label: B, tile: 7p }
+          - { label: C, tile: 2s }
+          - { label: D, tile: 9p }
+        acceptedAnswers: ["A, B"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch01-p3-wait-pair
+        promptKey: p3_prompt
+        handDsl: 345s 2p
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 6s }
+          - { label: B, tile: 2p }
+          - { label: C, tile: 2s }
+          - { label: D, tile: 9p }
+        acceptedAnswers: ["B"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch01-p4-wait-trip
+        promptKey: p4_prompt
+        handDsl: 44p 88s
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 4p }
+          - { label: B, tile: 5p }
+          - { label: C, tile: 8s }
+          - { label: D, tile: 1s }
+        acceptedAnswers: ["A, C"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch01-p5-wait-middle
+        promptKey: p5_prompt
+        handDsl: 68s 55p
+        showCaptions: true
+        questionType: wait
+        choices:
+          - { label: A, tile: 5s }
+          - { label: B, tile: 7s }
+          - { label: C, tile: 9s }
+          - { label: D, tile: 6p }
+        acceptedAnswers: ["B"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+      - id: ch01-p6-nowrap
+        promptKey: p6_prompt
+        handDsl: 89p 1p 44s
+        showCaptions: true
+        questionType: valid_hand
+        acceptedAnswers: ["no"]
+        answerKey: p6_answer
+        explanationKey: p6_explanation
+
+  - type: table_setup
+    mode: first_turn
+    titleKey: first_turn_title
+    captionKey: first_turn_caption
+    handCount: 4
+    bottomHand: [2p, 3p, 4p, 7s]
+    labelsKey: first_turn_labels
+
+  - type: training_game
+    id: tg01-four-plus-one
+    titleKey: tg1_title
+    subtitleKey: tg1_subtitle
+    playersKey: tg1_players
+    goalKey: tg1_goal
+    setupKeys:
+      - tg1_setup_1
+      - tg1_setup_2
+      - tg1_setup_3
+      - tg1_setup_4
+    rulesKeys:
+      - tg1_rule_1
+      - tg1_rule_2
+      - tg1_rule_3
+      - tg1_rule_4
+    winConditionKey: tg1_win_condition
+    exampleHandDsl: 456p 8s + ron(8s)
+    exampleCaptionKey: tg1_example_caption

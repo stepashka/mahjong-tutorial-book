@@ -1,0 +1,217 @@
+entries:
+  - id: aka-dora
+    term: "Aka-Dora (Cinq rouge)"
+    reading: "赤ドラ"
+    shortMeaning: "Tuile 5 toute rouge valant +1 Han bonus"
+    definition: "Cinq rouges supplémentaires fournis dans notre coffret (un par famille numérotée). Gardez-les de côté aux Étapes 1 à 9 ; dès l'Étape 10, remplacez un 5 normal de chaque famille par son Cinq rouge pour +1 Han bonus par exemplaire (ne compte jamais comme un Yaku à lui seul)."
+    introducedStep: 10
+  - id: chii
+    term: "Chii"
+    reading: "チー"
+    shortMeaning: "Appeler la défausse du joueur de GAUCHE pour une suite"
+    definition: "Prendre la tuile tout juste défaussée par le joueur assis immédiatement à votre gauche pour compléter une suite de 3 chiffres consécutifs. Posée dans votre coin droit avec la tuile prise tournée de côté à gauche. Ouvre votre main ; interdit en Sanma à 3 joueurs."
+    introducedStep: 2
+  - id: meld
+    term: "Combinaison (Meld)"
+    reading: "面子"
+    shortMeaning: "Groupe complet de 3 tuiles (suite ou brelan)"
+    definition: "Soit trois chiffres qui se suivent dans la même famille (suite), soit trois tuiles identiques (brelan). Une main complète standard demande 4 combinaisons + 1 paire."
+    introducedStep: 1
+  - id: dora
+    term: "Dora"
+    reading: "ドラ"
+    shortMeaning: "Tuile bonus (+1 Han) désignée par le mur mort"
+    definition: "La tuile qui suit immédiatement l'indicateur de Dora face visible sur le mur mort (en bouclant 9→1, Nord→Est, Rouge→Blanc). Ajoute +1 Han par exemplaire dans une main gagnante, mais ne remplace jamais un Yaku."
+    introducedStep: 10
+  - id: terminals
+    term: "Extrêmes / Terminales (Routouhai)"
+    reading: "老頭牌"
+    shortMeaning: "Les 1 et les 9 aux extrémités des trois familles numérotées"
+    definition: "Les tuiles 1 et 9 des Cercles, des Bambous et des Caractères. Contrairement aux Simples (2–8), les Extrêmes se trouvent aux bouts de chaque famille et ne peuvent pas former de suite en bouclant."
+    introducedStep: 2
+  - id: fu
+    term: "Fu"
+    reading: "符"
+    shortMeaning: "Minipoints servant au calcul exact entre 1 et 4 Han"
+    definition: "Petits points liés à la structure de la main : combinaisons, paire et forme d'attente (souvent 30 ou 40 Fu, ou 25 Fu pour Sept Paires). Combinés aux Han sous le palier Mangan."
+    introducedStep: 9
+  - id: furiten
+    term: "Furiten"
+    reading: "振聴"
+    shortMeaning: "Règle de défausse sacrée — impossible de gagner par Ron"
+    definition: "Vous ne pouvez pas réclamer la défausse d'un autre joueur par Ron si l'une de vos tuiles gagnantes figure déjà dans votre propre défausse (ou si vous avez laissé passer une tuile gagnante). Vous pouvez toujours gagner par Tsumo."
+    introducedStep: 11
+  - id: genbutsu
+    term: "Genbutsu"
+    reading: "現物"
+    shortMeaning: "Tuile sûre à 100 % face à un joueur en Riichi"
+    definition: "Toute tuile déjà présente dans la défausse d'un joueur en Riichi (ou défaussée après son annonce de Riichi). Grâce au Furiten, il ne peut jamais appeler Ron dessus."
+    introducedStep: 11
+  - id: han
+    term: "Han"
+    reading: "翻"
+    shortMeaning: "Unité principale de score (double la valeur de la main)"
+    definition: "Points gagnés grâce aux Yaku et aux Dora bonus. Chaque Han supplémentaire double à peu près le gain de votre main jusqu'au palier Mangan (5 Han) et au-delà."
+    introducedStep: 7
+  - id: hanchan
+    term: "Hanchan"
+    reading: "半荘"
+    shortMeaning: "Partie complète standard : manche d'Est + manche de Sud"
+    definition: "Une partie complète couvrant une manche d'Est entière puis une manche de Sud entière (8 donnes minimum à 4 joueurs, 6 à 3 joueurs, plus les répétitions du donneur)."
+    introducedStep: 11
+  - id: honba
+    term: "Honba"
+    reading: "本場"
+    shortMeaning: "Compteur de répétition de manche (+300 points)"
+    definition: "Une baguette de 100 points posée par le donneur chaque fois qu'Est reste donneur ou qu'une donne se termine en match nul. Chaque Honba ajoute 300 points au prochain Ron (ou 100 par adversaire payeur en Tsumo)."
+    introducedStep: 11
+  - id: honors
+    term: "Honneurs (Jihai)"
+    reading: "字牌"
+    shortMeaning: "Les 7 tuiles non numérotées (4 Vents et 3 Dragons)"
+    definition: "Les Vents et les Dragons ne portent aucun chiffre : ils ne peuvent jamais former de suites, uniquement des paires et des brelans."
+    introducedStep: 3
+  - id: ippatsu
+    term: "Ippatsu"
+    reading: "一発"
+    shortMeaning: "+1 Han pour une victoire dans le tour qui suit le Riichi"
+    definition: "Un Yaku bonus de 1 Han accordé lorsque vous annoncez Riichi et gagnez avant votre toute prochaine pioche, à condition que personne n'appelle Pon, Chii, Kan ou Kita entre-temps."
+    introducedStep: 11
+  - id: kan
+    term: "Kan"
+    reading: "カン"
+    shortMeaning: "Combinaison de quatre tuiles identiques (carré)"
+    definition: "Déclarer les quatre exemplaires d'une même tuile (Kan fermé, Kan ouvert ou ajouté à un Pon ouvert). Piochez aussitôt une tuile de remplacement dans le mur mort et retournez un nouvel indicateur de Kan-Dora."
+    introducedStep: 11
+  - id: kita
+    term: "Kita (Poser le Nord)"
+    reading: "抜きドラ"
+    shortMeaning: "Mettre de côté un Vent Nord pour +1 Dora en Sanma"
+    definition: "En Sanma à 3 joueurs, posez un Vent Nord face visible à côté de votre main à votre tour pour gagner +1 Dora bonus et piocher une tuile de remplacement dans le mur mort. Garde votre main fermée."
+    introducedStep: 10
+  - id: closed-hand
+    term: "Main fermée (Menzen)"
+    reading: "門前"
+    shortMeaning: "Main sans aucune combinaison ouverte sur appel"
+    definition: "Une main construite uniquement à partir de vos propres pioches (un Kan fermé garde la main fermée). Nécessaire pour Riichi, Pinfu, Sept Paires et Tsumo main fermée."
+    introducedStep: 2
+  - id: open-hand
+    term: "Main ouverte"
+    reading: "副露"
+    shortMeaning: "Main comportant au moins un Pon, Chii ou Kan ouvert"
+    definition: "Une main dans laquelle vous avez pris la défausse d'un autre joueur et posé la combinaison face visible dans votre coin droit. Plus rapide à finir, mais ferme l'accès aux Yaku main fermée comme Riichi et Pinfu."
+    introducedStep: 2
+  - id: mangan
+    term: "Mangan"
+    reading: "満貫"
+    shortMeaning: "Premier grand palier limite (8 000 / 12 000 pts)"
+    definition: "Atteint à 5 Han (ou 4 Han avec 40+ Fu). Rapporte 8 000 points à un non-donneur et 12 000 points au donneur Est."
+    introducedStep: 9
+  - id: manzu
+    term: "Manzu (Caractères)"
+    reading: "萬子"
+    shortMeaning: "Famille numérotée aux kanji 1–9 au-dessus de 萬"
+    definition: "L'une des trois familles numérotées, marquée par un chiffre chinois noir en haut (dont le 5 bancaire formel 伍) et le symbole rouge 萬 dessous."
+    introducedStep: 5
+  - id: dead-wall
+    term: "Mur mort (Wanpai)"
+    reading: "王牌"
+    shortMeaning: "Les 14 tuiles réservées au bout du mur"
+    definition: "Sept piles de deux tuiles (14 tuiles) tenues à l'écart des pioches normales. Contient les indicateurs de Dora, les Ura-Dora en dessous et 4 tuiles de remplacement pour Kan et Kita."
+    introducedStep: 6
+  - id: pinzu
+    term: "Pinzu (Cercles)"
+    reading: "筒子"
+    shortMeaning: "Famille numérotée montrant 1 à 9 cercles"
+    definition: "L'une des trois familles numérotées : elle se lit en comptant les cercles ronds de 1 à 9."
+    introducedStep: 1
+  - id: pon
+    term: "Pon"
+    reading: "ポン"
+    shortMeaning: "Appeler la défausse de N'IMPORTE QUI pour un brelan"
+    definition: "Prendre une tuile fraîchement défaussée par n'importe quel joueur pour compléter un brelan de trois tuiles identiques. Posé dans votre coin droit avec une tuile tournée de côté vers celui qui l'a défaussée."
+    introducedStep: 3
+  - id: renchan
+    term: "Renchan"
+    reading: "連荘"
+    shortMeaning: "Le donneur reste Est pour une donne de plus"
+    definition: "Se produit quand le donneur Est gagne ou termine un match nul en Tenpai. Est garde son siège de donneur et ajoute une baguette de répétition Honba."
+    introducedStep: 11
+  - id: riichi
+    term: "Riichi"
+    reading: "立直"
+    shortMeaning: "Annonce main fermée prêt à gagner (+1 Han Yaku)"
+    definition: "Déclarer que votre main fermée n'est plus qu'à une tuile de la victoire (Tenpai), tourner votre défausse de côté et poser une baguette de 1 000 points. Verrouille votre main, garantit +1 Han et débloque Ura-Dora et Ippatsu."
+    introducedStep: 9
+  - id: ron
+    term: "Ron"
+    reading: "ロン"
+    shortMeaning: "Gagner en prenant la défausse d'un autre joueur"
+    definition: "Annoncer « Ron ! » lorsqu'un adversaire défausse la dernière tuile exacte qui complète votre main gagnante. Ce joueur paie seul l'intégralité des points."
+    introducedStep: 1
+  - id: ryuukyoku
+    term: "Ryuukyoku (Match nul)"
+    reading: "流局"
+    shortMeaning: "Fin de donne quand le mur vivant est épuisé"
+    definition: "Quand la dernière tuile jouable est piochée sans gagnant, chacun révèle s'il est en Tenpai ; les joueurs non-Tenpai paient une petite pénalité partagée aux joueurs Tenpai."
+    introducedStep: 11
+  - id: sanma
+    term: "Sanma"
+    reading: "三麻"
+    shortMeaning: "Riichi Mahjong officiel japonais à 3 joueurs"
+    definition: "Variante rapide à 3 joueurs jouée avec 108 tuiles (2m–8m retirés, 3 murs × 18 piles), boussole triangulaire, sans siège Nord, sans appel Chii, avec 35 000 points de départ et la règle Kita."
+    introducedStep: 8
+  - id: simples
+    term: "Simples (Chunchanpai)"
+    reading: "中張牌"
+    shortMeaning: "Tuiles numérotées du milieu, de 2 à 8"
+    definition: "Toutes les tuiles numérotées de 2 à 8 en Cercles, Bambous et Caractères — à l'exclusion des Extrêmes (1 et 9) et des Honneurs (Vents et Dragons). Indispensables pour Tanyao (Toutes Simples)."
+    introducedStep: 2
+  - id: souzu
+    term: "Souzu (Bambous)"
+    reading: "索子"
+    shortMeaning: "Famille montrant un Paon (1) et 2 à 9 tiges de bambou"
+    definition: "L'une des trois familles numérotées. Comptez les tiges de bambou de 2 à 9 ; le 1 de Bambou représente un petit Paon tout fier."
+    introducedStep: 1
+  - id: tenbou
+    term: "Tenbou"
+    reading: "点棒"
+    shortMeaning: "Baguettes de points (10 000 / 5 000 / 1 000 / 100)"
+    definition: "Fines baguettes couleur ivoire utilisées comme jetons pour compter les points, miser 1 000 points lors d'un Riichi et marquer les répétitions Honba de 100 points."
+    introducedStep: 9
+  - id: tenpai
+    term: "Tenpai"
+    reading: "聴牌"
+    shortMeaning: "Main prête — à une tuile de la victoire"
+    definition: "Votre main est entièrement assemblée à l'exception d'une seule dernière tuile. Toute tuile qui complète votre main est appelée votre attente."
+    introducedStep: 1
+  - id: tonpuusen
+    term: "Tonpuusen (Manche d'Est)"
+    reading: "東風戦"
+    shortMeaning: "Demi-partie rapide d'une seule manche d'Est"
+    definition: "Une partie vive où chaque joueur passe une fois donneur Est (4 donnes à 4 joueurs, 3 à 3 joueurs, plus les répétitions)."
+    introducedStep: 9
+  - id: tsumo
+    term: "Tsumo"
+    reading: "ツモ"
+    shortMeaning: "Gagner en piochant soi-même sa dernière tuile"
+    definition: "Annoncer « Tsumo ! » lorsque la tuile que vous piochez dans le mur complète votre main gagnante. Tous les autres joueurs partagent le paiement."
+    introducedStep: 1
+  - id: ura-dora
+    term: "Ura-Dora"
+    reading: "裏ドラ"
+    shortMeaning: "Dora bonus secret sous l'indicateur en cas de victoire après Riichi"
+    definition: "Chaque fois que vous gagnez après avoir annoncé Riichi, retournez la tuile située directement sous l'indicateur de Dora sur le mur mort pour un bonus surprise supplémentaire."
+    introducedStep: 11
+  - id: yaku
+    term: "Yaku"
+    reading: "役"
+    shortMeaning: "Figure gagnante obligatoire"
+    definition: "Une figure ou condition reconnue (comme Tanyao Toutes Simples, un brelan Yakuhai de Dragon/Vent ou Riichi) indispensable pour gagner une manche complète de Riichi."
+    introducedStep: 2
+  - id: yonma
+    term: "Yonma"
+    reading: "四麻"
+    shortMeaning: "Riichi Mahjong standard à 4 joueurs"
+    definition: "Le mahjong japonais classique à 4 joueurs joué avec les 136 tuiles (4 murs × 17 piles), boussole carrée, quatre sièges (Est, Sud, Ouest, Nord) et 25 000 points de départ."
+    introducedStep: 6

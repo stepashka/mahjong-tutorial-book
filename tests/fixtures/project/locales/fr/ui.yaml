@@ -1,0 +1,39 @@
+bookTitle: Le Riichi Mahjong en famille
+bookSubtitle: Un livre pas à pas pour la table de la cuisine
+editionBadge: Édition familiale
+familyLine: "Pour {player1}, {player2}, {player3}, {player4}, {grandma} et {grandpa}"
+tocTitle: Sommaire
+pagePrefix: ""
+stepLabel: "Étape {n}"
+welcomeLabel: Bienvenue
+appendixLabel: Annexe
+calloutLabels:
+  family_scene: À table
+  tip: Astuce
+  poker_bridge: Comme au poker
+  watch_out: Attention
+  rule_box: Règle
+trainingGameLabels:
+  heading: Jeu d’entraînement
+  players: Joueurs
+  goal: But
+  setup: Mise en place
+  rules: Règles
+  winCondition: On gagne quand
+puzzleLabels:
+  heading: Énigmes
+  answerKeyHeading: Vérifiez vos réponses
+  questionPrefix: Énigme
+  showAnswerHint: Retournez le livre pour vérifier
+tileCaptions:
+  1m: 1 Man
+  2m: 2 Man
+  3m: 3 Man
+  0m: 5 rouge
+  1z: Est
+  2z: Sud
+  5z: Blanc
+  6z: Vert
+drawnLabels: { win: Victoire, tsumo: Tsumo, ron: Ron, draw: Pioche }
+runningFooterLeft: Le Riichi Mahjong en famille
+runningFooterRight: Livre d’étude

@@ -1,0 +1,89 @@
+docTitle: "Aide-mémoire visuel et glossaire"
+docSubtitle: "Gardez ce guide illustré, ces tableaux de points et ce glossaire alphabétique à côté de votre siège pendant chaque partie."
+editionBadge: "Édition française"
+quickStartTitle: "Mémo rapide sur la table"
+kanjiDecoderTitle: "Décodeur de tuiles et kanji"
+kanjiManzuNote: "Caractères (Manzu) : lisez uniquement le chiffre noir en haut (1–9) ; notez que le 5 utilise le caractère formel `伍`."
+kanjiHonorsNote: "Vents (`東` Est, `南` Sud, `西` Ouest, `北` Nord) et Dragons (Blanc vierge, `發` vert foncé très orné, cible rouge `中`)."
+turnCallsTitle: "Sens du jeu et priorité des appels"
+turnCallsItems:
+  - "**Sens du jeu :** On tourne toujours en **sens antihoraire** (vers le joueur à votre droite)."
+  - "**Tour normal :** Piochez 1 tuile → vérifiez **Tsumo** → défaussez 1 tuile en rangées propres de 6."
+  - "**Appeler une défausse :** **Ron** (victoire) bat **Pon** (brelan) ou **Kan** (carré), qui battent **Chii** (suite uniquement depuis le joueur à votre **GAUCHE**)."
+  - "**Sanma à 3 joueurs :** Retirez 2m–8m (108 tuiles, 3 murs × 18 piles), **pas de Chii**, posez les Vents Nord en **Kita** (+1 Dora)."
+doraCycleTitle: "Cycles de bouclage des Dora"
+doraLabels:
+  numbersTitle: "Familles numérotées (chiffre suivant · 9 → 1)"
+  windsTitle: "Vents (E → S → O → N → E)"
+  dragonsTitle: "Dragons (Blanc → Vert → Rouge → Blanc)"
+  indicator: "Indicateur"
+  dora: "Dora (+1)"
+tenbouTitle: "Baguettes de points (Tenbou)"
+yakuGuideTitle: "Guide illustré des Yaku"
+yakuGuideIntro: "Toute main gagnante exige au moins **1 Yaku** (les Dora et les Cinq rouges ajoutent des Han, mais ne remplacent jamais un Yaku)."
+scoringTitle: "Tableaux rapides de points (4 joueurs & 3 joueurs)"
+scoringIntro: "Additionnez le total de **Han** (Yaku + Dora + Cinq rouges + Kita). La plupart des mains utilisent la colonne **30 Fu** ; les mains gagnées par Ron main fermée avec des brelans ou une attente serrée utilisent **40 Fu** ; Sept Paires vaut toujours **25 Fu**."
+fourPlayerTableTitle: "Gains rapides à 4 joueurs (Yonma)"
+fourPlayerHeaders:
+  - "Han / Palier"
+  - "Ron non-donneur"
+  - "Tsumo non-donneur (Autre / Donneur)"
+  - "Ron donneur"
+  - "Tsumo donneur (chacun)"
+fourPlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1 000 / 1 300", "300–500 / 400–700", "1 500 / 2 000", "500 / 700 chacun"]
+  - ["2 Han (25 Fu · 7 Paires)", "1 600", "400 / 800", "2 400", "800 chacun"]
+  - ["2 Han (30 / 40 Fu)", "2 000 / 2 600", "500–1 000 / 700–1 300", "2 900 / 3 900", "1 000 / 1 300 chacun"]
+  - ["3 Han (30 / 40 Fu)", "3 900 / 5 200", "1 000–2 000 / 1 300–2 600", "5 800 / 7 700", "2 000 / 2 600 chacun"]
+  - ["4 Han (30 Fu)", "7 700", "2 000 / 3 900", "11 600", "3 900 chacun"]
+  - ["Mangan (5 Han · ou 4H 40F)", "8 000", "2 000 / 4 000", "12 000", "4 000 chacun"]
+  - ["Haneman (6–7 Han)", "12 000", "3 000 / 6 000", "18 000", "6 000 chacun"]
+  - ["Baiman (8–10 Han)", "16 000", "4 000 / 8 000", "24 000", "8 000 chacun"]
+  - ["Sanbaiman (11–12 Han)", "24 000", "6 000 / 12 000", "36 000", "12 000 chacun"]
+  - ["Yakuman (13+ Han)", "32 000", "8 000 / 16 000", "48 000", "16 000 chacun"]
+threePlayerTableTitle: "Gains rapides à 3 joueurs (Sanma)"
+threePlayerHeaders:
+  - "Han / Palier"
+  - "Ron non-donneur"
+  - "Tsumo non-donneur (Autre / Donneur)"
+  - "Ron donneur"
+  - "Tsumo donneur (chacun des 2)"
+threePlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1 000 / 1 300", "300–500 / 400–700", "1 500 / 2 000", "500 / 700 chacun"]
+  - ["2 Han (25 Fu · 7 Paires)", "1 600", "400 / 800", "2 400", "800 chacun"]
+  - ["2 Han (30 / 40 Fu)", "2 000 / 2 600", "500–1 000 / 700–1 300", "2 900 / 3 900", "1 000 / 1 300 chacun"]
+  - ["3 Han (30 / 40 Fu)", "3 900 / 5 200", "1 000–2 000 / 1 300–2 600", "5 800 / 7 700", "2 000 / 2 600 chacun"]
+  - ["Mangan (5 Han · ou 4H 40F)", "8 000", "2 000 / 4 000", "12 000", "4 000 chacun"]
+  - ["Haneman (6–7 Han)", "12 000", "3 000 / 6 000", "18 000", "6 000 chacun"]
+  - ["Baiman (8–10 Han)", "16 000", "4 000 / 8 000", "24 000", "8 000 chacun"]
+  - ["Sanbaiman (11–12 Han)", "24 000", "6 000 / 12 000", "36 000", "12 000 chacun"]
+  - ["Yakuman (13+ Han)", "32 000", "8 000 / 16 000", "48 000", "16 000 chacun"]
+extraPayoutsTitle: "Bonus de points et règles de fin de manche"
+extraPayoutsItems:
+  - "**Honba (compteurs de répétition) :** Chaque baguette Honba ajoute **+300 pts** en Ron, ou **+100 pts par joueur payeur** en Tsumo (+300 à 4 joueurs, +200 à 3 joueurs)."
+  - "**Baguettes Riichi sur la table :** Le gagnant remporte toutes les baguettes Riichi de 1 000 points posées lors de la donne en cours ou des matchs nuls précédents."
+  - "**Match nul par épuisement (Ryuukyoku) :** Les joueurs qui ne sont PAS Tenpai paient un total de **3 000 pts** (4J) ou **2 000 pts** (3J), partagé également entre les joueurs Tenpai."
+fuTitle: "Atelier Fu (minipoints) — Précision optionnelle"
+fuIntro: "À partir de 5 Han (Mangan et plus), les Fu ne comptent jamais ! Sous 5 Han, la colonne rapide à 30 Fu suffit largement pour les parties détendues. Si vous souhaitez le calcul exact de tournoi, additionnez les Fu ci-dessous et **arrondissez À LA DIZAINE SUPÉRIEURE** (sauf Sept Paires = 25 Fu fixes, et Pinfu Tsumo = 20 Fu fixes)."
+fuHeaders:
+  - "Élément dans votre main"
+  - "Fu ajoutés"
+fuRows:
+  - ["Base d'une main gagnante", "+20 Fu"]
+  - ["Victoire par Ron main fermée (Menzen Ron)", "+10 Fu"]
+  - ["Victoire par Tsumo (sauf Pinfu Tsumo)", "+2 Fu"]
+  - ["Brelan ouvert de Simples (2–8) / Extrêmes ou Honneurs", "+2 Fu / +4 Fu"]
+  - ["Brelan fermé de Simples (2–8) / Extrêmes ou Honneurs", "+4 Fu / +8 Fu"]
+  - ["Kan ouvert de Simples (2–8) / Extrêmes ou Honneurs", "+8 Fu / +16 Fu"]
+  - ["Kan fermé de Simples (2–8) / Extrêmes ou Honneurs", "+16 Fu / +32 Fu"]
+  - ["Paire de valeur (Dragon, Vent du siège ou Vent du tour)", "+2 Fu (double Vent +4 Fu)"]
+  - ["Attente serrée (trou Kanchan, bord Penchan ou paire Tanki)", "+2 Fu"]
+  - ["Étape finale (sauf Sept Paires 25 Fu et Pinfu Tsumo 20 Fu)", "Arrondir à la dizaine supérieure (ex. 32 → 40 Fu)"]
+fuWorkedTitle: "Trois exemples calculés rapidement"
+fuWorkedItems:
+  - "**Pinfu + Riichi par Ron :** Base 20 + Ron fermé 10 + 0 bonus = **30 Fu** → 2 Han 30 Fu = **2 000 pts** (non-donneur)."
+  - "**Main fermée avec brelan fermé de Dragon Rouge + Ron :** Base 20 + Ron fermé 10 + Brelan d'Honneur fermé 8 = 38 → arrondi à **40 Fu** → 2 Han 40 Fu = **2 600 pts**."
+  - "**Sept Paires + Riichi (3 Han) :** Sept Paires vaut toujours **25 Fu** fixes (jamais arrondis) → 3 Han 25 Fu = **3 200 pts** (Ron non-donneur) / **4 800 pts** (Ron donneur)."
+glossaryTitle: "Glossaire alphabétique (A–Z)"
+glossaryIntro: "Chaque terme japonais et notion clé du mahjong utilisé dans le livre, classé par ordre alphabétique avec sa définition claire et l'Étape où il apparaît."
+footerNote: "Le Riichi Mahjong en famille · Aide-mémoire visuel et glossaire"

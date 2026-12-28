@@ -1,0 +1,39 @@
+title: Bienvenue à table
+subtitle: Ce qu’il y a dans la boîte et comment lire ce livre
+intro: "Ce livre enseigne le Riichi Mahjong pas à pas, pour que {player2} et {player1} jouent une vraie partie avec {grandma} dès l’étape 4."
+p1: "Chaque chapitre ajoute **une ou deux** idées. Essayez le *jeu d’entraînement* avant de continuer. Les mains s’écrivent `123m`."
+scene.title: Un dimanche après-midi
+scene.body: "{grandpa} ouvre la boîte et {player2} compte les dragons : quatre rouges, quatre verts, quatre blancs."
+box.title: Dans la boîte
+box.suits.name: Trois familles
+box.suits.count: 108 tuiles
+box.suits.desc: Caractères, cercles et bambous de 1 à 9, quatre de chaque.
+box.honors.name: Honneurs
+box.honors.count: 28 tuiles
+box.honors.desc: Quatre vents et trois dragons.
+box.dice.name: Dés
+box.dice.count: "2"
+box.dice.desc: Ils décident où ouvrir le mur.
+box.sticks.name: Baguettes de points
+box.sticks.count: 4 sortes
+box.sticks.desc: Les points s’échangent en baguettes, jamais sur papier.
+box.marker.name: Marqueur de tour
+box.marker.count: "1"
+box.marker.desc: Indique qui était le premier donneur.
+sticks.title: Les quatre baguettes
+sticks.caption: Chaque joueur commence avec 25 000 points.
+sticks.labels:
+  value10000: "10 000"
+  value5000: "5 000"
+  value1000: "1 000"
+  value100: "100"
+  nickname1000: un point rouge
+table.title: Nombre de tuiles
+table.headers: [Groupe, Sortes, Tuiles]
+table.rows:
+  - [Familles, "27", "108"]
+  - [Honneurs, "7", "28"]
+steps:
+  - "**Lisez** un chapitre ensemble."
+  - "**Jouez** le jeu d’entraînement."
+  - "**Vérifiez** les énigmes."

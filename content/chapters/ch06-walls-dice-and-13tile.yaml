@@ -1,0 +1,121 @@
+id: ch06-walls-dice-and-13tile
+stepNumber: 6
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: heading
+    level: 2
+    textKey: seats_and_compass_heading
+  - type: paragraph
+    textKey: seats_and_compass_p1
+  - type: list
+    ordered: true
+    itemsKey: seat_pick_steps
+
+  - type: heading
+    level: 2
+    textKey: mix_and_build_heading
+  - type: paragraph
+    textKey: mix_and_build_p1
+  - type: list
+    ordered: true
+    itemsKey: wall_build_steps
+
+  - type: wall_build_strip
+    titleKey: wall_strip_title
+    captionKey: wall_strip_caption
+    labelsKey: wall_strip_labels
+
+  - type: heading
+    level: 2
+    textKey: full_table_heading
+  - type: paragraph
+    textKey: full_table_p1
+
+  - type: table_setup
+    mode: full_wall
+    titleKey: full_table_title
+    captionKey: full_table_caption
+    bottomHand: [1m, 2m, 3m, 4p, 5p, 6p, 7s, 8s, 9s, 2p, 2p, 5s, 5s]
+    doraIndicator: 3p
+    labelsKey: full_table_labels
+
+  - type: dead_wall_diagram
+    titleKey: dead_wall_title
+    captionKey: dead_wall_caption
+    doraIndicator: 3p
+    labelsKey: dead_wall_labels
+
+  - type: heading
+    level: 2
+    textKey: dealing_and_rotation_heading
+  - type: paragraph
+    textKey: dealing_and_rotation_p1
+  - type: hand_diagram
+    titleKey: full_14_title
+    captionKey: full_14_caption
+    dsl: 123m 456p 789s 222p 5s + tsumo(5s)
+    tileWidth: 38
+    brackets:
+      - { startIndex: 0, endIndex: 2, labelKey: bracket_meld_1 }
+      - { startIndex: 3, endIndex: 5, labelKey: bracket_meld_2 }
+      - { startIndex: 6, endIndex: 8, labelKey: bracket_meld_3 }
+      - { startIndex: 9, endIndex: 11, labelKey: bracket_meld_4 }
+
+  - type: puzzle_set
+    id: ch06-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch06-p1-dice7
+        promptKey: p1_prompt
+        questionType: general
+        acceptedAnswers: ["west"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch06-p2-dice12
+        promptKey: p2_prompt
+        questionType: general
+        acceptedAnswers: ["north"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch06-p3-dice5
+        promptKey: p3_prompt
+        questionType: general
+        acceptedAnswers: ["east"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch06-p4-dead-wall
+        promptKey: p4_prompt
+        questionType: general
+        acceptedAnswers: ["7 stacks / 14 tiles"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch06-p5-hand-count
+        promptKey: p5_prompt
+        handDsl: 234m 567p 88s 45s + ron(6s) | pon(2z,right)
+        questionType: valid_hand
+        acceptedAnswers: ["yes"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg06-thirteen-tile-warmup
+    titleKey: tg6_title
+    subtitleKey: tg6_subtitle
+    playersKey: tg6_players
+    goalKey: tg6_goal
+    setupKeys:
+      - tg6_setup_1
+      - tg6_setup_2
+      - tg6_setup_3
+    rulesKeys:
+      - tg6_rule_1
+      - tg6_rule_2
+      - tg6_rule_3
+      - tg6_rule_4
+    winConditionKey: tg6_win_condition
+    exampleHandDsl: 234m 345p 678s 111z 4p + tsumo(4p)
+    exampleCaptionKey: tg6_example_caption

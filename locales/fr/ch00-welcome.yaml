@@ -1,0 +1,56 @@
+title: "Bienvenue dans le Riichi Mahjong"
+subtitle: "Ce qu'est le jeu, comment se déroule une manche et comment nous apprenons ensemble le vrai mahjong japonais étape par étape."
+intro: "Le mahjong est l'un des grands jeux de société du monde : un mélange de construction de combinaisons, de lecture d'indices sur la table et de joyeux suspense. Ce guide familial vous fait découvrir la véritable version japonaise, le **Riichi Mahjong**, en onze étapes courtes et faciles à suivre."
+
+dedication_title: "Un petit mot"
+dedication_p1: "Conçu pour **{player2}**, **{player1}**, **{player3}**, **{player4}**, **{grandma}** et **{grandpa}**, avec l'aide des assistants IA **Claude** et **Gemini**."
+dedication_p2: "Un petit encouragement avant de commencer : nul besoin de retenir tous les noms japonais des figures, de mémoriser les tableaux de points ou de maîtriser les règles bonus du dernier chapitre pour jouer des parties entières et très animées ! Nul besoin de retenir tout le livre pour se lancer."
+
+big_picture_heading: "Vue d'ensemble — Comment fonctionne le mahjong"
+big_picture_p1: "Trois ou quatre joueurs s'assoient autour d'une table, chacun cachant devant soi une rangée de tuiles gravées posées debout. (Nos étapes d'entraînement dans ce livre fonctionnent aussi très bien à 2, 3 ou 4 joueurs pour s'exercer à tout moment !) Un jeu complet de mahjong comprend **trois familles numérotées**, plus des tuiles spéciales de **Dragons** et de **Vents**."
+big_picture_p2: "À votre tour, vous piochez une tuile au centre, vous essayez d'organiser votre main en groupes de trois bien nets plus une paire, puis vous défaussez une tuile face visible. Comme les tours et le comptage des dés tournent en **sens antihoraire** et que le siège de départ tourne entre les donnes, les nouveaux joueurs oublient souvent *« à qui est-ce le tour ? »* ou *« quel mur ouvre-t-on ? »* — c'est exactement pour cela que notre **Boussole des Vents** imprimable se pose en plein centre de la table pour tout rappeler d'un coup d'œil !"
+
+world_of_mahjong_heading: "Le mahjong autour du monde"
+world_of_mahjong_p1: "Le vrai mahjong n'a **rien à voir** avec le casse-tête solitaire d'association de tuiles sur téléphone ou ordinateur. C'est un jeu de table convivial — bien plus proche du rami ou du poker dans l'esprit, joué avec de vraies tuiles agréables au toucher à la place des cartes."
+world_of_mahjong_p2: "Né en Chine au XIXe siècle, le mahjong s'est répandu dans toute l'Asie et rassemble aujourd'hui des clubs vivants et des tables familiales partout en Europe et en Amérique. Quatre grands styles existent aujourd'hui :"
+mahjong_styles_list:
+  - "**Mahjong chinois classique et de compétition (MCR) :** Les racines traditionnelles et la version internationale moderne aux 81 figures."
+  - "**Mahjong de Hong Kong (cantonais) :** Rapide, convivial et très populaire dans les réunions familiales."
+  - "**Mahjong américain :** Joué avec des chevalets, des jokers et une carte officielle de combinaisons renouvelée chaque année."
+  - "**Riichi Mahjong japonais :** Célèbre dans le monde entier pour sa stratégie limpide, sa défense astucieuse et ses annonces pleines de suspense — c'est la version de notre coffret."
+
+how_book_works_heading: "Comment fonctionne ce guide"
+how_book_works_p1: "Plutôt que de verser les 136 tuiles et toutes les règles d'un coup sur la table, nous n'ajoutons qu'une seule petite nouveauté à la fois :"
+book_structure_list:
+  - "**Ajouter les tuiles peu à peu :** L'Étape 1 démarre avec seulement **deux familles faciles (72 tuiles)** et des mains de 4 tuiles pour que les manches se jouent en quelques minutes. Nous ajoutons les Dragons à l'Étape 3, les Vents à l'Étape 4 et la dernière famille numérotée à l'Étape 5."
+  - "**Observer → S'exercer → Jouer :** Chaque étape commence par des exemples visuels clairs, propose 5 à 6 petits exercices rapides et se termine par une Partie d'entraînement prête à jouer."
+  - "**Termes mis en valeur :** Les termes japonais officiels apparaissent soulignés en pointillés — comme [[Tsumo]] —, sont expliqués dès leur première apparition et sont réunis par ordre alphabétique dans le glossaire de l'Aide-mémoire."
+
+companions_heading: "Trois compagnons imprimables inclus"
+companions_list:
+  - "**Boussole des Vents carrée et triangulaire (2 pages) :** Posez la page 1 (carrée, 4 joueurs) ou la page 2 (triangulaire, 3 joueurs) en plein centre de la table. Chaque côté fait face à son joueur afin que chacun lise ses chiffres de dés à l'endroit et aligne proprement sa défausse devant soi."
+  - "**Aide-mémoire visuel et glossaire :** Notre guide tout-en-un à garder sur la table, avec les schémas des Yaku en grande colonne, le décodeur de tuiles et kanji, les tableaux de points à 4 et 3 joueurs, l'atelier Fu optionnel et le glossaire complet de A à Z."
+  - "**Livret Corrigé séparé :** Rassemble toutes les réponses et explications des exercices dans un fichier à part, pour que personne ne jette un œil par accident."
+
+roadmap_heading: "Les onze étapes pas à pas"
+roadmap_intro: "Avancez à votre rythme : vous pouvez facilement parcourir deux ou trois étapes en un seul après-midi, ou rejouer autant que vous voulez à votre mini-partie préférée."
+roadmap_table_title: "Progression étape par étape"
+roadmap_headers:
+  - "Étape"
+  - "Tuiles utilisées"
+  - "Nouvelle notion et partie d'entraînement"
+roadmap_rows:
+  - ["Étape 1", "72 tuiles (Cercles et Bambous)", "Ouvrir le coffret, former vos premiers groupes, repérer les attentes et gagner (« Tsumo ! » et « Ron ! ») → **Mini-Mahjong 4 + 1**"]
+  - ["Étape 2", "72 tuiles (Cercles et Bambous)", "Prendre la défausse de gauche pour une suite (Chii) et découvrir votre première figure de chiffres du milieu → **7 + 1 avec Chii**"]
+  - ["Étape 3", "84 tuiles (+ 3 Dragons)", "Rencontrer les trois Dragons et prendre la défausse de n'importe qui pour un brelan (Pon) → **Chasse aux Dragons 7 + 1**"]
+  - ["Étape 4", "100 tuiles (+ 4 Vents)", "Découvrir les quatre Vents, le placement autour de la table et pourquoi Est et Ouest sont inversés → **Quatre Vents 10 + 1**"]
+  - ["Étape 5", "136 tuiles (+ Caractères 1–9)", "Ajouter la dernière famille aux chiffres chinois 1–9 et jouer avec les 136 tuiles → **Jeu complet 10 + 1**"]
+  - ["Étape 6", "136 tuiles (Jeu complet)", "Mélanger les tuiles, monter les murs ensemble, lancer 2 dés pour distribuer et jouer des mains de 13 tuiles → **Échauffement 13 tuiles**"]
+  - ["Étape 7", "136 tuiles", "Construire de vraies figures gagnantes (Yaku) et éviter le piège de la main sans Yaku → **Chasseurs de Yaku**"]
+  - ["Étape 8", "108 tuiles (sans 2m–8m)", "Jouer des parties rapides à 3 joueurs avec la boussole triangulaire (Sanma) → **Trois à table**"]
+  - ["Étape 9", "136 ou 108 tuiles", "Annoncer « Riichi ! » quand vous êtes prêt, sortir les baguettes de points et compter de vrais points → **Première manche d'Est**"]
+  - ["Étape 10", "136 ou 108 tuiles", "Débloquer les tuiles bonus Dora, intégrer les Cinq rouges et poser les Nord en Sanma → **Course aux Dora**"]
+  - ["Étape 11", "136 ou 108 tuiles", "Tuiles bonus cachées, carrés de quatre tuiles, matchs nuls et défense sûre → **Partie familiale complète**"]
+
+pacing_tip_title: "Prêts à ouvrir le coffret ?"
+pacing_tip_body: "Passez tout de suite à l'**Étape 1** : sortez uniquement les Cercles et les Bambous (72 tuiles), laissez tout le reste bien rangé dans le coffret, et vous jouerez de vraies mains de 4 tuiles en quelques minutes !"

@@ -1,0 +1,30 @@
+id: ch00-welcome
+stepNumber: null
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - { type: paragraph, textKey: p1 }
+  - type: callout
+    variant: family_scene
+    titleKey: scene.title
+    bodyKeys: [scene.body]
+  - type: box_inventory
+    titleKey: box.title
+    items:
+      - { tiles: [1m, 1p, 1s], nameKey: box.suits.name, countKey: box.suits.count, descKey: box.suits.desc }
+      - { tile: 1z, nameKey: box.honors.name, countKey: box.honors.count, descKey: box.honors.desc }
+      - { icon: dice, nameKey: box.dice.name, countKey: box.dice.count, descKey: box.dice.desc }
+      - { icon: tenbou, nameKey: box.sticks.name, countKey: box.sticks.count, descKey: box.sticks.desc }
+      - { icon: marker, nameKey: box.marker.name, countKey: box.marker.count, descKey: box.marker.desc }
+  - type: tenbou_diagram
+    titleKey: sticks.title
+    captionKey: sticks.caption
+    labelsKey: sticks.labels
+    counts: { tenThousand: 1, fiveThousand: 2, oneThousand: 9, oneHundred: 10 }
+  - type: table
+    titleKey: table.title
+    headersKey: table.headers
+    rowsKey: table.rows
+  - { type: list, ordered: true, itemsKey: steps }

@@ -1,0 +1,139 @@
+id: ch03-dragons-and-pon
+stepNumber: 3
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - type: heading
+    level: 2
+    textKey: dragons_heading
+  - type: paragraph
+    textKey: dragons_intro
+  - type: callout
+    variant: tip
+    titleKey: dragon_story_title
+    bodyKeys:
+      - dragon_story_p1
+      - dragon_story_p2
+
+  - type: mnemonic_grid
+    titleKey: dragons_grid_title
+    columns: 3
+    items:
+      - { tile: 5z, nameKey: d_white_name, readingKey: d_white_read, mnemonicKey: d_white_tip }
+      - { tile: 6z, nameKey: d_green_name, readingKey: d_green_read, mnemonicKey: d_green_tip }
+      - { tile: 7z, nameKey: d_red_name, readingKey: d_red_read, mnemonicKey: d_red_tip }
+
+  - type: callout
+    variant: watch_out
+    titleKey: dragon_ink_title
+    bodyKeys:
+      - dragon_ink_body
+
+  - type: heading
+    level: 2
+    textKey: honors_vs_simples_heading
+  - type: paragraph
+    textKey: honors_vs_simples_p1
+
+  - type: heading
+    level: 2
+    textKey: pon_heading
+  - type: paragraph
+    textKey: pon_p1
+  - type: table_setup
+    mode: called_meld
+    titleKey: pon_table_title
+    captionKey: pon_table_caption
+    callKind: pon
+    callerFrom: across
+    meldTiles: [7z, 7z, 7z]
+    bottomHand: [2p, 3p, 4p, 8s]
+    labelsKey: pon_table_labels
+
+  - type: callout
+    variant: rule_box
+    titleKey: call_priority_title
+    bodyKeys:
+      - call_priority_body
+
+  - type: heading
+    level: 2
+    textKey: yakuhai_heading
+  - type: paragraph
+    textKey: yakuhai_p1
+  - type: hand_diagram
+    titleKey: yakuhai_hand_title
+    captionKey: yakuhai_hand_caption
+    dsl: 234p 8s + ron(8s) | pon(6z,across)
+    tileWidth: 44
+    showCaptions: true
+
+  - type: puzzle_set
+    id: ch03-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch03-p1-dragons
+        promptKey: p1_prompt
+        tiles: [6z, 5z, 7z]
+        showCaptions: false
+        questionType: identify
+        acceptedAnswers: ["6z, 5z, 7z"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch03-p2-dragon-seq
+        promptKey: p2_prompt
+        handDsl: 5z 6z 7z 33p
+        showCaptions: true
+        questionType: valid_hand
+        acceptedAnswers: ["no"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch03-p3-pon-who
+        promptKey: p3_prompt
+        handDsl: 345p 77z 45s
+        showCaptions: true
+        questionType: general
+        choices:
+          - { label: A, tile: 7z }
+          - { label: B, tile: 3s }
+          - { label: C, tile: 6s }
+          - { label: D, tile: 9p }
+        acceptedAnswers: ["A"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch03-p4-priority
+        promptKey: p4_prompt
+        questionType: general
+        acceptedAnswers: ["pon"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch03-p5-yakuhai
+        promptKey: p5_prompt
+        handDsl: 123s 9p + tsumo(9p) | pon(5z,left)
+        showCaptions: true
+        questionType: yaku
+        acceptedAnswers: ["yes"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg03-dragon-hunt
+    titleKey: tg3_title
+    subtitleKey: tg3_subtitle
+    playersKey: tg3_players
+    goalKey: tg3_goal
+    setupKeys:
+      - tg3_setup_1
+      - tg3_setup_2
+      - tg3_setup_3
+    rulesKeys:
+      - tg3_rule_1
+      - tg3_rule_2
+      - tg3_rule_3
+      - tg3_rule_4
+    winConditionKey: tg3_win_condition
+    exampleHandDsl: 456s 2p + ron(2p) | pon(7z,right)
+    exampleCaptionKey: tg3_example_caption

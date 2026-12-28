@@ -1,0 +1,121 @@
+tierTitles:
+  starter: Everyday Starter Yaku (1 Han)
+  mid: Mid-Tier & Combo Yaku (2–3 Han)
+  big: Big Suit & Double Hands (3–6 Han)
+  yakuman: Iconic Yakuman (13 Han Limit Hands)
+tierIntros:
+  starter: Learn these six first — they account for most winning hands in family play.
+  mid: Worth aiming for when your starting deal points toward pairs, triples, or one main suit.
+  big: Rare, dramatic hands that pay Mangan or higher on their own.
+  yakuman: Once-in-a-blue-moon dream hands worth an instant top payout.
+badges:
+  openOk: Open OK
+  closedOnly: Closed Only
+  hanLabel: Han
+  yakumanLabel: Yakuman
+  closedLabel: Closed
+  openLabel: Open
+  riichiLabel: Riichi declared
+  ippatsuLabel: Ippatsu
+  seatWindLabel: Seat Wind
+  roundWindLabel: Round Wind
+  doraLabel: Dora
+  uraDoraLabel: Ura-Dora
+  tipLabel: Tip
+entries:
+  riichi:
+    name: Riichi (Ready Declaration)
+    summary: Declare "Riichi!" when one tile away with a completely closed hand and place a 1,000-point stick.
+    tip: Your hand locks after declaring, and winning unlocks secret Ura-Dora.
+  menzen-tsumo:
+    name: Fully Concealed Self-Draw
+    summary: Draw your own winning tile (Tsumo) with a completely closed hand (no open Pon or Chii).
+  tanyao:
+    name: All Simples
+    summary: Use only numbered tiles from 2 through 8 — zero 1s, 9s, Winds, or Dragons.
+    tip: Works both closed and open (Kuitan), making it the easiest fast hand.
+  pinfu:
+    name: All Sequences (No-Points Shape)
+    summary: Closed hand with 4 sequences, a non-value pair (not a Dragon or your/round Wind), and a two-sided wait.
+    tip: Combines naturally with Riichi and Tsumo.
+  yakuhai:
+    name: Value Honor Triplet
+    summary: A triplet (or quad) of any Dragon, your own Seat Wind, or the current Round Wind.
+    tip: Calling Pon on a Dragon or your Wind immediately secures a legal Yaku!
+  iipeikou:
+    name: Pure Double Sequence
+    summary: Two completely identical sequences in the exact same suit (such as two 2-3-4 of Characters), closed hand only.
+  chiitoitsu:
+    name: Seven Pairs
+    summary: Seven different pairs (14 tiles total) in a closed hand — ignores the usual 4-meld rule!
+    tip: Always scores 25 Fu; four identical tiles do NOT count as two pairs.
+  toitoi:
+    name: All Triplets
+    summary: Four triplets (or quads) and one pair, with zero sequences — open or closed.
+  sanshoku-doujun:
+    name: Mixed Triple Sequence
+    summary: The exact same three-number sequence in all three suits (e.g., 3-4-5m, 3-4-5p, 3-4-5s).
+  ittsuu:
+    name: Pure Straight (1 to 9)
+    summary: Three sequences running 1-2-3, 4-5-6, and 7-8-9 all within one single numbered suit.
+  chanta:
+    name: Half Outside Hand
+    summary: Every single meld and the pair includes a 1, a 9, or an Honor tile, with at least one sequence and one Honor.
+  sanankou:
+    name: Three Concealed Triplets
+    summary: Three triplets formed entirely by your own draws (the 4th meld may be open, and a triplet completed by Ron does not count as concealed).
+  sanshoku-doukou:
+    name: Triple Triplets
+    summary: Three triplets of the exact same number across all three numbered suits (e.g., 2-2-2m, 2-2-2p, 2-2-2s).
+  sankantsu:
+    name: Three Quads
+    summary: Declare three Kans (four of a kind — open or closed) in one hand.
+  honroutou:
+    name: All Terminals & Honors
+    summary: Every tile is a 1, a 9, a Wind, or a Dragon (always pairs with All Triplets or Seven Pairs).
+  shousangen:
+    name: Little Three Dragons
+    summary: Two Dragon triplets plus a pair of the third Dragon (counts 2 Han plus 2 Han for the two Yakuhai triplets = 4 Han!).
+  honitsu:
+    name: Half Flush
+    summary: Every tile belongs to just one numbered suit plus any Winds and Dragons.
+    tip: Very strong in 3-player Sanma because Characters 2–8 are already removed!
+  junchan:
+    name: Full Outside Hand
+    summary: Every meld and the pair contains a 1 or a 9, with zero Winds or Dragons and at least one sequence.
+  ryanpeikou:
+    name: Twice Pure Double Sequence
+    summary: Two separate pairs of identical sequences in a closed hand (does not stack with Seven Pairs).
+  chinitsu:
+    name: Full Flush
+    summary: All 14 tiles come from one single numbered suit with zero Winds or Dragons.
+  kokushi-musou:
+    name: Thirteen Orphans
+    summary: One copy each of all thirteen 1s, 9s, Winds, and Dragons, plus one duplicate of any of those thirteen.
+  suuankou:
+    name: Four Concealed Triplets
+    summary: Four triplets and a pair formed completely closed (if waiting on two pairs, you must win by Tsumo).
+  daisangen:
+    name: Big Three Dragons
+    summary: Complete triplets (open or closed) of all three Dragons — White, Green, and Red.
+  chuuren-poutou:
+    name: Nine Gates
+    summary: Closed hand with 1-1-1-2-3-4-5-6-7-8-9-9-9 in one single suit plus any extra tile of that suit.
+  shousuushii:
+    name: Little Four Winds
+    summary: Triplets of three different Winds plus a pair of the fourth Wind.
+  daisuushii:
+    name: Big Four Winds
+    summary: Complete triplets (or quads) of all four Winds — East, South, West, and North.
+  tsuuiisou:
+    name: All Honors
+    summary: Every single tile in the hand is a Wind or a Dragon (zero numbered tiles).
+  chinroutou:
+    name: All Terminals
+    summary: Every single tile in the hand is a 1 or a 9 (zero middle numbers or Honors).
+  ryuuiisou:
+    name: All Green
+    summary: Only green-colored tiles — 2, 3, 4, 6, 8 of Bamboo and Green Dragons.
+  suukantsu:
+    name: Four Quads
+    summary: Declare four Kans (four of a kind — open or closed) plus one pair.

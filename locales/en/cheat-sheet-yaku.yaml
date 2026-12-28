@@ -1,0 +1,89 @@
+docTitle: Visual Cheat Sheet & Reference Booklet
+docSubtitle: Keep this illustrated guide, scoring chart, and alphabetical glossary beside your seat whenever you play.
+editionBadge: English Edition
+quickStartTitle: Tabletop Quick Start
+kanjiDecoderTitle: Tile & Kanji Decoder
+kanjiManzuNote: "Characters / Numbers (Manzu): read only the top black numeral (1–9); note 5 uses the formal character `伍`."
+kanjiHonorsNote: "Winds (`東` East, `南` South, `西` West, `北` North) & Dragons (blank White, ornate dark/green `發`, red target `中`)."
+turnCallsTitle: Turn Order & Call Priority
+turnCallsItems:
+  - "**Turn order:** Always moves **counter-clockwise** (to the player on your right)."
+  - "**Normal turn:** Draw 1 tile → check for **Tsumo** → discard 1 tile into neat 6-tile rows."
+  - "**Calling a discard:** **Ron** (win) beats **Pon** (triplet) or **Kan** (quad), which beat **Chii** (sequence from your **LEFT** player only)."
+  - "**3-Player Sanma:** Remove 2m–8m (108 tiles, 3 walls × 18 stacks), **No Chii**, peel North Winds as **Kita** (+1 Dora)."
+doraCycleTitle: Dora Wrap-Around Cycles
+doraLabels:
+  numbersTitle: "Numbered Suits (Next number · 9 → 1)"
+  windsTitle: "Winds (E → S → W → N → E)"
+  dragonsTitle: "Dragons (White → Green → Red → White)"
+  indicator: "Indicator"
+  dora: "Dora (+1)"
+tenbouTitle: Scoring Sticks (Tenbou)
+yakuGuideTitle: Illustrated Yaku Field Guide
+yakuGuideIntro: Every winning hand needs at least **1 Yaku** (Dora and Red Fives add Han, but never replace a Yaku).
+scoringTitle: Quick Scoring Reference (4-Player & 3-Player)
+scoringIntro: Count total **Han** (Yaku + Dora + Red Fives + Kita). Most hands use the **30 Fu** column; closed Ron hands with extra triplets or tight waits use **40 Fu**; Seven Pairs always uses **25 Fu**.
+fourPlayerTableTitle: 4-Player (Yonma) Quick Payouts
+fourPlayerHeaders:
+  - Han / Tier
+  - Non-Dealer Ron
+  - Non-Dealer Tsumo (Other / Dealer)
+  - Dealer Ron
+  - Dealer Tsumo (Each)
+fourPlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1,000 / 1,300", "300–500 / 400–700", "1,500 / 2,000", "500 / 700 all"]
+  - ["2 Han (25 Fu · 7 Pairs)", "1,600", "400 / 800", "2,400", "800 all"]
+  - ["2 Han (30 / 40 Fu)", "2,000 / 2,600", "500–1,000 / 700–1,300", "2,900 / 3,900", "1,000 / 1,300 all"]
+  - ["3 Han (30 / 40 Fu)", "3,900 / 5,200", "1,000–2,000 / 1,300–2,600", "5,800 / 7,700", "2,000 / 2,600 all"]
+  - ["4 Han (30 Fu)", "7,700", "2,000 / 3,900", "11,600", "3,900 all"]
+  - ["Mangan (5 Han · or 4H 40F)", "8,000", "2,000 / 4,000", "12,000", "4,000 all"]
+  - ["Haneman (6–7 Han)", "12,000", "3,000 / 6,000", "18,000", "6,000 all"]
+  - ["Baiman (8–10 Han)", "16,000", "4,000 / 8,000", "24,000", "8,000 all"]
+  - ["Sanbaiman (11–12 Han)", "24,000", "6,000 / 12,000", "36,000", "12,000 all"]
+  - ["Yakuman (13+ Han)", "32,000", "8,000 / 16,000", "48,000", "16,000 all"]
+threePlayerTableTitle: 3-Player (Sanma) Quick Payouts
+threePlayerHeaders:
+  - Han / Tier
+  - Non-Dealer Ron
+  - Non-Dealer Tsumo (Other / Dealer)
+  - Dealer Ron
+  - Dealer Tsumo (Each of 2)
+threePlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1,000 / 1,300", "300–500 / 400–700", "1,500 / 2,000", "500 / 700 all"]
+  - ["2 Han (25 Fu · 7 Pairs)", "1,600", "400 / 800", "2,400", "800 all"]
+  - ["2 Han (30 / 40 Fu)", "2,000 / 2,600", "500–1,000 / 700–1,300", "2,900 / 3,900", "1,000 / 1,300 all"]
+  - ["3 Han (30 / 40 Fu)", "3,900 / 5,200", "1,000–2,000 / 1,300–2,600", "5,800 / 7,700", "2,000 / 2,600 all"]
+  - ["Mangan (5 Han · or 4H 40F)", "8,000", "2,000 / 4,000", "12,000", "4,000 all"]
+  - ["Haneman (6–7 Han)", "12,000", "3,000 / 6,000", "18,000", "6,000 all"]
+  - ["Baiman (8–10 Han)", "16,000", "4,000 / 8,000", "24,000", "8,000 all"]
+  - ["Sanbaiman (11–12 Han)", "24,000", "6,000 / 12,000", "36,000", "12,000 all"]
+  - ["Yakuman (13+ Han)", "32,000", "8,000 / 16,000", "48,000", "16,000 all"]
+extraPayoutsTitle: Extra Payouts & End-of-Hand Rules
+extraPayoutsItems:
+  - "**Honba (repeat counters):** Each repeat stick adds **+300 pts** on Ron, or **+100 pts per paying player** on Tsumo (+300 in 4P, +200 in 3P)."
+  - "**Riichi sticks on the table:** The winner collects all 1,000-point Riichi sticks left on the table from the current or earlier drawn hands."
+  - "**Exhaustive Draw (Ryuukyoku):** Players NOT in Tenpai pay a combined **3,000 pts** (4P) or **2,000 pts** (3P) split evenly among Tenpai players."
+fuTitle: Exact Fu (Minipoint) Workshop (Optional Precision)
+fuIntro: "At 5+ Han (Mangan and above), Fu never matters! Below 5 Han, the quick 30-Fu column is plenty for casual games. Whenever you want exact tournament scoring, add up the Fu below and **round UP to the nearest 10** (except Seven Pairs = flat 25 Fu, and Pinfu Tsumo = flat 20 Fu)."
+fuHeaders:
+  - Feature in Your Hand
+  - Fu Added
+fuRows:
+  - ["Base winning hand", "+20 Fu"]
+  - ["Winning by Closed Ron (Menzen Ron)", "+10 Fu"]
+  - ["Winning by Tsumo (except Pinfu Tsumo)", "+2 Fu"]
+  - ["Open Triplet of Simples (2–8) / Terminals or Honors", "+2 Fu / +4 Fu"]
+  - ["Closed Triplet of Simples (2–8) / Terminals or Honors", "+4 Fu / +8 Fu"]
+  - ["Open Kan of Simples (2–8) / Terminals or Honors", "+8 Fu / +16 Fu"]
+  - ["Closed Kan of Simples (2–8) / Terminals or Honors", "+16 Fu / +32 Fu"]
+  - ["Value Pair (Dragon, Seat Wind, or Round Wind)", "+2 Fu (double wind +4 Fu)"]
+  - ["Tight wait (middle Kanchan, edge Penchan, or Pair Tanki)", "+2 Fu"]
+  - ["Final step (except 25-Fu Seven Pairs & 20-Fu Pinfu Tsumo)", "Round UP to nearest 10 (e.g. 32 → 40 Fu)"]
+fuWorkedTitle: Three Quick Worked Examples
+fuWorkedItems:
+  - "**Pinfu + Riichi by Ron:** Base 20 + Closed Ron 10 + 0 extra = **30 Fu** → 2 Han 30 Fu = **2,000 pts** (non-dealer)."
+  - "**Closed hand with Closed Red Dragon Triplet + Ron:** Base 20 + Closed Ron 10 + Closed Honor Triplet 8 = 38 → rounds UP to **40 Fu** → 2 Han 40 Fu = **2,600 pts**."
+  - "**Seven Pairs + Riichi (3 Han):** Seven Pairs is always flat **25 Fu** (never rounded) → 3 Han 25 Fu = **3,200 pts** (non-dealer Ron) / **4,800 pts** (dealer Ron)."
+glossaryTitle: Alphabetical Glossary (A–Z)
+glossaryIntro: "Every Japanese term and core Mahjong concept used in the book, sorted alphabetically with its plain meaning and the Step where it arrives."
+footerNote: "Riichi Mahjong: A Family Guide · Visual Cheat Sheet & Reference"

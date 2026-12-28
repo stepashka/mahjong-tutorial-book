@@ -1,0 +1,121 @@
+id: ch05-characters-manzu
+stepNumber: 5
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: true
+blocks:
+  - type: heading
+    level: 2
+    textKey: manzu_heading
+  - type: paragraph
+    textKey: manzu_p1
+  - type: tile_row
+    titleKey: manzu_row_title
+    tileWidth: 44
+    showCaptions: true
+    items:
+      - { tile: 1m }
+      - { tile: 2m }
+      - { tile: 3m }
+      - { tile: 4m }
+      - { tile: 5m }
+      - { tile: 6m }
+      - { tile: 7m }
+      - { tile: 8m }
+      - { tile: 9m }
+
+  - type: mnemonic_grid
+    titleKey: manzu_mnemonics_title
+    introKey: manzu_mnemonics_intro
+    columns: 3
+    items:
+      - { tile: 1m, nameKey: m1_name, readingKey: m1_read, mnemonicKey: m1_tip }
+      - { tile: 2m, nameKey: m2_name, readingKey: m2_read, mnemonicKey: m2_tip }
+      - { tile: 3m, nameKey: m3_name, readingKey: m3_read, mnemonicKey: m3_tip }
+      - { tile: 4m, nameKey: m4_name, readingKey: m4_read, mnemonicKey: m4_tip }
+      - { tile: 5m, nameKey: m5_name, readingKey: m5_read, mnemonicKey: m5_tip }
+      - { tile: 6m, nameKey: m6_name, readingKey: m6_read, mnemonicKey: m6_tip }
+      - { tile: 7m, nameKey: m7_name, readingKey: m7_read, mnemonicKey: m7_tip }
+      - { tile: 8m, nameKey: m8_name, readingKey: m8_read, mnemonicKey: m8_tip }
+      - { tile: 9m, nameKey: m9_name, readingKey: m9_read, mnemonicKey: m9_tip }
+
+  - type: callout
+    variant: tip
+    titleKey: manzu_simples_title
+    bodyKeys:
+      - manzu_simples_body
+
+  - type: puzzle_set
+    id: ch05-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch05-p1-pick-5
+        promptKey: p1_prompt
+        questionType: identify
+        choices:
+          - { label: A, tile: 4m }
+          - { label: B, tile: 5m }
+          - { label: C, tile: 6m }
+          - { label: D, tile: 9m }
+        acceptedAnswers: ["B"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch05-p2-pick-7
+        promptKey: p2_prompt
+        questionType: identify
+        choices:
+          - { label: A, tile: 3m }
+          - { label: B, tile: 7m }
+          - { label: C, tile: 8m }
+          - { label: D, tile: 2m }
+        acceptedAnswers: ["B"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch05-p3-read-three
+        promptKey: p3_prompt
+        tiles: [4m, 6m, 9m]
+        showCaptions: false
+        questionType: identify
+        acceptedAnswers: ["4m, 6m, 9m"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch05-p4-manzu-wait
+        promptKey: p4_prompt
+        handDsl: 56m 234p 777s 33p
+        showCaptions: false
+        questionType: wait
+        choices:
+          - { label: A, tile: 4m }
+          - { label: B, tile: 7m }
+          - { label: C, tile: 1m }
+          - { label: D, tile: 9m }
+        acceptedAnswers: ["A, B"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch05-p5-tanyao-manzu
+        promptKey: p5_prompt
+        handDsl: 234m 567p 666s 44m
+        showCaptions: false
+        questionType: yaku
+        acceptedAnswers: ["yes"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg05-full-set-10
+    titleKey: tg5_title
+    subtitleKey: tg5_subtitle
+    playersKey: tg5_players
+    goalKey: tg5_goal
+    setupKeys:
+      - tg5_setup_1
+      - tg5_setup_2
+    rulesKeys:
+      - tg5_rule_1
+      - tg5_rule_2
+      - tg5_rule_3
+    winConditionKey: tg5_win_condition
+    exampleHandDsl: 345m 456p 8s + ron(8s) | pon(7z,left)
+    exampleCaptionKey: tg5_example_caption

@@ -1,0 +1,7 @@
+id: family-riichi-fixture
+version: 0.0.1-fixture
+languages: [en, ru, fr]
+coverTiles: [1z, 2z, 3z, 4z, 5z, 6z, 7z]
+chapters:
+  - ch00-welcome
+  - ch01-tiles

@@ -1,0 +1,28 @@
+id: riichi-mahjong-family-book
+version: "2.0.0"
+languages:
+  - en
+  - ru
+  - fr
+  - de
+coverTiles:
+  - 1m
+  - 5p
+  - 0p
+  - 1s
+  - 1z
+  - 6z
+  - 7z
+chapters:
+  - ch00-welcome
+  - ch01-box-and-first-tiles
+  - ch02-chii-and-simples
+  - ch03-dragons-and-pon
+  - ch04-four-winds
+  - ch05-characters-manzu
+  - ch06-walls-dice-and-13tile
+  - ch07-yaku-patterns
+  - ch08-three-player-sanma
+  - ch09-riichi-and-sticks
+  - ch10-dora-red5-and-kita
+  - ch11-full-authentic-riichi

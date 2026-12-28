@@ -1,0 +1,39 @@
+bookTitle: Family Riichi Mahjong
+bookSubtitle: A step-by-step study book for our kitchen table
+editionBadge: Family Edition
+familyLine: "For {player1}, {player2}, {player3}, {player4}, {grandma} & {grandpa}"
+tocTitle: Contents
+pagePrefix: ""
+stepLabel: "Step {n}"
+welcomeLabel: Welcome
+appendixLabel: Appendix
+calloutLabels:
+  family_scene: At the table
+  tip: Tip
+  poker_bridge: Poker bridge
+  watch_out: Watch out
+  rule_box: Rule
+trainingGameLabels:
+  heading: Training game
+  players: Players
+  goal: Goal
+  setup: Setup
+  rules: Rules
+  winCondition: You win when
+puzzleLabels:
+  heading: Puzzles
+  answerKeyHeading: Check your answers
+  questionPrefix: Puzzle
+  showAnswerHint: Turn the book upside down to check
+tileCaptions:
+  1m: 1 Man
+  2m: 2 Man
+  3m: 3 Man
+  0m: Red 5
+  1z: East
+  2z: South
+  5z: White
+  6z: Green
+drawnLabels: { win: Win, tsumo: Tsumo, ron: Ron, draw: Draw }
+runningFooterLeft: Family Riichi Mahjong
+runningFooterRight: Study Book

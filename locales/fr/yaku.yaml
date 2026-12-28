@@ -1,0 +1,121 @@
+tierTitles:
+  starter: "Les Yaku de base du quotidien (1 Han)"
+  mid: "Yaku intermédiaires et combos (2–3 Han)"
+  big: "Grandes mains de famille et doubles (3–6 Han)"
+  yakuman: "Yakuman légendaires (mains limites à 13 Han)"
+tierIntros:
+  starter: "Apprenez ces six figures en premier : elles représentent la majorité des mains gagnantes en famille."
+  mid: "À viser quand votre main de départ s'oriente vers des paires, des brelans ou une seule famille principale."
+  big: "Des mains rares et spectaculaires qui atteignent Mangan ou plus à elles seules."
+  yakuman: "Des mains de rêve rarissimes, récompensées aussitôt par le gain maximal."
+badges:
+  openOk: "Main ouverte OK"
+  closedOnly: "Main fermée uniquement"
+  hanLabel: "Han"
+  yakumanLabel: "Yakuman"
+  closedLabel: "Fermée"
+  openLabel: "Ouverte"
+  riichiLabel: "Riichi annoncé"
+  ippatsuLabel: "Ippatsu"
+  seatWindLabel: "Vent du siège"
+  roundWindLabel: "Vent du tour"
+  doraLabel: "Dora"
+  uraDoraLabel: "Ura-Dora"
+  tipLabel: "Astuce"
+entries:
+  riichi:
+    name: "Riichi (Annonce prêt à gagner)"
+    summary: "Annoncez « Riichi ! » à une tuile de la victoire avec une main entièrement fermée et posez une baguette de 1 000 points."
+    tip: "Votre main est alors verrouillée, mais la victoire dévoile des Ura-Dora secrets."
+  menzen-tsumo:
+    name: "Tsumo main fermée"
+    summary: "Piochez vous-même votre tuile gagnante (Tsumo) avec une main entièrement fermée (aucun Pon ni Chii ouvert)."
+  tanyao:
+    name: "Toutes Simples"
+    summary: "Utilisez uniquement des tuiles numérotées de 2 à 8 : aucun 1, aucun 9, ni Vent, ni Dragon."
+    tip: "Fonctionne main fermée comme main ouverte (Kuitan) : c'est la main rapide la plus simple."
+  pinfu:
+    name: "Toutes Suites (Pinfu)"
+    summary: "Main fermée avec 4 suites, une paire neutre (ni Dragon, ni votre Vent, ni Vent du tour) et une attente des deux côtés."
+    tip: "Se combine naturellement avec Riichi et Tsumo."
+  yakuhai:
+    name: "Brelan d'Honneur de valeur"
+    summary: "Un brelan (ou carré) de n'importe quel Dragon, de votre propre Vent du siège ou du Vent du tour actuel."
+    tip: "Appeler Pon sur un Dragon ou votre Vent sécurise aussitôt un Yaku valable !"
+  iipeikou:
+    name: "Double Suite identique"
+    summary: "Deux suites strictement identiques dans la même famille (par exemple deux 2-3-4 de Caractères), main fermée uniquement."
+  chiitoitsu:
+    name: "Sept Paires"
+    summary: "Sept paires différentes (14 tuiles au total) en main fermée : cette figure contourne la règle habituelle des 4 combinaisons !"
+    tip: "Vaut toujours 25 Fu ; quatre tuiles identiques ne comptent PAS comme deux paires."
+  toitoi:
+    name: "Tous Brelans"
+    summary: "Quatre brelans (ou carrés) et une paire, sans aucune suite — en main ouverte comme en main fermée."
+  sanshoku-doujun:
+    name: "Triple Suite mixte"
+    summary: "Exactement la même suite de trois chiffres dans les trois familles (par exemple 3-4-5m, 3-4-5p et 3-4-5s)."
+  ittsuu:
+    name: "Grande Suite pure (1 à 9)"
+    summary: "Trois suites 1-2-3, 4-5-6 et 7-8-9 réunies dans une seule et même famille numérotée."
+  chanta:
+    name: "Demi-Extérieure"
+    summary: "Chaque combinaison et la paire contiennent un 1, un 9 ou un Honneur, avec au moins une suite et un Honneur."
+  sanankou:
+    name: "Trois brelans cachés"
+    summary: "Trois brelans formés uniquement par vos propres pioches (la 4e combinaison peut être ouverte ; un brelan terminé par Ron n'est pas caché)."
+  sanshoku-doukou:
+    name: "Triple brelan"
+    summary: "Trois brelans du même chiffre dans les trois familles numérotées (ex. 2-2-2m, 2-2-2p, 2-2-2s)."
+  sankantsu:
+    name: "Trois carrés (Kan)"
+    summary: "Déclarer trois Kan (quatre tuiles identiques, ouverts ou cachés) dans une même main."
+  honroutou:
+    name: "Uniquement Extrêmes et Honneurs"
+    summary: "Toutes les tuiles sont des 1, des 9, des Vents ou des Dragons (se cumule toujours avec Tout Brelan ou Sept Paires)."
+  shousangen:
+    name: "Petits Trois Dragons"
+    summary: "Deux brelans de Dragons plus une paire du troisième Dragon (2 Han plus 2 Han pour les deux brelans Yakuhai = 4 Han !)."
+  honitsu:
+    name: "Demi-Couleur"
+    summary: "Toutes vos tuiles appartiennent à une seule famille numérotée, accompagnée de Vents et de Dragons."
+    tip: "Très puissante en Sanma à 3 joueurs, car les Caractères 2 à 8 sont déjà retirés !"
+  junchan:
+    name: "Extérieure pure"
+    summary: "Chaque combinaison et la paire contiennent un 1 ou un 9, sans aucun Vent ni Dragon, avec au moins une suite."
+  ryanpeikou:
+    name: "Double Double Suite"
+    summary: "Deux paires distinctes de suites identiques en main fermée (ne se cumule pas avec Sept Paires)."
+  chinitsu:
+    name: "Couleur pure"
+    summary: "Les 14 tuiles proviennent toutes d'une seule famille numérotée, sans aucun Vent ni Dragon."
+  kokushi-musou:
+    name: "Treize Orphelins"
+    summary: "Un exemplaire de chacun des treize 1, 9, Vents et Dragons, plus un doublon de n'importe laquelle de ces treize tuiles."
+  suuankou:
+    name: "Quatre Brelans cachés"
+    summary: "Quatre brelans et une paire assemblés en main entièrement fermée (en attente sur deux paires, il faut gagner par Tsumo)."
+  daisangen:
+    name: "Grands Trois Dragons"
+    summary: "Trois brelans complets (ouverts ou fermés) des trois Dragons : Blanc, Vert et Rouge."
+  chuuren-poutou:
+    name: "Neuf Portes"
+    summary: "Main fermée d'une seule famille 1-1-1-2-3-4-5-6-7-8-9-9-9 plus une tuile supplémentaire de cette famille."
+  shousuushii:
+    name: "Quatre Petits Vents"
+    summary: "Trois brelans de Vents différents et une paire du quatrième Vent."
+  daisuushii:
+    name: "Quatre Grands Vents"
+    summary: "Quatre brelans (ou carrés) complets des quatre Vents : Est, Sud, Ouest et Nord."
+  tsuuiisou:
+    name: "Tous Honneurs"
+    summary: "Toutes les tuiles de la main sont des Vents ou des Dragons (aucune famille numérotée)."
+  chinroutou:
+    name: "Toutes Terminales"
+    summary: "Toutes les tuiles de la main sont des 1 ou des 9 (aucun chiffre de 2 à 8 ni Honneur)."
+  ryuuiisou:
+    name: "Tout Vert"
+    summary: "Uniquement des tuiles vertes : 2, 3, 4, 6, 8 de Bambous et Dragon Vert."
+  suukantsu:
+    name: "Quatre carrés (Kan)"
+    summary: "Déclarer quatre Kan (quatre tuiles identiques) plus une paire."

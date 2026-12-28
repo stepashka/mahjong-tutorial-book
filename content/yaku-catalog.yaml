@@ -1,0 +1,254 @@
+id: riichi-yaku-catalog
+version: "1.0.0"
+languages:
+  - en
+  - ru
+  - fr
+  - de
+yaku:
+  - id: riichi
+    tier: starter
+    japanese: 立直
+    romaji: Riichi
+    closedHan: 1
+    openHan: null
+    dsl: "123m 456p 789s 23p 88m + ron(4p)"
+    isRiichi: true
+    winType: ron
+  - id: menzen-tsumo
+    tier: starter
+    japanese: 門前清自摸和
+    romaji: Menzen Tsumo
+    closedHan: 1
+    openHan: null
+    dsl: "123m 345p 678s 22m 56s + tsumo(7s)"
+    winType: tsumo
+  - id: tanyao
+    tier: starter
+    japanese: 断么九
+    romaji: Tanyao
+    closedHan: 1
+    openHan: 1
+    dsl: "234m 456p 678s 33p 56m + ron(7m)"
+    winType: ron
+  - id: pinfu
+    tier: starter
+    japanese: 平和
+    romaji: Pinfu
+    closedHan: 1
+    openHan: null
+    dsl: "234m 345p 678s 55m 23s + ron(4s)"
+    seatWind: "2z"
+    roundWind: "1z"
+    winType: ron
+  - id: yakuhai
+    tier: starter
+    japanese: 役牌
+    romaji: Yakuhai
+    closedHan: 1
+    openHan: 1
+    dsl: "234m 567p 34s 88p + ron(5s) | pon(7z,left)"
+    winType: ron
+  - id: iipeikou
+    tier: starter
+    japanese: 一盃口
+    romaji: Iipeikou
+    closedHan: 1
+    openHan: null
+    dsl: "234m 234m 567p 88s 45s + ron(6s)"
+    winType: ron
+
+  - id: chiitoitsu
+    tier: mid
+    japanese: 七対子
+    romaji: Chiitoitsu
+    closedHan: 2
+    openHan: null
+    dsl: "11m 33m 55p 77p 22s 99s 6z + ron(6z)"
+    winType: ron
+  - id: toitoi
+    tier: mid
+    japanese: 対々和
+    romaji: Toitoi
+    closedHan: 2
+    openHan: 2
+    dsl: "222m 888p 9s + ron(9s) | pon(5z,left) pon(4s,across)"
+    winType: ron
+  - id: sanshoku-doujun
+    tier: mid
+    japanese: 三色同順
+    romaji: Sanshoku Doujun
+    closedHan: 2
+    openHan: 1
+    dsl: "345m 345p 34s 789p 22m + ron(5s)"
+    winType: ron
+  - id: ittsuu
+    tier: mid
+    japanese: 一気通貫
+    romaji: Ittsuu
+    closedHan: 2
+    openHan: 1
+    dsl: "123p 456p 78p 345m 88s + ron(9p)"
+    winType: ron
+  - id: chanta
+    tier: mid
+    japanese: 混全帯么九
+    romaji: Chanta
+    closedHan: 2
+    openHan: 1
+    dsl: "123m 789p 111s 11z 78m + ron(9m)"
+    winType: ron
+  - id: sanankou
+    tier: mid
+    japanese: 三暗刻
+    romaji: Sanankou
+    closedHan: 2
+    openHan: 2
+    dsl: "222m 555p 888s 34m 66p + ron(5m)"
+    winType: ron
+  - id: sanshoku-doukou
+    tier: mid
+    japanese: 三色同刻
+    romaji: Sanshoku Doukou
+    closedHan: 2
+    openHan: 2
+    dsl: "222m 222p 222s 456m 8p + ron(8p)"
+    winType: ron
+  - id: sankantsu
+    tier: mid
+    japanese: 三槓子
+    romaji: Sankantsu
+    closedHan: 2
+    openHan: 2
+    dsl: "234m 8p + ron(8p) | kan(1m,closed) kan(5p,left) kan(9s,across)"
+    winType: ron
+  - id: honroutou
+    tier: mid
+    japanese: 混老頭
+    romaji: Honroutou
+    closedHan: 2
+    openHan: 2
+    dsl: "111m 999p 555z 1z + ron(1z) | pon(1s,left)"
+    winType: ron
+  - id: shousangen
+    tier: mid
+    japanese: 小三元
+    romaji: Shousangen
+    closedHan: 2
+    openHan: 2
+    dsl: "555z 666z 77z 234m 56p + ron(7p)"
+    winType: ron
+  - id: honitsu
+    tier: mid
+    japanese: 混一色
+    romaji: Honitsu
+    closedHan: 3
+    openHan: 2
+    dsl: "123p 555p 789p 11z 66z + ron(6z)"
+    winType: ron
+  - id: junchan
+    tier: mid
+    japanese: 純全帯么九
+    romaji: Junchan
+    closedHan: 3
+    openHan: 2
+    dsl: "123m 789m 123p 999s 1p + ron(1p)"
+    winType: ron
+
+  - id: ryanpeikou
+    tier: big
+    japanese: 二盃口
+    romaji: Ryanpeikou
+    closedHan: 3
+    openHan: null
+    dsl: "234m 234m 567p 567p 8s + ron(8s)"
+    winType: ron
+  - id: chinitsu
+    tier: big
+    japanese: 清一色
+    romaji: Chinitsu
+    closedHan: 6
+    openHan: 5
+    dsl: "123s 234s 555s 78s 88s + ron(6s)"
+    winType: ron
+
+  - id: kokushi-musou
+    tier: yakuman
+    japanese: 国士無双
+    romaji: Kokushi Musou
+    closedHan: 13
+    openHan: null
+    dsl: "19m 19p 19s 1234567z + ron(1m)"
+    winType: ron
+  - id: suuankou
+    tier: yakuman
+    japanese: 四暗刻
+    romaji: Suuankou
+    closedHan: 13
+    openHan: null
+    dsl: "111m 333p 555s 777p 2z + tsumo(2z)"
+    winType: tsumo
+  - id: daisangen
+    tier: yakuman
+    japanese: 大三元
+    romaji: Daisangen
+    closedHan: 13
+    openHan: 13
+    dsl: "555z 666z 777z 234p 8m + ron(8m)"
+    winType: ron
+  - id: chuuren-poutou
+    tier: yakuman
+    japanese: 九蓮宝燈
+    romaji: Chuuren Poutou
+    closedHan: 13
+    openHan: null
+    dsl: "111m 2345678m 999m + ron(5m)"
+    winType: ron
+  - id: shousuushii
+    tier: yakuman
+    japanese: 小四喜
+    romaji: Shousuushii
+    closedHan: 13
+    openHan: 13
+    dsl: "111z 222z 333z 44z 56p + ron(7p)"
+    winType: ron
+  - id: daisuushii
+    tier: yakuman
+    japanese: 大四喜
+    romaji: Daisuushii
+    closedHan: 13
+    openHan: 13
+    dsl: "111z 222z 333z 444z 5p + ron(5p)"
+    winType: ron
+  - id: tsuuiisou
+    tier: yakuman
+    japanese: 字一色
+    romaji: Tsuuiisou
+    closedHan: 13
+    openHan: 13
+    dsl: "111z 222z 555z 666z 7z + ron(7z)"
+    winType: ron
+  - id: chinroutou
+    tier: yakuman
+    japanese: 清老頭
+    romaji: Chinroutou
+    closedHan: 13
+    openHan: 13
+    dsl: "111m 999m 111p 999s 1s + ron(1s)"
+    winType: ron
+  - id: ryuuiisou
+    tier: yakuman
+    japanese: 綠一色
+    romaji: Ryuuiisou
+    closedHan: 13
+    openHan: 13
+    dsl: "234s 234s 666s 888s 6z + ron(6z)"
+    winType: ron
+  - id: suukantsu
+    tier: yakuman
+    japanese: 四槓子
+    romaji: Suukantsu
+    closedHan: 13
+    openHan: 13
+    dsl: "5p + ron(5p) | kan(2m,closed) kan(5s,left) kan(8p,across) kan(7z,right)"
+    winType: ron

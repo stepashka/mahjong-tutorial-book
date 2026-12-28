@@ -1,0 +1,47 @@
+docTitle: Tabletop Wind Compass
+docSubtitle: Dice & seating guide
+windNames: { east: East, south: South, west: West, north: North }
+dealerBadge: D
+fourPlayer:
+  headerTitle: Four players · Yonma
+  headerBadge: 4P
+  headerSubtitle: Put this sheet in the middle of the table. Turns go counter-clockwise.
+  compass:
+    centerTitle: "4-PLAYER\nWIND COMPASS"
+    centerSubtitle: Turn order runs counter-clockwise
+    diceHint: Dealer rolls both dice
+    startBadge: start
+    seats:
+      east: { name: East, role: Dealer, positionHint: Rolls the dice first }
+      south: { name: South, positionHint: To the dealer's right }
+      west: { name: West, positionHint: Across from the dealer }
+      north: { name: North, positionHint: To the dealer's left }
+  setupStripTitle: Setup in four moves
+  setupSteps:
+    - { number: "1", title: Roll 2 dice, detail: "The dealer rolls and counts seats counter-clockwise from East." }
+    - { number: "2", title: Pick the wall, detail: "The player who was counted to breaks their own wall." }
+    - { number: "3", title: Count from the right, detail: "Count that many stacks from the right end of the wall." }
+    - { number: "4", title: Deal & mark the dead wall, detail: "The 7 stacks left of the break form the 14-tile dead wall." }
+  rotationTitle: Who deals next?
+  rotationCaption: If the dealer does not win, the deal passes to the right.
+threePlayer:
+  headerTitle: Three players · Sanma
+  headerBadge: 3P
+  headerSubtitle: Same table, one seat empty. North is not a seat here.
+  compass:
+    centerTitle: "3-PLAYER\nWIND COMPASS"
+    centerSubtitle: Turn order runs counter-clockwise
+    diceHint: Dealer rolls both dice
+    startBadge: start
+    seats:
+      east: { name: East, role: Dealer, positionHint: Rolls the dice first }
+      south: { name: South, positionHint: To the dealer's right }
+      west: { name: West, positionHint: To the dealer's left }
+  remindersTitle: Sanma reminders
+  reminders:
+    - { badge: 2m–8m, title: Remove these tiles, detail: "Take out 2m to 8m before you build the wall." }
+    - { badge: No Chii, title: No sequences by calling, detail: "You may Pon and Kan, but never Chii." }
+    - { badge: Kita, title: Set North aside, detail: "Put a North tile aside and draw a replacement. It counts as Dora." }
+    - { badge: Setup, title: Same dice routine, detail: "Roll, count seats, break the wall exactly like four players." }
+  rotationTitle: Who deals next?
+  rotationCaption: If the dealer does not win, the deal passes to the right.

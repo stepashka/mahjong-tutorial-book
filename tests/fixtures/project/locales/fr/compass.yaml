@@ -1,0 +1,47 @@
+docTitle: Boussole des vents
+docSubtitle: Guide des dés et des places
+windNames: { east: Est, south: Sud, west: Ouest, north: Nord }
+dealerBadge: D
+fourPlayer:
+  headerTitle: Quatre joueurs · Yonma
+  headerBadge: 4J
+  headerSubtitle: Posez cette feuille au centre. On joue dans le sens antihoraire.
+  compass:
+    centerTitle: "BOUSSOLE DES VENTS\n4 JOUEURS"
+    centerSubtitle: On tourne dans le sens antihoraire
+    diceHint: Le donneur lance les deux dés
+    startBadge: départ
+    seats:
+      east: { name: Est, role: Donneur, positionHint: Lance les dés en premier }
+      south: { name: Sud, positionHint: À droite du donneur }
+      west: { name: Ouest, positionHint: En face du donneur }
+      north: { name: Nord, positionHint: À gauche du donneur }
+  setupStripTitle: La mise en place en quatre gestes
+  setupSteps:
+    - { number: "1", title: Lancez 2 dés, detail: "Le donneur compte les places dans le sens antihoraire depuis l’Est." }
+    - { number: "2", title: Choisissez le mur, detail: "Le joueur désigné ouvre son propre mur." }
+    - { number: "3", title: Comptez depuis la droite, detail: "Comptez autant de piles depuis le bout droit du mur." }
+    - { number: "4", title: Distribuez et marquez le mur mort, detail: "Les 7 piles à gauche de la brèche forment le mur mort de 14 tuiles." }
+  rotationTitle: Qui donne ensuite ?
+  rotationCaption: Si le donneur ne gagne pas, la donne passe au joueur de droite.
+threePlayer:
+  headerTitle: Trois joueurs · Sanma
+  headerBadge: 3J
+  headerSubtitle: Même table, une place vide. Le Nord n’est pas une place ici.
+  compass:
+    centerTitle: "BOUSSOLE DES VENTS\n3 JOUEURS"
+    centerSubtitle: On tourne dans le sens antihoraire
+    diceHint: Le donneur lance les deux dés
+    startBadge: départ
+    seats:
+      east: { name: Est, role: Donneur, positionHint: Lance les dés en premier }
+      south: { name: Sud, positionHint: À droite du donneur }
+      west: { name: Ouest, positionHint: À gauche du donneur }
+  remindersTitle: Pense-bête du Sanma
+  reminders:
+    - { badge: 2m–8m, title: Retirez ces tuiles, detail: "Sortez les 2m à 8m avant de monter le mur." }
+    - { badge: Pas de Chii, title: Pas de suite annoncée, detail: "Pon et Kan sont permis, jamais Chii." }
+    - { badge: Kita, title: Mettez le Nord de côté, detail: "Posez un Nord à part et piochez une remplaçante. Il compte comme Dora." }
+    - { badge: Départ, title: Mêmes dés, detail: "Lancer, compter les places, ouvrir le mur comme à quatre." }
+  rotationTitle: Qui donne ensuite ?
+  rotationCaption: Si le donneur ne gagne pas, la donne passe au joueur de droite.

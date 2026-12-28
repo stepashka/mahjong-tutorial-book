@@ -1,0 +1,71 @@
+title: "Calling Sequences (Chii), Simples & 7 + 1 Mahjong"
+subtitle: Keeping the same 72 familiar tiles while learning to claim discards from your left and spotting your very first winning pattern.
+intro: "We keep the exact same **72 tiles (Circles and Bamboo)** so there are zero new symbols to memorize yet! Instead, you grow your hand to **7 + 1 (2 Melds + 1 Pair)**, learn how to claim a Sequence with **[[Chii]]**, and meet your very first winning pattern."
+
+chii_heading: "Calling a Sequence: [[Chii]] (From the Player on Your LEFT)"
+chii_p1: "Until now, you only claimed another player's discard to win by [[Ron]] (discard win). Now you can also claim a fresh discard mid-round to finish a **Sequence (3 in a row)**! Whenever the player sitting on your immediate **LEFT** discards a tile that completes a Sequence with two tiles in your hand, call **\"[[Chii]]!\" (sequence call)**."
+chii_table_title: "Where Your Called [[Chii]] Goes on the Table"
+chii_table_caption: "Take the tile from the player on your **LEFT**, lay the finished 3-tile Sequence face-up in your **bottom-right corner** with the stolen tile turned sideways on the left, and then discard 1 tile from your hand."
+chii_table_labels:
+  seat0: "You (Caller)"
+  seat1: "Right"
+  seat2: "Across"
+  seat3: "Player on LEFT"
+  cornerLabel: "Right corner"
+  arrowLabel: "Chii! (from LEFT)"
+  calloutText: "Sideways tile always sits on the left to show it came from the player on your LEFT."
+
+chii_hand_title: "An [[Open Hand]] After Calling [[Chii]]"
+chii_hand_caption: "Calling [[Chii]] turns your hand into an **[[Open Hand]]** instead of a **[[Closed Hand]]** — even though only those 3 called tiles sit face-up while the rest of your hand stays hidden! Your called `2-3-4p` stays locked in your right corner while you finish `5-6-7s` + Pair `8-8p`."
+
+left_only_title: "Remember: [[Chii]] Comes From Your LEFT Player!"
+left_only_body: "You can call **[[Chii]]** from the player sitting directly on your **LEFT** — never from across the table and never from your right. Why? Because your turn comes right after the player on your left, so claiming their discard keeps turn order flowing cleanly!"
+
+simples_heading: "Middle Tiles ([[Simples]]) vs. Edge Tiles ([[Terminals]])"
+simples_p1: "Every numbered suit divides cleanly into two families you will hear about throughout Mahjong: **[[Terminals]] (the edge 1s and 9s)** and **[[Simples]] (the middle numbers 2 through 8)**."
+simples_row_title: "Edge Tiles (1 & 9) vs. Middle [[Simples]] (2 through 8)"
+simples_row_caption: "Highlighted tiles `2` through `8` are **[[Simples]]**; the dimmed `1` and `9` at the ends are **[[Terminals]]**."
+
+tanyao_intro_title: "Your First Winning Pattern ([[Yaku]]): All Simples (Tanyao)"
+tanyao_intro_body: "Later in full Riichi Mahjong, every winning hand needs a recognized pattern called a **[[Yaku]] (winning pattern)**. Here is the easiest one to spot right now: **Tanyao (All Simples)** — build your entire hand using **only [[Simples]] (`2` through `8`)**, with zero `1`s and zero `9`s! Even better, All Simples works with both Closed and **[[Open Hand]]s** (after calling [[Chii]])."
+
+puzzles_title: Quick Exercises — Step 2
+puzzles_intro: "Check your [[Chii]] rules and spot [[Simples]] before playing 7 + 1."
+p1_prompt: "{player3} holds `3-4p`, `6-7-8s`, and `5-5p`. The player sitting **across** from her discards `2p`, and later the player on her **LEFT** discards `5p`. Which discard can she claim with **[[Chii]]**?"
+p1_answer: "The `5p` from the player on her **LEFT** (not the `2p` from across)."
+p1_explanation: "[[Chii]] (sequence call) is ONLY allowed from the player sitting on your immediate **LEFT**."
+p2_prompt: "{player1} holds `5-6s`, `2-3-4p`, and `7-7s`. The player on his **LEFT** discards one of these four tiles. Which choices let {player1} call **[[Chii]]** (or even **[[Ron]]** to win!)?"
+p2_answer: "**A (`4s`)** and **B (`7s`)**"
+p2_explanation: "Either `4s` makes `4-5-6s` or `7s` makes `5-6-7s` — in fact, since `2-3-4p` and `7-7s` are already done, {player1} can call **[[Ron]]** on `4s` or `7s` from *anyone* to win immediately!"
+p3_prompt: "Which two tiles below are **[[Simples]] (middle numbers 2–8)**?"
+p3_answer: "**B (`4p`)** and **D (`6s`)**"
+p3_explanation: "`1s` (Peacock) and `9p` sit at the edges, so they are **[[Terminals]]** — only `2` through `8` are **[[Simples]]**."
+p4_prompt: "Does this 8-tile winning hand (`2-3-4p`, `5-6-7s`, `8-8p`) qualify for **All Simples (Tanyao)**?"
+p4_answer: "Yes — All Simples (Tanyao)!"
+p4_explanation: "Every single tile in the hand is between `2` and `8` — zero `1`s and zero `9`s."
+p5_prompt: "Does this 8-tile winning hand (`1-2-3p`, `4-5-6s`, `7-7s`) qualify for **All Simples (Tanyao)**?"
+p5_answer: "No — `1p` breaks All Simples!"
+p5_explanation: "`1p` is an edge tile (**[[Terminals]]**), so the hand is not All Simples."
+
+tg2_setup_diagram_title: "Starting Setup for 7 + 1 Mahjong"
+tg2_setup_diagram_caption: "Same 72 yellow-backed Circles & Bamboo tiles in the center — each player starts with 7 tiles!"
+tg2_setup_labels:
+  seat0: "Player 1 (7 tiles)"
+  seat1: "Player 2"
+  seat2: "Player 3"
+  seat3: "Player 4"
+  pileLabel: "72 tiles (Circles & Bamboo)"
+
+tg2_title: "Training Game 2: 7 + 1 Mahjong With Chii (72 Tiles)"
+tg2_subtitle: Two Melds + One Pair using the same 72 Circles & Bamboo tiles, plus Chii and a bonus point for All Simples!
+tg2_players: "2 to 4 players"
+tg2_goal: "Complete **2 [[Meld]]s (groups of 3 tiles) + 1 Pair** (8 tiles total, counting any face-up [[Chii]] meld)."
+tg2_setup_1: "Mix the same **72 Circles & Bamboo tiles** yellow-backs-up in the center and deal **7 tiles** to each player."
+tg2_setup_2: "Optional tip: play the first round face-up so everyone sees how [[Chii]] works from the **LEFT** player, then stand tiles up closed!"
+tg2_setup_3: "Turns run counter-clockwise (to your right)."
+tg2_rule_1: "On your turn, draw 1 tile, check for **[[Tsumo]] (own-draw win)**, or discard 1 tile face-up."
+tg2_rule_2: "Whenever the player on your **LEFT** discards a tile that finishes a Sequence with two tiles in your hand, you may call **\"[[Chii]]!\"**, place the 3 tiles in your **right corner** (stolen tile sideways on the left), and discard 1 tile."
+tg2_rule_3: "Call **\"[[Ron]]!\"** anytime *anyone* discards your winning 8th tile!"
+tg2_rule_4: "**First Pattern Bonus:** Score **1 point** for any 7 + 1 win, or **2 points** if your whole hand is **All Simples (Tanyao — only 2–8)**!"
+tg2_win_condition: "First player to show **2 Melds + 1 Pair** wins the round. Play 4–6 rounds!"
+tg2_example_caption: "Winning 7 + 1 hand with open [[Chii]] (`2-3-4p`) + `5-6-7s` + Pair `4-4p` — AND every tile is 2–8, so it earns the All Simples bonus!"

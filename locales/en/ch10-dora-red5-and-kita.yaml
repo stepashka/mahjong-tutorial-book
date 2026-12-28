@@ -1,0 +1,63 @@
+title: "Bonus Tiles — Dora, Swapping In Red Fives & Kita"
+subtitle: Supercharging winning hands into Mangan and Haneman payouts with bonus Han!
+intro: "You have played a real East Round with [[Tenbou]] scoring sticks and [[Riichi]]! Now we wake up the **[[Dead Wall]]** and finally bring out those **extra all-red fives** we kept tucked in the box since Step 1."
+
+dora_heading: "Flipping the [[Dora]] Indicator on the Dead Wall"
+dora_p1: "Right after building and splitting the walls with the 2 dice, flip the **3rd upper tile from the right end of the [[Dead Wall]]** face-up! This tile is the **Dora indicator**, and it points to the lucky **[[Dora]] (bonus +1 Han tile)** for this hand: the [[Dora]] is always the **next tile in sequence** after the indicator!"
+dora_wall_title: Where to Flip the Dora Indicator
+dora_wall_caption: "Here the indicator shows **4 of Circles (`4p`)**, so every **5 of Circles (`5p` — including the Red 5!)** in a winning hand adds **+1 bonus [[Han]]**!"
+dora_wall_labels:
+  deadWall: "Dead Wall (7 stacks)"
+  doraIndicator: "Dora Indicator (4p → 5p is Dora!)"
+  replacement: "Replacement Draws (4 tiles)"
+  liveWall: "Live Wall ←"
+
+dora_cycle_title: "Dora Wrap-Around Rules (When the Indicator Is a 9, North, or Red Dragon)"
+dora_cycle_caption: "Numbered suits wrap 9 → 1; Winds cycle East → South → West → North → East; Dragons cycle White → Green → Red → White."
+dora_cycle_labels:
+  numbersTitle: "Numbered Suits (Next number · 9 → 1)"
+  windsTitle: "Winds (E → S → W → N → E)"
+  dragonsTitle: "Dragons (White → Green → Red → White)"
+
+red_fives_heading: "Swapping In Our Extra Red Fives ([[Aka-Dora]])"
+red_fives_p1: "Remember the **extra all-red fives** tucked aside in our box (one for Characters `0m`, one for Circles `0p`, one for Bamboo `0s`)? From Step 10 onward, **swap out 1 normal 5 of each suit** and put the matching Red Five in its place (so each suit STILL has exactly 4 fives: three regular + one all-red!). Every **[[Aka-Dora]] (Red Five)** in a winning hand adds **+1 automatic bonus [[Han]]** — and if `4p` is the Dora indicator, the Red 5 of Circles counts **twice** (+1 regular Dora + +1 Red Five = **+2 Han** from a single tile!). *(In 3-player [[Sanma]], swap in only the Red 5 of Circles and Red 5 of Bamboo since `2m–8m` are out.)*"
+red_fives_row_title: "The Three Red Fives ([[Aka-Dora]]) — Swap 1 Normal 5 Out per Suit"
+red_fives_caption: "Always keep total fives at 4 per suit (3 normal + 1 red), keeping total tiles at exactly 136 (or 108 in Sanma)."
+
+kita_heading: "3-Player Bonus: [[Kita]] (Peeling North Winds in [[Sanma]])"
+kita_p1: "In 3-player [[Sanma]], nobody sits in the North seat — so North Winds (`4z`) become instant bonus tiles! On your turn in [[Sanma]], say **\"[[Kita]]!\" (North peel)**, lay a North Wind face-up beside your hand, and immediately draw a replacement tile from the **right end of the [[Dead Wall]]**. Each peeled North Wind gives **+1 bonus [[Han]]** and keeps your hand **completely closed**!"
+kita_hand_title: "A [[Sanma]] Hand With a Red Five & a [[Kita]] Peel"
+kita_hand_caption: "White Dragon Yakuhai (1) + Red 5 of Circles (1) + [[Kita]] North peel (1) + Menzen Tsumo (1) = **4 Han**!"
+
+dora_not_yaku_title: "Crucial Rule: [[Dora]] Never Replaces a [[Yaku]]!"
+dora_not_yaku_body: "[[Dora]], **[[Aka-Dora]] (Red Fives)**, and **[[Kita]] (North peels)** boost a winning hand's score — **but they NEVER count as a [[Yaku]] by themselves**. Even holding four Dora tiles, you still need at least **1 real [[Yaku]]** (like All Simples, Yakuhai, Pinfu, or [[Riichi]]) to win!"
+
+puzzles_title: Quick Exercises — Step 10
+puzzles_intro: "Practice Dora wrap-around, Red Five setup, bonus Han counting, and the Dora-only trap."
+p1_prompt: "The Dora indicator on the Dead Wall is **9 Man (`9m`)**. Which tile is the actual **[[Dora]]**?"
+p1_answer: "**B (`1m` — 1 of Characters)**"
+p1_explanation: "Numbered suits wrap around from `9` back to `1` in the same suit (`9m → 1m`)."
+p2_prompt: "If the Dora indicator is (a) **North Wind (`4z`)** or (b) **Red Dragon (`7z`)**, which tile is the actual **[[Dora]]** in each case?"
+p2_answer: "(a) **East Wind (`1z`)**, (b) **White Dragon (`5z`)**"
+p2_explanation: "Winds wrap `North → East`; Dragons wrap `Red → White`."
+p3_prompt: "Our box has 4 normal fives PLUS 1 extra Red Five per suit. Before adding Red Fives to the game in Step 10, what must you do with the normal fives?"
+p3_answer: "**Swap out 1 normal 5 of each suit** (putting those normal 5s in the box) for each Red Five you put in!"
+p3_explanation: "Every suit must still have exactly 4 copies of 5 (3 normal + 1 red), keeping the set at 136 tiles (or 108 in Sanma)."
+p4_prompt: "{player2} wins this closed hand by [[Ron]] after declaring **[[Riichi]]**. The Dora indicator is `4p`. How many total **[[Han]]** is her hand worth?"
+p4_answer: "**4 Han!** (Riichi 1 + All Simples 1 + Dora 5p 1 + Red Five 0p 1 = 4 Han)"
+p4_explanation: "Her Red 5 of Circles (`0p`) counts as BOTH regular Dora (`4p → 5p`) AND Red Five (`Aka-Dora`) = +2 bonus Han!"
+p5_prompt: "{player1} opened his hand with [[Chii]] on `4-5-6s`. He holds the Red 5 of Circles (`0p`), and the Dora indicator is `4p` (+2 bonus Han!). Can he win on `7s`?"
+p5_answer: "No — zero Yaku!"
+p5_explanation: "Open hand with `1m` and `9p` (no All Simples) and no Honor triplet. Bonus Dora can never substitute for a real [[Yaku]]!"
+
+tg10_title: "Training Game 10: Dora Dash (3 or 4 Players)"
+tg10_subtitle: East Round with Tenbou sticks, Riichi, Dead Wall Dora indicators, swapped-in Red Fives, and Sanma Kita!
+tg10_players: "3 players (Sanma) or 4 players (Yonma)"
+tg10_goal: "Win an East Round ([[Tonpuusen]]) by pairing safe [[Yaku]] with juicy [[Dora]] and Red Five bonuses."
+tg10_setup_1: "Swap 1 normal five per suit out for its Red Five (all 3 suits in 4P; Circles & Bamboo in 3P). Deal starting [[Tenbou]] sticks (25,000 / 35,000)."
+tg10_setup_2: "Build yellow-backed walls, roll 2 dice, split the wall, and **flip the 3rd upper tile from the right of the [[Dead Wall]]** face-up as the Dora indicator!"
+tg10_rule_1: "Every copy of the [[Dora]] tile and every Red Five ([[Aka-Dora]]) adds **+1 Han** to any valid winning hand."
+tg10_rule_2: "In 3-player [[Sanma]], players may declare **\"[[Kita]]!\"** on their turn to place a North Wind face-up (+1 Han) and draw a replacement from the right end of the [[Dead Wall]]."
+tg10_rule_3: "Remember: always verify at least **1 real [[Yaku]]** before adding bonus Han!"
+tg10_win_condition: "Count [[Tenbou]] sticks after the East Round — watch a single Red Five turn a small hand into an 8,000-point [[Mangan]]!"
+tg10_example_caption: "Indicator `4p`: All Simples (1) + Dora `0p` (1) + Red Five `0p` (1) = **3 Han** (3,900 / 5,800 pts)!"

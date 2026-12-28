@@ -1,0 +1,89 @@
+docTitle: "Spickzettel & Nachschlagewerk"
+docSubtitle: "Lege diese illustrierte Übersicht, Punktetabelle und das alphabetische Glossar beim Spielen einfach neben deinen Platz."
+editionBadge: "Deutsche Ausgabe"
+quickStartTitle: "Schnellstart am Tisch"
+kanjiDecoderTitle: "Stein- & Zeichen-Entschlüsseler"
+kanjiManzuNote: "Zeichen (Manzu): Lies nur die obere schwarze Zahl (1–9); für die 5 steht das formelle Bankier-Zeichen `伍`."
+kanjiHonorsNote: "Winde (`東` Ost, `南` Süd, `西` West, `北` Nord) & Drachen (leerer Weißer, kunstvoller dunkelgrüner `發`, rotes Ziel `中`)."
+turnCallsTitle: "Zugreihenfolge & Ruf-Priorität"
+turnCallsItems:
+  - "**Zugreihenfolge:** Wandert immer **gegen den Uhrzeigersinn** (zur Person rechts von dir)."
+  - "**Normaler Zug:** 1 Stein ziehen → auf **Tsumo** prüfen → 1 Stein offen in ordentlichen 6er-Reihen abwerfen."
+  - "**Abwurf rufen:** **Ron** (Sieg) schlägt **Pon** (Drilling) oder **Kan** (Vierling), und beide schlagen **Chii** (Folge nur von der Person **LINKS** von dir)."
+  - "**3-Personen-Sanma:** 2m–8m entfernen (108 Steine, 3 Mauern × 18 Stapel), **kein Chii**, Nordwinde als **Kita** beiseitelegen (+1 Dora)."
+doraCycleTitle: "Dora-Folgeketten (Umbruch)"
+doraLabels:
+  numbersTitle: "Zahlenfarben (Nächste Zahl · 9 → 1)"
+  windsTitle: "Winde (O → S → W → N → O)"
+  dragonsTitle: "Drachen (Weiß → Grün → Rot → Weiß)"
+  indicator: "Anzeiger"
+  dora: "Dora (+1)"
+tenbouTitle: "Punktestäbchen (Tenbou)"
+yakuGuideTitle: "Illustrierter Yaku-Überblick"
+yakuGuideIntro: "Jede Gewinnhand braucht mindestens **1 Yaku** (Dora und Rote Fünfer liefern Extra-Han, ersetzen aber niemals ein Yaku)."
+scoringTitle: "Schnelle Punktetabellen (4 Personen & 3 Personen)"
+scoringIntro: "Zähle die gesamten **Han** (Yaku + Dora + Rote Fünfer + Kita). Die meisten Hände nutzen die **30-Fu**-Spalte; geschlossene Ron-Hände mit zusätzlichen Drillingen oder engem Warten nutzen **40 Fu**; Sieben Paare zählt immer **25 Fu**."
+fourPlayerTableTitle: "4 Personen (Yonma) – Schnelle Auszahlungen"
+fourPlayerHeaders:
+  - "Han / Stufe"
+  - "Nicht-Geber Ron"
+  - "Nicht-Geber Tsumo (Andere / Geber)"
+  - "Geber Ron"
+  - "Geber Tsumo (Alle)"
+fourPlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1.000 / 1.300", "300–500 / 400–700", "1.500 / 2.000", "500 / 700 je"]
+  - ["2 Han (25 Fu · 7 Paare)", "1.600", "400 / 800", "2.400", "800 je"]
+  - ["2 Han (30 / 40 Fu)", "2.000 / 2.600", "500–1.000 / 700–1.300", "2.900 / 3.900", "1.000 / 1.300 je"]
+  - ["3 Han (30 / 40 Fu)", "3.900 / 5.200", "1.000–2.000 / 1.300–2.600", "5.800 / 7.700", "2.000 / 2.600 je"]
+  - ["4 Han (30 Fu)", "7.700", "2.000 / 3.900", "11.600", "3.900 je"]
+  - ["Mangan (5 Han · od. 4H 40F)", "8.000", "2.000 / 4.000", "12.000", "4.000 je"]
+  - ["Haneman (6–7 Han)", "12.000", "3.000 / 6.000", "18.000", "6.000 je"]
+  - ["Baiman (8–10 Han)", "16.000", "4.000 / 8.000", "24.000", "8.000 je"]
+  - ["Sanbaiman (11–12 Han)", "24.000", "6.000 / 12.000", "36.000", "12.000 je"]
+  - ["Yakuman (13+ Han)", "32.000", "8.000 / 16.000", "48.000", "16.000 je"]
+threePlayerTableTitle: "3 Personen (Sanma) – Schnelle Auszahlungen"
+threePlayerHeaders:
+  - "Han / Stufe"
+  - "Nicht-Geber Ron"
+  - "Nicht-Geber Tsumo (Andere / Geber)"
+  - "Geber Ron"
+  - "Geber Tsumo (Je 2)"
+threePlayerRows:
+  - ["1 Han (30 / 40 Fu)", "1.000 / 1.300", "300–500 / 400–700", "1.500 / 2.000", "500 / 700 je"]
+  - ["2 Han (25 Fu · 7 Paare)", "1.600", "400 / 800", "2.400", "800 je"]
+  - ["2 Han (30 / 40 Fu)", "2.000 / 2.600", "500–1.000 / 700–1.300", "2.900 / 3.900", "1.000 / 1.300 je"]
+  - ["3 Han (30 / 40 Fu)", "3.900 / 5.200", "1.000–2.000 / 1.300–2.600", "5.800 / 7.700", "2.000 / 2.600 je"]
+  - ["Mangan (5 Han · od. 4H 40F)", "8.000", "2.000 / 4.000", "12.000", "4.000 je"]
+  - ["Haneman (6–7 Han)", "12.000", "3.000 / 6.000", "18.000", "6.000 je"]
+  - ["Baiman (8–10 Han)", "16.000", "4.000 / 8.000", "24.000", "8.000 je"]
+  - ["Sanbaiman (11–12 Han)", "24.000", "6.000 / 12.000", "36.000", "12.000 je"]
+  - ["Yakuman (13+ Han)", "32.000", "8.000 / 16.000", "48.000", "16.000 je"]
+extraPayoutsTitle: "Zusatzpunkte & Rundenende"
+extraPayoutsItems:
+  - "**Honba (Wiederholungszähler):** Jedes Stäbchen bringt **+300 Pkt.** bei Ron oder **+100 Pkt. pro zahlender Person** bei Tsumo (+300 zu viert, +200 zu dritt)."
+  - "**Riichi-Stäbchen auf dem Tisch:** Wer gewinnt, kassiert alle 1.000-Punkte-Riichi-Stäbchen ein, die aus der aktuellen oder früheren unentschiedenen Runden liegen."
+  - "**Unentschieden (Ryuukyoku):** Personen OHNE Tenpai zahlen zusammen **3.000 Pkt.** (4P) bzw. **2.000 Pkt.** (3P), gleichmäßig aufgeteilt auf alle im Tenpai."
+fuTitle: "Exakte Fu-Werkstatt (Minipunkte – optional)"
+fuIntro: "Ab 5 Han (Mangan und höher) spielen Fu keine Rolle mehr! Unter 5 Han reicht die schnelle 30-Fu-Spalte für lockere Runden völlig aus. Für exakte Turnierwertung addierst du einfach die Fu unten und **rundest auf den nächsten Zehner AUF** (Ausnahmen: Sieben Paare = fest 25 Fu, Pinfu Tsumo = fest 20 Fu)."
+fuHeaders:
+  - "Merkmal in deiner Hand"
+  - "Zusätzliche Fu"
+fuRows:
+  - ["Basis jeder Gewinnhand", "+20 Fu"]
+  - ["Sieg durch geschlossenes Ron (Menzen Ron)", "+10 Fu"]
+  - ["Sieg durch Tsumo (außer Pinfu Tsumo)", "+2 Fu"]
+  - ["Offener Drilling aus Mittelsteinen (2–8) / Rand- oder Ehrensteinen", "+2 Fu / +4 Fu"]
+  - ["Verdeckter Drilling aus Mittelsteinen (2–8) / Rand- oder Ehrensteinen", "+4 Fu / +8 Fu"]
+  - ["Offenes Kan aus Mittelsteinen (2–8) / Rand- oder Ehrensteinen", "+8 Fu / +16 Fu"]
+  - ["Verdecktes Kan aus Mittelsteinen (2–8) / Rand- oder Ehrensteinen", "+16 Fu / +32 Fu"]
+  - ["Wertvolles Paar (Drache, Sitzwind oder Rundenwind)", "+2 Fu (Doppelwind +4 Fu)"]
+  - ["Enges Warten (Mitte Kanchan, Rand Penchan oder Paar Tanki)", "+2 Fu"]
+  - ["Letzter Schritt (außer 25-Fu Sieben Paare & 20-Fu Pinfu Tsumo)", "Auf nächsten Zehner AUFrunden (z. B. 32 → 40 Fu)"]
+fuWorkedTitle: "Drei schnelle Rechenbeispiele"
+fuWorkedItems:
+  - "**Pinfu + Riichi per Ron:** Basis 20 + geschlossenes Ron 10 + 0 extra = **30 Fu** → 2 Han 30 Fu = **2.000 Pkt.** (Nicht-Geber)."
+  - "**Geschlossene Hand mit verdecktem Roten-Drachen-Drilling + Ron:** Basis 20 + geschlossenes Ron 10 + verdeckter Ehren-Drilling 8 = 38 → AUFgerundet **40 Fu** → 2 Han 40 Fu = **2.600 Pkt.**"
+  - "**Sieben Paare + Riichi (3 Han):** Sieben Paare zählt immer fest **25 Fu** (nie gerundet) → 3 Han 25 Fu = **3.200 Pkt.** (Nicht-Geber Ron) / **4.800 Pkt.** (Geber Ron)."
+glossaryTitle: "Alphabetisches Glossar (A–Z)"
+glossaryIntro: "Jeder japanische Fachbegriff und jedes Kernkonzept aus diesem Buch, alphabetisch sortiert mit klarer Bedeutung und dem Schritt, in dem er auftaucht."
+footerNote: "Riichi Mahjong: Handbuch für Freunde & Familie · Spickzettel & Nachschlagewerk"

@@ -1,0 +1,80 @@
+title: "The Three Dragons, Calling Triplets (Pon) & Dragon Yakuhai"
+subtitle: "Adding only 12 Dragon tiles (84 tiles total), separating history from folklore, and calling Pon from any player."
+intro: "Time to unpack **just three new symbols** from the box: the **Three Dragons** (12 tiles total, bringing our game from 72 to **84 tiles**). Dragons pair perfectly with our next call: **[[Pon]] (calling a Triplet from ANY player)**!"
+
+dragons_heading: "Meet the Three Dragons (12 Tiles Added → 84 Tiles)"
+dragons_intro: "Pull out the 4 White, 4 Green, and 4 Red Dragon tiles from the box and mix them with your Circles and Bamboo."
+
+dragon_story_title: "History vs. Folklore — Are They Really Dragons?"
+dragon_story_p1: "**The real history:** These three tiles were never called \"dragons\" in East Asia — nor are they named after their colors (`發` was often painted blue or black on older sets!). They evolved gradually in late 19th-century China: **White (`白板`, \"white board\")** grew out of blank replacement tiles, **Red (`紅中`, \"red center\")** appeared around 1870, and **Green (`發財`, short for \"strike it rich / prosper\")** joined by 1890. Together they are called *Sangenpai* (`三元牌`, **\"Three Fundamental Tiles\"**) or *Arrow Tiles* (`箭牌`). In the 1920s, American businessman **Joseph Park Babcock** invented the \"White, Green, and Red Dragon\" nicknames as a Western marketing hook — which caught on across Europe and America."
+dragon_story_p2: "**Popular folk stories (great for memory!):** Later stories linked the three characters to **Confucian virtues** (Red = benevolence/centering, Green = sincerity/prosperity, White = purity) or to **Chinese archery** (Red = hit the center, Green = release the bow, White = untouched blank board). Neither is literal history — just charming legends that make all three shapes easy to remember!"
+
+dragons_grid_title: The Three Dragons (White, Green, Red)
+d_white_name: White Dragon
+d_white_read: "白 (Haku)"
+d_white_tip: "Pure blank white ivory — no symbol at all! Remember the clean blank archery board."
+d_green_name: Green Dragon
+d_green_read: "發 (Hatsu)"
+d_green_tip: "Dense, ornate calligraphy with a peaked top and two sweeping legs — the only Dragon with this busy shape."
+d_red_name: Red Dragon
+d_red_read: "中 (Chun)"
+d_red_tip: "A simple bright red rectangle pierced straight down the middle — a red target bullseye."
+
+dragon_ink_title: "Reminder: Our Dark Green Dragon Looks Almost Black!"
+dragon_ink_body: "On our set, the dark green engraving on `發` looks almost black under warm room lights. Even when it looks dark or black at a glance, it is always called the **Green Dragon** — and its ornate shape makes it impossible to confuse with the blank White Dragon or the simple red target `中`!"
+
+honors_vs_simples_heading: "[[Honors]] vs. [[Simples]] (Why Dragons Never Make Sequences)"
+honors_vs_simples_p1: "Dragons (and the Winds we will meet in Step 4) are called **[[Honors]] (non-numbered tiles)**. Unlike **[[Simples]] (2–8)** and **[[Terminals]] (1 & 9)**, [[Honors]] have no numbers — so they can **never** make a Sequence! Three different Dragons (`White + Green + Red`) are NOT a meld; Dragons only form **Pairs** and **Triplets**."
+
+pon_heading: "Calling a Triplet: [[Pon]] (From ANY Player!)"
+pon_p1: "Whenever you hold **a Pair** of any tile (a Dragon, Circle, or Bamboo) and **ANY player** around the table discards the 3rd matching tile, you may immediately call **\"[[Pon]]!\" (triplet call)**! Place all three tiles face-up in your **bottom-right corner** with one tile turned **sideways** pointing toward the player who discarded it, then discard 1 tile from your hand. Play then continues from you!"
+pon_table_title: "Where Your Called [[Pon]] Goes on the Table"
+pon_table_caption: "Here the player **across** from you discards a Red Dragon (`7z`). You call **\"[[Pon]]!\"**, lay the three Red Dragons in your right corner with the **middle tile sideways** (pointing across), and discard 1 tile. *(Sideways left = from Left; sideways middle = from Across; sideways right = from Right.)*"
+pon_table_labels:
+  seat0: "You (Caller)"
+  seat1: "Right"
+  seat2: "Discarder (Across)"
+  seat3: "Left"
+  cornerLabel: "Right corner"
+  arrowLabel: "Pon! (from ANYONE)"
+  calloutText: "The sideways tile shows who dropped it: left tile = Left, middle = Across, right = Right."
+
+call_priority_title: "Who Wins When Two Players Call the Same Discard?"
+call_priority_body: "If two people want the exact same discard at once: **[[Ron]] (winning)** always beats **[[Pon]] (triplet)**, and **[[Pon]] (triplet)** always beats **[[Chii]] (sequence)**!"
+
+yakuhai_heading: "Your Second Winning Pattern ([[Yaku]]): Dragon Triplet (Yakuhai)"
+yakuhai_p1: "Here is why players get excited when they draw two Dragons: a **Triplet of ANY Dragon** (White, Green, or Red) is an instant **[[Yaku]] (winning pattern)** called **Yakuhai**! It works whether you drew all three yourself **or** called **[[Pon]]** on the third Dragon — making it the easiest open-hand pattern in Riichi Mahjong."
+yakuhai_hand_title: "Winning With a Dragon Triplet (Yakuhai · Open OK)"
+yakuhai_hand_caption: "Calling [[Pon]] on Green Dragons (`6z`) locks in your **Yakuhai** winning pattern right away — then `2-3-4p` + `8-8s` finishes the 7 + 1 hand!"
+
+puzzles_title: Quick Exercises — Step 3
+puzzles_intro: "Test your Dragon spotting, [[Pon]] rules, and call priority before playing."
+p1_prompt: "Name these three Dragons from left to right:"
+p1_answer: "Green Dragon (`發`), White Dragon (`白`), Red Dragon (`中`)"
+p1_explanation: "`發` is the ornate Green Dragon (even if dark green looks almost black on real tiles!), the blank ivory tile is White Dragon, and `中` is the Red Dragon bullseye."
+p2_prompt: "{player2} holds one White Dragon, one Green Dragon, one Red Dragon, and `3-3p`. Is this a valid 4 + 1 winning hand?"
+p2_answer: "No — Dragons are [[Honors]] and can never form a Sequence!"
+p2_explanation: "Three different Dragons do NOT make a meld. Dragons can only form Pairs (2 identical) or Triplets (3 identical)."
+p3_prompt: "{player1} holds `3-4-5p`, two Red Dragons (`7-7z`), and `4-5s`. The player sitting **across** from him discards one tile below. Which tile can {player1} call **[[Pon]]** on?"
+p3_answer: "**A (Red Dragon `7z`)**"
+p3_explanation: "[[Pon]] works from ANY player when you hold a Pair (`7-7z`). He cannot call [[Chii]] on `3s` or `6s` from across the table!"
+p4_prompt: "{grandpa} discards a `5p`. {player3} shouts **\"[[Chii]]!\"** to make `4-5-6p`, and at the exact same moment {player4} shouts **\"[[Pon]]!\"** to make `5-5-5p`. Who gets the `5p`?"
+p4_answer: "{player4} gets it (**[[Pon]]** beats **[[Chii]]**)!"
+p4_explanation: "Official call priority is always **[[Ron]] > [[Pon]] > [[Chii]]**."
+p5_prompt: "{grandma} called [[Pon]] on White Dragon (`5z`) and completes `1-2-3s` + `9-9p`. Does she have a real **[[Yaku]] (winning pattern)** even though she has `1s` and `9p`?"
+p5_answer: "Yes — **Yakuhai** (White Dragon Triplet)!"
+p5_explanation: "Her White Dragon Triplet is a full Open-OK [[Yaku]] all by itself, so she doesn't need All Simples."
+
+tg3_title: "Training Game 3: Dragon Hunt 7 + 1 (84 Tiles)"
+tg3_subtitle: Circles, Bamboo, and all Three Dragons — practicing Pon, Chii, and our first two Yaku!
+tg3_players: "3 to 4 players"
+tg3_goal: "Complete **2 [[Meld]]s (groups of 3 tiles) + 1 Pair** (8 tiles total) with Circles, Bamboo, and Dragons."
+tg3_setup_1: "Mix Circles (36), Bamboo (36), and the 3 Dragons (12) yellow-backs-up (**84 tiles total**)."
+tg3_setup_2: "Deal **7 tiles** to each player. (Feel free to play Round 1 open face-up to practice placing [[Pon]] sideways toward the discarder!)"
+tg3_setup_3: "Turns run counter-clockwise (to your right)."
+tg3_rule_1: "Call **[[Pon]]** from **ANY** player to finish a Triplet (place in your right corner with one tile sideways toward the discarder)."
+tg3_rule_2: "Call **[[Chii]]** from the player on your **LEFT** to finish a Sequence."
+tg3_rule_3: "Remember priority: **[[Ron]] > [[Pon]] > [[Chii]]**."
+tg3_rule_4: "**Pattern Bonus:** Score **1 point** for a normal win, or **2 points** if your hand includes a **Dragon Triplet (Yakuhai)** or **All Simples (Tanyao)**!"
+tg3_win_condition: "First player to complete **2 Melds + 1 Pair** wins the round. Play 4–6 rounds until every Dragon and Pon direction feels automatic."
+tg3_example_caption: "Winning 7 + 1 hand: open [[Pon]] of Red Dragons (taken from the player on the right!) + `4-5-6s` + Pair of `2p`."

@@ -1,0 +1,93 @@
+docTitle: "Boussole des Vents et Guide des Dés"
+docSubtitle: "Posez-la au centre de la table et alignez votre défausse le long de votre bord."
+windNames:
+  east: "Est"
+  south: "Sud"
+  west: "Ouest"
+  north: "Nord"
+dealerBadge: "Est"
+fourPlayer:
+  headerTitle: "Boussole carrée des Vents — 4 joueurs (Yonma)"
+  headerBadge: "4 joueurs · 136 tuiles · 4 murs × 17 piles"
+  headerSubtitle: "Orientez Est vers le donneur actuel. Chaque mur compte 17 piles de large (2 tuiles de haut) et chaque bord fait face à un joueur pour aligner la défausse par rangées de 6 tuiles."
+  compass:
+    centerTitle: "BOUSSOLE DES VENTS\n4 JOUEURS"
+    centerSubtitle: "Sens antihoraire · 4 murs × 17 piles"
+    cutoutSubtitle: "Tours, compte des dés et donneur : sens antihoraire"
+    diceHint: "Ouverture du mur aux 2 dés (Est = 1)"
+    startBadge: "départ"
+    discardEdgeHint: "Défaussez en rangées de 6 le long de ce bord"
+    seats:
+      east:
+        name: "EST"
+        role: "Donneur (vous)"
+        positionHint: "Départ du compte · dés 5, 9"
+      south:
+        name: "SUD"
+        role: "À droite d'Est"
+        positionHint: "Tour suivant · dés 2, 6, 10"
+      west:
+        name: "OUEST"
+        role: "En face d'Est"
+        positionHint: "Face à face · dés 3, 7, 11"
+      north:
+        name: "NORD"
+        role: "À gauche d'Est"
+        positionHint: "Avant Est · dés 4, 8, 12"
+  setupStripTitle: "Quatre étapes pour ouvrir le mur et distribuer (4 murs × 17 piles)"
+  setupSteps:
+    - number: "1"
+      title: "Lancez 2 dés"
+      detail: "Est lance les deux dés et additionne les deux chiffres (total de 2 à 12)."
+    - number: "2"
+      title: "Choisissez ce mur"
+      detail: "Repérez le total sur la boussole carrée pour savoir quel mur de 17 piles s'ouvre."
+    - number: "3"
+      title: "Comptez depuis la droite"
+      detail: "Sur ce mur, comptez autant de piles en partant de la droite et séparez le mur juste après."
+    - number: "4"
+      title: "Distribuez & Mur mort"
+      detail: "Laissez 7 piles (14 tuiles) à droite pour le mur mort. Distribuez 13 tuiles chacun (14 à Est)."
+  rotationTitle: "Qui devient Est ensuite ?"
+  rotationCaption: "Lorsqu'un autre joueur remporte la manche, Est (donneur) passe d'un cran en sens antihoraire, au joueur à droite d'Est."
+
+threePlayer:
+  headerTitle: "Boussole triangulaire des Vents — 3 joueurs (Sanma)"
+  headerBadge: "3 joueurs · 108 tuiles · 3 murs × 18 piles"
+  headerSubtitle: "Chaque joueur monte un mur de 18 piles (2 tuiles de haut) et fait face à un bord plat du triangle pour y aligner sa défausse."
+  compass:
+    centerTitle: "BOUSSOLE SANMA\n3 JOUEURS"
+    centerSubtitle: "Sens antihoraire · 3 murs × 18 piles"
+    cutoutSubtitle: "Tours, compte des dés et donneur : sens antihoraire"
+    diceHint: "Ouverture aux 2 dés (3 sièges, Est = 1)"
+    startBadge: "départ"
+    discardEdgeHint: "Défaussez en rangées de 6 le long de ce bord"
+    seats:
+      east:
+        name: "EST"
+        role: "Donneur (vous)"
+        positionHint: "Départ du compte · dés 4, 7, 10"
+      south:
+        name: "SUD"
+        role: "À droite d'Est"
+        positionHint: "Tour suivant · dés 2, 5, 8, 11"
+      west:
+        name: "OUEST"
+        role: "À gauche d'Est"
+        positionHint: "Avant Est · dés 3, 6, 9, 12"
+  remindersTitle: "Quatre règles Sanma à retenir (3 murs × 18 piles)"
+  reminders:
+    - badge: "108 tuiles"
+      title: "Retirez les 2 à 8 Caractères"
+      detail: "Mettez de côté 2m à 8m avant de mélanger ; montez 3 murs de 18 piles chacun. Gardez bien 1m et 9m !"
+    - badge: "Sans Chii"
+      title: "Pon et Kan uniquement"
+      detail: "Vous pouvez appeler Pon ou Kan sur une défausse, mais jamais Chii pour former une suite."
+    - badge: "Dora bonus"
+      title: "Kita (poser le Nord)"
+      detail: "Dès l'Étape 10, posez un Vent Nord face visible à côté de votre main pour +1 Dora et piochez une tuile de remplacement."
+    - badge: "35 000 pts"
+      title: "Capital de départ plus élevé"
+      detail: "Dès l'Étape 9, chaque joueur démarre avec 35 000 points au lieu de 25 000."
+  rotationTitle: "Rotation du donneur en Sanma"
+  rotationCaption: "Après la victoire d'un autre joueur, Est tourne en sens antihoraire sur les trois côtés (Est → Sud → Ouest → Est)."

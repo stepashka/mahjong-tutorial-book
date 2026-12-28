@@ -1,0 +1,70 @@
+title: "The Final Suit — Characters / Numbers (Manzu 1–9)"
+subtitle: Unpacking the last 36 tiles to play with all 136 tiles using easy visual shortcuts for Chinese numerals 1–9.
+intro: "You already recognize 100 of the 136 tiles! Now pull the final suit out of the box — **[[Manzu]] (Characters / Numbers 1 through 9)** — and bring the complete **136-tile set** onto the table (still keeping those extra all-red fives tucked aside until Step 10)."
+
+manzu_heading: "Reading [[Manzu]] (Characters / Numbers 1–9)"
+manzu_p1: "Every **[[Manzu]]** tile stacks two symbols vertically. The **red symbol on the bottom (`萬`)** is identical on all nine tiles — it means \"ten thousand\" and simply marks the suit. Only the **black number on top** changes from 1 to 9!"
+manzu_row_title: Manzu (Characters / Numbers) 1 through 9
+
+manzu_mnemonics_title: Visual Shortcuts for 1–9
+manzu_mnemonics_intro: "Look ONLY at the top black number. Mahjong players use the traditional Chinese-derived tile names shown in parentheses (`ii, ryan, san, suu, uu, rou, chii, paa, kyuu`) — keep this chart open beside you for your first game."
+m1_name: 1 Man
+m1_read: "一 (ii)"
+m1_tip: "One flat horizontal bar — simply 1."
+m2_name: 2 Man
+m2_read: "二 (ryan)"
+m2_tip: "Two stacked horizontal bars — 1 and 2."
+m3_name: 3 Man
+m3_read: "三 (san)"
+m3_tip: "Three horizontal shelves stacked up."
+m4_name: 4 Man
+m4_read: "四 (suu)"
+m4_tip: "A square window with 4 corners and two little curtains inside."
+m5_name: 5 Man
+m5_read: "伍 (uu)"
+m5_tip: "Mahjong uses the formal banker's 5: a tiny standing person (`亻`) on the left next to a blocky `五`."
+m6_name: 6 Man
+m6_read: "六 (rou)"
+m6_tip: "A stick figure wearing a wide hat with two legs planted apart."
+m7_name: 7 Man
+m7_read: "七 (chii)"
+m7_tip: "Tilt your head slightly — it looks like an upside-down 7."
+m8_name: 8 Man
+m8_read: "八 (paa)"
+m8_tip: "Two slanted lines opening like a pitched tent."
+m9_name: 9 Man
+m9_read: "九 (kyuu)"
+m9_tip: "A curving hook with a long swooping tail — almost 10."
+
+manzu_simples_title: "Same Rules as Circles & Bamboo!"
+manzu_simples_body: "Just like Circles and Bamboo, `2m` through `8m` are **[[Simples]]** (count toward All Simples / Tanyao!), `1m` and `9m` are **[[Terminals]]**, and `8-9-1m` never wraps around."
+
+puzzles_title: Quick Exercises — Step 5
+puzzles_intro: "Warm up your Character reading with these five quick puzzles (try not to peek at the chart!)."
+p1_prompt: "Which tile below is **5 Man (`伍`)**?"
+p1_answer: "**B (`5m` — `伍`)**"
+p1_explanation: "Look for the formal banker's 5: a tiny person (`亻`) standing beside a blocky `五`."
+p2_prompt: "Which tile below is **7 Man (`七`)**?"
+p2_answer: "**B (`7m` — `七`)**"
+p2_explanation: "`七` looks like a clean upside-down 7!"
+p3_prompt: "Read these three [[Manzu]] tiles aloud from left to right:"
+p3_answer: "4 Man (`四`), 6 Man (`六`), 9 Man (`九`)"
+p3_explanation: "`四` = 4-corner window, `六` = hat + two legs, `九` = swooping hook."
+p4_prompt: "{player2} holds `5-6m`, `2-3-4p`, `7-7-7s`, and `3-3p` in a 10 + 1 game. Which choices below complete her winning hand?"
+p4_answer: "**A (`4m`)** and **B (`7m`)**"
+p4_explanation: "She is waiting on a two-sided `5-6m` Sequence — either `4m` (`四`) or `7m` (`七`) wins immediately!"
+p5_prompt: "{player1} wins a 10 + 1 hand with `2-3-4m`, `5-6-7p`, `6-6-6s`, and `4-4m`. Does his hand earn **All Simples (Tanyao)**?"
+p5_answer: "Yes — All Simples (Tanyao)!"
+p5_explanation: "Every single tile across all three suits is between `2` and `8` — zero 1s, 9s, Winds, or Dragons."
+
+tg5_title: "Training Game 5: Full-Set 10 + 1 Mahjong (All 136 Tiles!)"
+tg5_subtitle: Three Melds + One Pair with all 136 tiles — the final step before building real walls!
+tg5_players: "3 to 4 players"
+tg5_goal: "Complete **3 [[Meld]]s + 1 Pair** (11 tiles total) using all three numbered suits, Winds, and Dragons."
+tg5_setup_1: "Mix **all 136 standard tiles** yellow-backs-up in the center (keep the extra all-red fives in the box until Step 10)."
+tg5_setup_2: "Deal **10 tiles** to each player. Turns run counter-clockwise."
+tg5_rule_1: "Draw 1 tile, check for **[[Tsumo]] (own draw)**, or discard 1 tile face-up."
+tg5_rule_2: "Call **[[Pon]]** (ANY player), **[[Chii]]** (**LEFT** player only), or **[[Ron]]** (ANY player to win)."
+tg5_rule_3: "Keep the **Visual Cheat Sheet** nearby whenever anyone wants a quick peek at the Manzu 1–9 decoder!"
+tg5_win_condition: "First player to show **3 Melds + 1 Pair** wins the round (bonus +1 point for All Simples or a Dragon/Wind Triplet!)."
+tg5_example_caption: "Full-set 10 + 1 win: `3-4-5m` + `4-5-6p` + open [[Pon]] of Red Dragons + Pair of `8s`."

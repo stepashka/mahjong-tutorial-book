@@ -1,0 +1,39 @@
+bookTitle: Семейный риичи-маджонг
+bookSubtitle: Пошаговая книга для нашего кухонного стола
+editionBadge: Семейное издание
+familyLine: "Для: {player1}, {player2}, {player3}, {player4}, {grandma} и {grandpa}"
+tocTitle: Содержание
+pagePrefix: ""
+stepLabel: "Шаг {n}"
+welcomeLabel: Добро пожаловать
+appendixLabel: Приложение
+calloutLabels:
+  family_scene: За столом
+  tip: Совет
+  poker_bridge: Как в покере
+  watch_out: Осторожно
+  rule_box: Правило
+trainingGameLabels:
+  heading: Тренировочная игра
+  players: Игроки
+  goal: Цель
+  setup: Подготовка
+  rules: Правила
+  winCondition: Победа, когда
+puzzleLabels:
+  heading: Задачки
+  answerKeyHeading: Проверьте себя
+  questionPrefix: Задачка
+  showAnswerHint: Переверните книгу, чтобы проверить
+tileCaptions:
+  1m: 1 Ман
+  2m: 2 Ман
+  3m: 3 Ман
+  0m: Красная 5
+  1z: Восток
+  2z: Юг
+  5z: Белый
+  6z: Зелёный
+drawnLabels: { win: Победа, tsumo: Цумо, ron: Рон, draw: Набор }
+runningFooterLeft: Семейный риичи-маджонг
+runningFooterRight: Учебная книга

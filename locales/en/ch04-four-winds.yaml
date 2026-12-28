@@ -1,0 +1,62 @@
+title: "The Four Winds & Why East and West Are Swapped"
+subtitle: Adding the 16 Wind tiles (100 tiles total), learning counter-clockwise seating, and growing to 10 + 1 hands.
+intro: "Now we unpack the final four **[[Honors]] (non-numbered tiles)**: the **Four Winds** (16 tiles → **100 tiles total**). Just like Dragons, Winds have no numbers, so they only form Pairs and Triplets — never Sequences."
+
+winds_heading: "Meet the Four Winds (16 Tiles Added → 100 Tiles)"
+winds_intro: "Remember the Mahjong Wind order: **East → South → West → North** (always counter-clockwise around the table!)."
+winds_grid_title: The Four Winds (East, South, West, North)
+w_east_name: East Wind
+w_east_read: "東 (Ton)"
+w_east_tip: "A sun rising behind a tall tree — the sun rises in the East!"
+w_south_name: South Wind
+w_south_read: "南 (Nan)"
+w_south_tip: "A warm southern tent topped with a tiny cross-flag."
+w_west_name: West Wind
+w_west_read: "西 (Shaa)"
+w_west_tip: "A flat horizon line with a boxed-in sunset tucked underneath."
+w_north_name: North Wind
+w_north_read: "北 (Pei)"
+w_north_tip: "Two chilly people sitting back-to-back against the cold North wind."
+
+east_west_cosmology_title: "Wait — Why Are East & West Swapped Compared to a Map?"
+east_west_cosmology_p1: "Good eye! On a modern map facing North, East is on your right and West is on your left. On a Mahjong table, if East sits at the bottom and South sits on the right, West ends up across and North on the left — so looking around the circle, **East and West look flipped**!"
+east_west_cosmology_p2: "That isn't a mistake — it follows **traditional Chinese cosmology and astronomy**. Ancient Chinese sky maps were drawn **looking UP at the night sky** (or from the Emperor's throne **facing South** toward the sun). Stand facing South right now: the sun rises on your **left (East)** and sets on your **right (West)** — putting East → South → West → North in a **counter-clockwise** circle!"
+
+winds_ink_title: "Dark Blue Ink Reminder"
+winds_ink_body: "Just like Circles, the dark navy-blue ink on the Four Winds can look nearly black under warm lamps — recognize each Wind by its bold symbol shape!"
+
+seat_wind_yaku_heading: "Lucky Winds: Your Seat Wind & Round Wind (More Yakuhai!)"
+seat_wind_yaku_p1: "Just like a Dragon Triplet in Step 3, a **Triplet of the Round Wind** (usually **East**) OR a **Triplet of your own Seat Wind** (the Wind printed on your side of the compass!) is also a full **Yakuhai [[Yaku]]** — Open OK! Triplets of *other* players' Winds are still valid Triplets, they just don't count as Yakuhai."
+wind_yaku_title: "Winning With an East Wind Triplet (Yakuhai · Open OK)"
+wind_yaku_caption: "In an East Round, calling [[Pon]] on East Wind (`1z`) immediately gives ANY player at the table a legal **Yakuhai** pattern!"
+
+puzzles_title: Quick Exercises — Step 4
+puzzles_intro: "Practice spotting the four Winds and counter-clockwise seating before playing 10 + 1."
+p1_prompt: "Which tile below is the **East Wind (`東`)**?"
+p1_answer: "**B (`東` East Wind)**"
+p1_explanation: "Look for the sun rising behind a tall tree (`東`)."
+p2_prompt: "Which tile below is the **North Wind (`北`)**?"
+p2_answer: "**C (`北` North Wind)**"
+p2_explanation: "`北` looks like two people sitting back-to-back against the cold North wind."
+p3_prompt: "{player2} sits in the **East** seat. Going counter-clockwise around the table (East → South → West → North), who sits directly on {player2}'s **LEFT**?"
+p3_answer: "The **North** player sits on East's left."
+p3_explanation: "South sits on East's right (next turn), West sits across, and North sits on East's left (just before East)."
+p4_prompt: "{player4} is sitting in the **West** seat during an East Round. He calls [[Pon]] on **West Wind (`3z`)** and finishes `3-4-5p`, `6-7-8s`, and `2-2p`. Does his West Wind Triplet count as **Yakuhai**?"
+p4_answer: "Yes — West is his own **Seat Wind**, so it counts as Yakuhai!"
+p4_explanation: "A triplet of *your own Seat Wind*, the *Round Wind*, or *any Dragon* always counts as Yakuhai (Open OK)."
+p5_prompt: "{grandma} holds these 10 tiles (`2-3-4p`, `5-6-7s`, `East-East-East`, `8p`) in a 10 + 1 game. Which choice wins immediately?"
+p5_answer: "**B (`8p`)**"
+p5_explanation: "She already has 3 complete Melds (`2-3-4p`, `5-6-7s`, `1-1-1z`) and just needs one more `8p` to complete her Pair!"
+
+tg4_title: "Training Game 4: Four Winds 10 + 1 (100 Tiles)"
+tg4_subtitle: Three Melds + One Pair using Circles, Bamboo, Dragons, and Winds!
+tg4_players: "3 to 4 players"
+tg4_goal: "Complete **3 [[Meld]]s + 1 Pair** (11 tiles total, counting any face-up [[Pon]] or [[Chii]])."
+tg4_setup_1: "Mix Circles (36), Bamboo (36), Dragons (12), and Winds (16) yellow-backs-up (**100 tiles total** — only Characters stay in the box)."
+tg4_setup_2: "Deal **10 tiles** to each player. Assign everyone a Wind seat (East, South, West, North — counter-clockwise!)."
+tg4_setup_3: "Turns move counter-clockwise (to your right)."
+tg4_rule_1: "Draw 1 tile, check for **[[Tsumo]] (own draw)**, or discard 1 tile face-up."
+tg4_rule_2: "Call **[[Pon]]** (from ANY player), **[[Chii]]** (from your **LEFT** player), or **[[Ron]]** (from anyone to win)."
+tg4_rule_3: "**Pattern Bonus:** Score 1 point for winning, +1 bonus point for **All Simples (Tanyao)**, a **Dragon Triplet**, **East Wind**, or your **Seat Wind**!"
+tg4_win_condition: "First player to show **3 Melds + 1 Pair** wins the round. Play 4 rounds so everyone tries a Wind seat!"
+tg4_example_caption: "Winning 10 + 1 hand: open [[Pon]] of East Wind (Yakuhai!) + `2-3-4p` + `5-6-7s` + Pair of `9s`."

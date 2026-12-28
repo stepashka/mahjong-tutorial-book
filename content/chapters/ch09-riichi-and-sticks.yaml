@@ -1,0 +1,110 @@
+id: ch09-riichi-and-sticks
+stepNumber: 9
+titleKey: title
+subtitleKey: subtitle
+introKey: intro
+showTileCaptions: false
+blocks:
+  - type: heading
+    level: 2
+    textKey: tenbou_heading
+  - type: paragraph
+    textKey: tenbou_p1
+  - type: tenbou_diagram
+    titleKey: tenbou_diagram_title
+    captionKey: tenbou_diagram_caption
+  - type: table
+    titleKey: starting_stacks_title
+    headersKey: starting_stacks_headers
+    rowsKey: starting_stacks_rows
+
+  - type: heading
+    level: 2
+    textKey: riichi_heading
+  - type: paragraph
+    textKey: riichi_p1
+  - type: list
+    ordered: true
+    itemsKey: riichi_steps
+  - type: hand_diagram
+    titleKey: riichi_hand_title
+    captionKey: riichi_hand_caption
+    dsl: 123m 456p 789s 23p 88m + ron(4p)
+    tileWidth: 38
+
+  - type: callout
+    variant: poker_bridge
+    titleKey: poker_riichi_title
+    bodyKeys:
+      - poker_riichi_body
+
+  - type: heading
+    level: 2
+    textKey: quick_scoring_heading
+  - type: paragraph
+    textKey: quick_scoring_p1
+  - type: table
+    titleKey: score_4p_title
+    captionKey: score_4p_caption
+    headersKey: score_headers
+    rowsKey: score_4p_rows
+  - type: table
+    titleKey: score_3p_title
+    captionKey: score_3p_caption
+    headersKey: score_headers
+    rowsKey: score_3p_rows
+
+  - type: puzzle_set
+    id: ch09-exercises
+    titleKey: puzzles_title
+    introKey: puzzles_intro
+    puzzles:
+      - id: ch09-p1-can-riichi
+        promptKey: p1_prompt
+        handDsl: 234m 567p 88s 45s | pon(7z,left)
+        questionType: general
+        acceptedAnswers: ["no"]
+        answerKey: p1_answer
+        explanationKey: p1_explanation
+      - id: ch09-p2-closed-riichi
+        promptKey: p2_prompt
+        handDsl: 123m 456p 789s 55m 23p
+        questionType: general
+        acceptedAnswers: ["yes"]
+        answerKey: p2_answer
+        explanationKey: p2_explanation
+      - id: ch09-p3-payout-4p
+        promptKey: p3_prompt
+        questionType: general
+        acceptedAnswers: ["8000"]
+        answerKey: p3_answer
+        explanationKey: p3_explanation
+      - id: ch09-p4-payout-3p
+        promptKey: p4_prompt
+        questionType: general
+        acceptedAnswers: ["4000 each"]
+        answerKey: p4_answer
+        explanationKey: p4_explanation
+      - id: ch09-p5-riichi-stick
+        promptKey: p5_prompt
+        questionType: general
+        acceptedAnswers: ["1000 red-dot stick"]
+        answerKey: p5_answer
+        explanationKey: p5_explanation
+
+  - type: training_game
+    id: tg09-east-round
+    titleKey: tg9_title
+    subtitleKey: tg9_subtitle
+    playersKey: tg9_players
+    goalKey: tg9_goal
+    setupKeys:
+      - tg9_setup_1
+      - tg9_setup_2
+    rulesKeys:
+      - tg9_rule_1
+      - tg9_rule_2
+      - tg9_rule_3
+    winConditionKey: tg9_win_condition
+    exampleHandDsl: 234m 345p 678s 55m 23s + ron(4s)
+    exampleCaptionKey: tg9_example_caption

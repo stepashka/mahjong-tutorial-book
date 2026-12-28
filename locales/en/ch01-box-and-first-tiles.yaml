@@ -1,0 +1,120 @@
+title: "Opening the Box, Two Easy Suits, Waits & 4 + 1 Mahjong"
+subtitle: Unpacking the set, reading Circles and Bamboo, spotting winning waits, and playing fast 4 + 1 rounds.
+intro: "Let's open the case together! We will check what is inside, pull out just **two easy suits (72 tiles)** so hands connect quickly, and learn how to build groups, spot winning waits, and win your very first round."
+
+box_heading: What's Inside Our Box
+box_intro: "Here are the four items in our Japanese Mahjong case — and when each one joins the game."
+box_inventory_title: Inside Our Set
+box_tiles_name: Playing Tiles (Yellow Backs)
+box_tiles_count: "Step 1 onward"
+box_tiles_desc: "136 standard tiles (3 numbered suits, 4 Winds, and 3 Dragons — 4 copies of each) with classic **yellow backs**, PLUS **extra all-red fives** tucked in separately. Keep the extra red fives in the box until Step 10!"
+box_tenbou_name: Scoring Sticks
+box_tenbou_count: "Keep in box until Step 9"
+box_tenbou_desc: "Slender dotted sticks used like chips to track points and place ready bets. Leave them neatly in their tray for Steps 1–8."
+box_dice_name: Two Dice
+box_dice_count: "From Step 6"
+box_dice_desc: "Rolled to assign seats and choose exactly where to open the tile wall before dealing."
+box_marker_name: Dark Red Rectangular Marker
+box_marker_count: "From Step 9"
+box_marker_desc: "A small **dark red (burgundy) rectangular** two-sided plate showing **East** on one side and **South** on the other to track which half of a match is underway."
+
+first_two_suits_heading: "Starting With Two Easy Suits (72 Tiles)"
+first_two_suits_p1: "Mahjong uses its own carved symbols rather than ordinary digits or letters — and the first two suits are effortless because you simply count what you see! Keep **only Circles (`1p–9p`) and Bamboo (`1s–9s`)** on the table (72 tiles total, using the 4 normal fives of each suit — leave the extra all-red fives, Characters, Dragons, and Winds in the box for now)."
+labels_note_title: Temporary Reading Labels
+labels_note_body: "During the early steps, small helper labels appear under the tiles so everyone can scan fast. From Step 6 onward, the labels disappear so the diagrams match your real tiles."
+
+pinzu_heading: "1. [[Pinzu]] — Circles"
+pinzu_p1: "**[[Pinzu]] (Circles)** is read by counting the round circles from 1 to 9. The 1 of Circles looks like a large flower coin, and 6 through 9 arrange their circles into tidy clusters you can spot at a glance."
+pinzu_row_title: Pinzu (Circles) 1 through 9
+
+souzu_heading: "2. [[Souzu]] — Bamboo"
+souzu_p1: "**[[Souzu]] (Bamboo)** shows green and red vertical bamboo sticks — count the sticks from 2 through 9. The **1 of Bamboo** is a famous exception: instead of one stick, it shows a proud little **Peacock** (a playful nod to the sparrow that gave *Mahjong* its name)!"
+souzu_row_title: Souzu (Bamboo) 1 through 9 — Spot the 1-Bamboo Peacock!
+
+ink_color_title: "Good to Know: Dark Green & Blue Ink Under Room Light"
+ink_color_body: "On our physical set, the **dark green** on Bamboo sticks and the **dark navy blue** on Circles are carved so deeply that they look almost black under warm indoor lamps. Always recognize tiles by their **shape** (round circles vs. tall bamboo sticks) — even if the green looks nearly black!"
+
+building_blocks_heading: "Melds & Pairs — The Building Blocks"
+building_blocks_intro: "Every winning Mahjong hand is made from two simple pieces: **[[Meld]]s (completed groups of 3 tiles)** and a **Pair (2 identical tiles)**. A [[Meld]] comes in two shapes:"
+
+sequence_title: "Meld Shape 1 — Sequence (3 in a Row)"
+sequence_caption: "Three consecutive numbers in the **same suit**, like `2-3-4` of Circles."
+bracket_sequence: Sequence (3 in a row)
+
+triplet_title: "Meld Shape 2 — Triplet (3 Identical Tiles)"
+triplet_caption: "Three completely identical tiles, like three `7`s of Bamboo."
+bracket_triplet: Triplet (3 identical)
+
+pair_title: "The Pair (2 Identical Tiles)"
+pair_caption: "Two matching tiles. Nearly every winning hand finishes with **one Pair**."
+bracket_pair: Pair (2 identical)
+
+no_wrap_title: Numbers Never Wrap Around
+no_wrap_body: "A Sequence only climbs from 1 up to 9 — `8-9-1` is **never** a legal Sequence. And all three tiles in a Sequence must belong to the exact same suit."
+
+waits_and_win_heading: "Waiting for Your Winning Tile ([[Tenpai]]) & Winning 4 + 1"
+waits_and_win_p1: "In Step 1, you hold **4 tiles** and try to win on a **5th tile** that completes **1 [[Meld]] (Sequence or Triplet) + 1 Pair**. As soon as your 4 tiles need just **one more tile** to win, you are in **[[Tenpai]] (one tile away — waiting)**. Look at the three main ways a 4-tile hand can wait:"
+
+wait_seq_title: "Wait Pattern 1 — Pair Done, Waiting to Finish a Sequence"
+wait_seq_caption: "You already have a Pair (`8-8p`) plus `4-5s`. **Either `3s` OR `6s`** finishes the Sequence and wins! (Waiting on two ends is the strongest kind of wait.)"
+bracket_wait_seq: Needs 3s or 6s!
+
+wait_pair_title: "Wait Pattern 2 — Sequence Done, Waiting to Finish a Pair"
+wait_pair_caption: "You already have a Sequence (`2-3-4p`) plus one lone `7s`. One more **`7s`** finishes your Pair and wins!"
+bracket_wait_pair: Needs 7s!
+
+wait_trip_title: "Wait Pattern 3 — Two Pairs, Waiting to Finish a Triplet"
+wait_trip_caption: "You hold **two Pairs** (`2-2p` and `6-6s`). **Either `2p` OR `6s`** turns one Pair into a Triplet while the other stays your Pair!"
+bracket_pair_a: Needs 2p...
+bracket_pair_b: ...or 6s!
+
+tsumo_ron_scene_title: "Two Ways to Win: [[Tsumo]] & [[Ron]]"
+tsumo_ron_scene_p1: "**[[Tsumo]] (winning on your own draw):** {player2} holds `2-3-4p` and one `7s`. On her turn she draws a face-down tile from the pile — it's the matching `7s`! She reveals all 5 tiles and calls **\"[[Tsumo]]!\"** (self-draw win)."
+tsumo_ron_scene_p2: "**[[Ron]] (winning on someone else's discard):** Suppose one turn earlier {grandpa} discards a `7s` he doesn't need. Even though it isn't {player2}'s turn, that `7s` completes her exact hand! She calls **\"[[Ron]]!\"** (win on a discard) and claims it to win right away."
+
+puzzles_title: Quick Exercises — Step 1
+puzzles_intro: "Try these six visual exercises together before starting the game (point to letters A–D for multiple-choice questions!)."
+p1_prompt: "Name these four tiles from left to right (suit and number):"
+p1_answer: "1 of Circles (`1p`), 1 of Bamboo / Peacock (`1s`), 6 of Circles (`6p`), 8 of Bamboo (`8s`)"
+p1_explanation: "Count the circles on `1p` and `6p`; the Peacock is always `1` of Bamboo (`1s`), and `8s` shows 8 bamboo sticks."
+p2_prompt: "{player2} holds `5-6p` and `3-3s`. Which choices below complete her 4 + 1 winning hand?"
+p2_answer: "**A (`4p`)** and **B (`7p`)**"
+p2_explanation: "She already has the Pair `3-3s`. Adding `4p` makes `4-5-6p`, and adding `7p` makes `5-6-7p`!"
+p3_prompt: "{player1} holds `3-4-5s` and one `2p`. Which single choice lets him call [[Tsumo]] (own draw) or [[Ron]] (discard)?"
+p3_answer: "**B (`2p`)**"
+p3_explanation: "His Sequence `3-4-5s` is finished — he just needs a second `2p` (Circles, not Bamboo!) to finish his Pair."
+p4_prompt: "{grandma} holds two Pairs: `4-4p` and `8-8s`. Which choices turn her hand into a winning Triplet + Pair?"
+p4_answer: "**A (`4p`)** and **C (`8s`)**"
+p4_explanation: "Either `4p` makes `4-4-4p` + `8-8s`, or `8s` makes `8-8-8s` + `4-4p`!"
+p5_prompt: "{player4} holds `6s`, `8s`, and `5-5p`. Which single tile fills the middle gap to complete his Sequence?"
+p5_answer: "**B (`7s`)**"
+p5_explanation: "`6-7-8s` forms a Sequence in Bamboo, paired with `5-5p`."
+p6_prompt: "{player1} holds `8-9-1p` and `4-4s`. Is this a legal 4 + 1 winning hand? Why or why not?"
+p6_answer: "No — not a legal win."
+p6_explanation: "He has a good Pair (`4-4s`), but `8-9-1p` is NOT a Sequence because numbers never wrap from 9 back to 1."
+
+first_turn_title: "Your First Turn in Two Clear Steps: Draw, Then Discard"
+first_turn_caption: "Step 1: draw 1 tile from the center and place it right beside your 4-tile hand (5 tiles briefly). Step 2: if you haven't won yet, place 1 unwanted tile face-up toward the center of the table."
+first_turn_labels:
+  step1Title: "Draw 1 tile next to your hand"
+  step2Title: "Discard 1 tile toward the center"
+  beforeLabel: "4 tiles + 1 newly drawn beside hand"
+  afterLabel: "Back to 4 tiles + 1 face-up discard"
+  drawLabel: "Draw 1"
+  discardLabel: "Discard 1"
+  pileLabel: "72 yellow-backed tiles"
+
+tg1_title: "Training Game 1: 4 + 1 Mini-Mahjong (Two Suits)"
+tg1_subtitle: Fast, lively 5-tile hands using only Circles and Bamboo (72 tiles).
+tg1_players: "2 to 4 players"
+tg1_goal: "Be the first to complete **1 [[Meld]] (Sequence or Triplet) + 1 Pair** (5 tiles total)."
+tg1_setup_1: "Put **only Circles (`1p–9p`) and Bamboo (`1s–9s`)** on the table — **72 tiles** (4 normal fives per suit; keep the extra red fives and other suits in the box)."
+tg1_setup_2: "Turn all 72 yellow-backed tiles face-down, mix them smoothly, and deal **4 tiles** to each player."
+tg1_setup_3: "**Play the first 2–3 rounds OPEN (face-up)!** Lay everyone's 4 tiles face-up on the table so everyone can spot Sequences, Pairs, and winning waits out loud together. Once it clicks, stand your tiles up closed!"
+tg1_setup_4: "Pick who starts. Turns always move **counter-clockwise** (to the player on your **right**)."
+tg1_rule_1: "On your turn, draw **1 yellow-backed tile** from the center pile (you briefly hold 5 tiles)."
+tg1_rule_2: "If your 5 tiles make **1 Meld + 1 Pair**, show them and call **\"[[Tsumo]]!\"** (win on your own draw)."
+tg1_rule_3: "Otherwise, place **1 unwanted tile face-up** in front of you as your discard so you return to 4 tiles."
+tg1_rule_4: "**[[Ron]] (win on a discard):** Whenever *any* player discards the exact 5th tile that finishes your 1 Meld + 1 Pair, call **\"[[Ron]]!\"** right away and win the round!"
+tg1_win_condition: "First player to show **1 Sequence or Triplet + 1 Pair** wins 1 point. Play 2–3 open practice rounds, then 4–6 closed rounds!"
+tg1_example_caption: "Example win by [[Ron]] (discard): `4-5-6p` (Sequence) + Pair of `8s` finished on someone else's `8s`."

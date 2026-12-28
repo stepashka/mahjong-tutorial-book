@@ -1,0 +1,36 @@
+{
+  "name": "riichi-mahjong-family-book",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Trilingual (EN/RU/FR) step-by-step Riichi Mahjong study book and printable tabletop companion pack",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate": "tsx src/validate/cli.ts",
+    "build:book": "tsx src/build/cli.ts --target book",
+    "build:compass": "tsx src/build/cli.ts --target compass",
+    "build:yaku": "tsx src/build/cli.ts --target yaku",
+    "build:answers": "tsx src/build/cli.ts --target answers",
+    "build:all": "tsx src/build/cli.ts --target all",
+    "build:html": "tsx src/build/preview-html.ts --lang en,ru,fr,de",
+    "build:review": "tsx src/build/cli.ts --target all --review",
+    "qa:visual": "tsx src/build/qa-visual.ts",
+    "build:3d": "tsx src/models3d/generate.ts"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "playwright-core": "^1.50.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

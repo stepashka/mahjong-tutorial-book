@@ -1,0 +1,97 @@
+title: "« Riichi ! » et les baguettes de points (Tenbou)"
+subtitle: "Sortir les baguettes de points et la plaquette rectangulaire Est / Sud, annoncer Riichi et payer de vrais points !"
+intro: "Il est temps d'ouvrir le compartiment des baguettes gardé au calme depuis l'Étape 1 ! Vous sortez maintenant les **[[Tenbou]] (baguettes de points)** et la **plaquette rectangulaire rouge bordeaux Est / Sud**, vous apprenez la célèbre annonce **« [[Riichi]] ! »** et vous commencez à compter de vrais points."
+
+tenbou_heading: "Sortir les baguettes de points ([[Tenbou]])"
+tenbou_p1: "Les fines baguettes pointillées de notre coffret s'appellent les **[[Tenbou]] (baguettes de points)** : elles fonctionnent comme des jetons de table, sans besoin de stylo en cours de jeu. Posez la **plaquette rectangulaire rouge bordeaux Est / Sud** côté **Est** à côté du premier donneur Est."
+tenbou_diagram_title: "Les quatre baguettes de points (Tenbou)"
+tenbou_diagram_caption: "Repère visuel rapide : 100 porte 8 petits points, 1 000 porte un point rouge vif (la baguette de Riichi !), 5 000 porte cinq points et 10 000 porte un grand motif central."
+
+starting_stacks_title: "Capital de départ par joueur"
+starting_stacks_headers:
+  - "Mode de jeu"
+  - "Total de départ"
+  - "Baguettes conseillées par joueur"
+starting_stacks_rows:
+  - ["4 joueurs (Yonma)", "25 000 pts", "1 × 10 000 · 2 × 5 000 · 4 × 1 000 · 10 × 100"]
+  - ["3 joueurs (Sanma)", "35 000 pts", "2 × 10 000 · 2 × 5 000 · 4 × 1 000 · 10 × 100"]
+
+riichi_heading: "Annoncer « [[Riichi]] ! » (+1 Han Yaku)"
+riichi_p1: "Chaque fois que vous arrivez en **[[Tenpai]] (à une tuile de gagner)** avec une **[[Main fermée]] (aucun [[Pon]] ni [[Chii]] appelé)** et qu'il vous reste au moins 1 000 points, vous pouvez déclarer **[[Riichi]] (mise « prêt à gagner »)** à votre tour !"
+riichi_steps:
+  - "**Dites « [[Riichi]] ! » à voix haute** et bien clairement pour que tout le monde entende."
+  - "**Tournez votre défausse de côté** (à 90 degrés) dans votre rangée de défausse pour marquer le tour de votre annonce."
+  - "**Posez une baguette de 1 000 points à point rouge** devant votre défausse (ou dans la fente Riichi de notre socle de boussole imprimé en 3D !). Le gagnant de la manche ramasse toutes les baguettes de 1 000 points posées sur la table."
+  - "**Votre main est désormais verrouillée :** Vous ne pouvez plus modifier les tuiles dans votre main. À chaque tour, vous piochez 1 tuile : si elle vous fait gagner, annoncez **« [[Tsumo]] ! »** ; sinon, défaussez aussitôt la tuile que vous venez de piocher !"
+  - "**La récompense :** Annoncer [[Riichi]] garantit immédiatement un **[[Yaku]] de 1 Han** (même une main sans aucune autre figure peut donc gagner !), et à l'Étape 11 cela débloquera aussi des tuiles bonus surprises."
+
+riichi_hand_title: "Une main [[Riichi]] toute propre"
+riichi_hand_caption: "Main fermée (`1-2-3m`, `4-5-6p`, `7-8-9s`, `8-8m`, `2-3p`). Annoncer [[Riichi]] avant de gagner sur `4p` donne Riichi (1 Han) + Pinfu (1 Han) = **2 Han** !"
+
+poker_riichi_title: "Parallèle jeux de cartes : mettre ses jetons au pot"
+poker_riichi_body: "Annoncer [[Riichi]] rappelle le fait de pousser une mise au pot au poker : vous risquez 1 000 points et prévenez toute la table que vous êtes à une tuile de gagner, en échange d'un +1 [[Han]] automatique."
+
+quick_scoring_heading: "Paiements rapides en points ([[Han]] et [[Mangan]])"
+quick_scoring_p1: "Additionnez les **[[Han]]** de tous vos [[Yaku]]. Chaque [[Han]] supplémentaire double à peu près le gain jusqu'au palier **[[Mangan]] (5 Han — 8 000 pts non-donneur / 12 000 pts donneur)** ! En **[[Ron]]**, le défausseur paie la *totalité* ; en **[[Tsumo]]**, tous les autres joueurs partagent le paiement — et Est (donneur) paie et gagne toujours environ 50 % de plus. *(Tout comme l'autrice, gardez toujours l'Aide-mémoire ouvert pour lire les chiffres directement sur le tableau !)*"
+
+score_4p_title: "Tableau rapide des points à 4 joueurs ([[Yonma]])"
+score_4p_caption: "Utilise la colonne standard à 30 Fu. Les règles optionnelles des [[Fu]] (minipoints) exacts se trouvent dans l'Aide-mémoire quand vous en aurez envie."
+score_headers:
+  - "Total Han / Palier"
+  - "Ron non-donneur"
+  - "Tsumo non-donneur (Autre / Est)"
+  - "Ron Est (donneur)"
+  - "Tsumo Est (chacun)"
+score_4p_rows:
+  - ["1 Han (standard)", "1 000", "300 / 500", "1 500", "500 chacun"]
+  - ["2 Han (Sept Paires · 25 Fu)", "1 600", "400 / 800", "2 400", "800 chacun"]
+  - ["2 Han (standard)", "2 000", "500 / 1 000", "2 900", "1 000 chacun"]
+  - ["3 Han (standard)", "3 900", "1 000 / 2 000", "5 800", "2 000 chacun"]
+  - ["4 Han (standard)", "7 700", "2 000 / 3 900", "11 600", "3 900 chacun"]
+  - ["Mangan (5 Han)", "8 000", "2 000 / 4 000", "12 000", "4 000 chacun"]
+  - ["Haneman (6–7 Han)", "12 000", "3 000 / 6 000", "18 000", "6 000 chacun"]
+  - ["Baiman (8–10 Han)", "16 000", "4 000 / 8 000", "24 000", "8 000 chacun"]
+  - ["Sanbaiman (11–12 Han)", "24 000", "6 000 / 12 000", "36 000", "12 000 chacun"]
+  - ["Yakuman (13+ Han)", "32 000", "8 000 / 16 000", "48 000", "16 000 chacun"]
+
+score_3p_title: "Tableau rapide des points à 3 joueurs ([[Sanma]])"
+score_3p_caption: "Mêmes montants par joueur — en Sanma à 3 joueurs, 2 adversaires paient en Tsumo (règle moderne standard)."
+score_3p_rows:
+  - ["1 Han (standard)", "1 000", "300 / 500", "1 500", "500 chacun (×2)"]
+  - ["2 Han (standard)", "2 000", "500 / 1 000", "2 900", "1 000 chacun (×2)"]
+  - ["3 Han (standard)", "3 900", "1 000 / 2 000", "5 800", "2 000 chacun (×2)"]
+  - ["4 Han (standard)", "7 700", "2 000 / 3 900", "11 600", "3 900 chacun (×2)"]
+  - ["Mangan (5 Han)", "8 000", "2 000 / 4 000", "12 000", "4 000 chacun (×2)"]
+  - ["Haneman (6–7 Han)", "12 000", "3 000 / 6 000", "18 000", "6 000 chacun (×2)"]
+  - ["Baiman (8–10 Han)", "16 000", "4 000 / 8 000", "24 000", "8 000 chacun (×2)"]
+  - ["Yakuman (13+ Han)", "32 000", "8 000 / 16 000", "48 000", "16 000 chacun (×2)"]
+
+puzzles_title: "Petits exercices — Étape 9"
+puzzles_intro: "Vérifiez les conditions du Riichi et les paiements de points avant de distribuer les baguettes."
+p1_prompt: "{player4} a appelé [[Pon]] sur le Dragon Rouge plus tôt et se trouve maintenant à une tuile de gagner ([[Tenpai]]). Peut-il déclarer **[[Riichi]]** ?"
+p1_answer: "Non — sa main est ouverte !"
+p1_explanation: "[[Riichi]] exige une **[[Main fermée]]** (aucun [[Pon]] ni [[Chii]] appelé). Il peut tout de même gagner normalement grâce au Yakuhai du Dragon Rouge."
+p2_prompt: "{player2} a gardé sa main entièrement fermée (`1-2-3m`, `4-5-6p`, `7-8-9s`, `5-5m`, `2-3p`) et attend `1p` ou `4p`. Peut-elle déclarer **[[Riichi]]** ?"
+p2_answer: "Oui ! Main fermée + en [[Tenpai]] = prête pour [[Riichi]] !"
+p2_explanation: "Elle annonce « Riichi ! », tourne sa défausse de côté et pose une baguette de 1 000 points à point rouge."
+p3_prompt: "Dans une partie à 4 joueurs, {player2} (non-donneuse) remporte une main **[[Mangan]] à 5 Han** par **[[Ron]]** sur la défausse d'{player1}. Combien de points {player1} doit-il lui verser ?"
+p3_answer: "**8 000 points** (payés en totalité par {player1})."
+p3_explanation: "Sur un [[Ron]] d'un non-donneur, le défausseur paie seul l'intégralité du Mangan de 8 000 points."
+p4_prompt: "En [[Sanma]] à 3 joueurs, {grandpa} est **Est (donneur)** et gagne un **[[Mangan]] à 5 Han** par **[[Tsumo]] (sa propre pioche)**. Combien chacun des deux autres joueurs paie-t-il ?"
+p4_answer: "**4 000 points chacun** (8 000 points au total)."
+p4_explanation: "Un Tsumo Mangan du donneur vaut 4 000 de chaque adversaire — avec 2 adversaires en [[Sanma]], chacun paie 4 000."
+p5_prompt: "Quelle baguette [[Tenbou]] posez-vous quand vous déclarez **[[Riichi]]**, et quel motif porte-t-elle ?"
+p5_answer: "La **baguette de 1 000 points** — celle qui porte un **unique point rouge** au centre !"
+p5_explanation: "La baguette au point rouge unique vaut 1 000 points et est célèbre comme « baguette de Riichi »."
+
+tg9_title: "Partie d'entraînement 9 : Première vraie manche d'Est ([[Tonpuusen]])"
+tg9_subtitle: "De vrais appels Riichi, les baguettes Tenbou et une manche d'Est complète à 3 ou 4 joueurs !"
+tg9_players: "3 joueurs (Sanma) ou 4 joueurs (Yonma)"
+tg9_goal: "Terminer une manche d'Est complète (**[[Tonpuusen]]** — chacun passe une fois donneur Est) avec le plus de points."
+tg9_setup_1: "Distribuez **25 000 pts** chacun à 4 joueurs (ou **35 000 pts** à 3 joueurs) en baguettes [[Tenbou]], et placez la plaquette rectangulaire **Est / Sud** côté **Est** à côté du premier donneur."
+tg9_setup_2: "Installez la boussole carrée (4J) ou triangulaire (3J), bâtissez les murs, lancez 2 dés et distribuez 13 tuiles chacun."
+tg9_rule_1: "Tout joueur en [[Tenpai]] main fermée peut annoncer **« [[Riichi]] ! »**, tourner sa défausse de côté et poser une baguette de 1 000 points à point rouge."
+tg9_rule_2: "Utilisez le tableau de l'Aide-mémoire pour payer le gagnant en baguettes [[Tenbou]] après chaque donne (plus toutes les baguettes Riichi de 1 000 points posées sur la table)."
+tg9_rule_3: "Si Est gagne, Est reste donneur ; sinon, faites tourner la boussole en sens antihoraire jusqu'à ce que tout le monde ait terminé son tour d'Est."
+tg9_win_condition: "Comptez vos baguettes [[Tenbou]] après le dernier tour d'Est : le plus haut score l'emporte !"
+tg9_example_caption: "Main fermée Riichi (1) + Pinfu (1) + Toutes Simples (1) = **3 Han** (3 900 pts non-donneur / 5 800 pts donneur) !"

@@ -1,0 +1,93 @@
+docTitle: "Tisch-Windkompass & Würfelhilfe"
+docSubtitle: "In die Tischmitte legen und die eigenen Abwürfe ordentlich entlang der eigenen Kante aufreihen."
+windNames:
+  east: "Ost"
+  south: "Süd"
+  west: "West"
+  north: "Nord"
+dealerBadge: "Ost"
+fourPlayer:
+  headerTitle: "Quadratischer 4-Personen-Windkompass (Yonma)"
+  headerBadge: "4 Personen · 136 Steine · 4 Mauern × 17 Stapel"
+  headerSubtitle: "Richte Ost auf den aktuellen Geber aus. Jede Mauer ist 17 Stapel breit (2 Steine hoch), und jede Kante zeigt zur jeweiligen Person für saubere 6er-Abwurfreihen."
+  compass:
+    centerTitle: "4-PERSONEN-\nWINDKOMPASS"
+    centerSubtitle: "Gegen den Uhrzeigersinn · 4 Mauern × 17 Stapel"
+    cutoutSubtitle: "Spielzüge, Würfelzählung & Geberwechsel: gegen den Uhrzeigersinn"
+    diceHint: "Mauerbruch mit 2 Würfeln (Ost = 1)"
+    startBadge: "Start"
+    discardEdgeHint: "Abwürfe in 6er-Reihen entlang dieser Kante"
+    seats:
+      east:
+        name: "OST"
+        role: "Geber (Selbst)"
+        positionHint: "Startzählung · Würfe 5, 9"
+      south:
+        name: "SÜD"
+        role: "Rechts von Ost"
+        positionHint: "Nächster Zug · Würfe 2, 6, 10"
+      west:
+        name: "WEST"
+        role: "Gegenüber von Ost"
+        positionHint: "Gegenüber · Würfe 3, 7, 11"
+      north:
+        name: "NORD"
+        role: "Links von Ost"
+        positionHint: "Vor Ost · Würfe 4, 8, 12"
+  setupStripTitle: "Vier Schritte zum Mauerbruch & Austeilen (4 Mauern × 17 Stapel)"
+  setupSteps:
+    - number: "1"
+      title: "Mit 2 Würfeln würfeln"
+      detail: "Ost würfelt mit beiden Würfeln und addiert die Augenzahlen (Summe 2–12)."
+    - number: "2"
+      title: "Mauer bestimmen"
+      detail: "Lies an der Würfelsumme auf dem quadratischen Kompass ab, welche 17er-Mauer geöffnet wird."
+    - number: "3"
+      title: "Von rechts abzählen"
+      detail: "Zähle an dieser Mauer so viele Stapel vom rechten Außenrand ab und öffne dort die Lücke."
+    - number: "4"
+      title: "Austeilen & Tote Mauer"
+      detail: "Lass 7 Stapel (14 Steine) rechts der Lücke als Tote Mauer liegen. Teile je 13 Steine aus (14 für Ost)."
+  rotationTitle: "Wer wird als Nächstes Ost?"
+  rotationCaption: "Wenn jemand anderes die Hand gewinnt, wandert Ost (Geber) einen Platz gegen den Uhrzeigersinn weiter zur Person rechts von Ost."
+
+threePlayer:
+  headerTitle: "Dreieckiger 3-Personen-Windkompass (Sanma)"
+  headerBadge: "3 Personen · 108 Steine · 3 Mauern × 18 Stapel"
+  headerSubtitle: "Jede Person baut eine 18-Stapel-Mauer (2 Steine hoch) und sitzt vor einer geraden Kante des Dreiecks für ordentliche Abwurfreihen."
+  compass:
+    centerTitle: "3-PERSONEN-\nSANMA-KOMPASS"
+    centerSubtitle: "Gegen den Uhrzeigersinn · 3 Mauern × 18 Stapel"
+    cutoutSubtitle: "Spielzüge, Würfelzählung & Geberwechsel: gegen den Uhrzeigersinn"
+    diceHint: "Mauerbruch mit 2 Würfeln (3 Plätze, Ost = 1)"
+    startBadge: "Start"
+    discardEdgeHint: "Abwürfe in 6er-Reihen entlang dieser Kante"
+    seats:
+      east:
+        name: "OST"
+        role: "Geber (Selbst)"
+        positionHint: "Startzählung · Würfe 4, 7, 10"
+      south:
+        name: "SÜD"
+        role: "Rechts von Ost"
+        positionHint: "Nächster Zug · Würfe 2, 5, 8, 11"
+      west:
+        name: "WEST"
+        role: "Links von Ost"
+        positionHint: "Vor Ost · Würfe 3, 6, 9, 12"
+  remindersTitle: "Vier wichtige Sanma-Regeln (3 Mauern × 18 Stapel)"
+  reminders:
+    - badge: "108 Steine"
+      title: "Zeichen 2–8 aussortieren"
+      detail: "Nimm 2m–8m vor dem Mischen heraus; baut 3 Mauern zu je 18 Stapeln. 1m und 9m bleiben im Spiel!"
+    - badge: "Kein Chii"
+      title: "Nur Pon & Kan"
+      detail: "Du darfst Pon oder Kan aus Abwürfen rufen, aber niemals Chii für Folgen."
+    - badge: "Bonus-Dora"
+      title: "Kita (Nordwind-Bonus)"
+      detail: "Ab Schritt 10 darfst du einen Nordwind offen beiseitelegen (+1 Dora) und einen Ersatzstein ziehen."
+    - badge: "35.000 Pkt."
+      title: "Höheres Startkapital"
+      detail: "Ab Schritt 9 starten alle mit 35.000 Punkten statt mit 25.000."
+  rotationTitle: "Geberwechsel im Sanma"
+  rotationCaption: "Nach dem Sieg eines Nicht-Gebers wandert Ost gegen den Uhrzeigersinn an den drei Seiten entlang (Ost → Süd → West → Ost)."

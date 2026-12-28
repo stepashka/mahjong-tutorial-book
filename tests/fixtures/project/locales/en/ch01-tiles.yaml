@@ -1,0 +1,63 @@
+title: Meet the tiles
+subtitle: Suits, honors and the red fives
+intro: "Lay out one of every tile face up. {player1} sorts the suits, {player2} finds the honors."
+h.manzu: Reading the faces
+grid.title: Memory cards
+grid.east.name: East wind
+grid.east.reading: 東 · ton
+grid.east.hint: The sun rises in the east; the dealer starts here.
+grid.white.name: White dragon
+grid.white.reading: 白 · haku
+grid.white.hint: An empty frame. Nothing painted, still a dragon.
+grid.bird.name: One of bamboo
+grid.bird.reading: 一索 · ii-sou
+grid.bird.hint: A bird stands in for the single stick.
+row.title: Characters 1 to 3 and the red five
+row.caption: The red five counts as a normal 5 and is worth one bonus Dora.
+row.redBadge: Dora
+hand.title: A complete hand
+hand.caption: Four groups and a pair.
+hand.sequence: Sequence
+hand.pair: Pair
+tip.title: Sort as you draw
+tip.body: Keep each suit together from left to right.
+wall.title: The dead wall
+wall.labels:
+  deadWall: Dead wall
+  doraIndicator: Dora indicator
+  replacement: Replacement draws
+  liveWall: Live wall
+  dora: Dora
+cycle.caption: The tile after the indicator is the Dora.
+cycle.labels:
+  numbersTitle: Numbers
+  windsTitle: Winds
+  dragonsTitle: Dragons
+  indicator: Indicator
+  dora: Dora
+  numbersWrap: 9 wraps to 1
+  east: E
+  south: S
+  west: W
+  north: N
+  white: White
+  green: Green
+  red: Red
+game.title: Tile hunt
+game.subtitle: A warm-up for two to four players
+game.players: 2–4
+game.goal: Be first to collect one triplet and one sequence.
+game.setup1: Shuffle all tiles face down.
+game.setup2: Each player takes 7 tiles.
+game.rule1: Draw one, discard one.
+game.rule2: Say what you discard out loud.
+game.win: you show a triplet and a sequence.
+game.example: A winning tile-hunt hand.
+puzzles.title: First look
+puzzles.intro: Answers are upside down at the bottom.
+puzzles.q1.prompt: Which tile is this?
+puzzles.q1.answer: Green dragon
+puzzles.q1.why: The green bamboo-like character is Hatsu.
+puzzles.q2.prompt: "{player4} needs one tile. Which one?"
+puzzles.q2.answer: 9s or 1z
+puzzles.q2.why: Either pair can become a triplet.

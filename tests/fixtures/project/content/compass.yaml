@@ -1,0 +1,18 @@
+id: table-compass
+version: 0.0.1-fixture
+languages: [en, ru, fr]
+pages:
+  4p:
+    faceSeats: false
+    setupSteps:
+      - { id: roll-dice, icon: dice }
+      - { id: pick-wall, icon: wall }
+      - { id: count-stacks, icon: count }
+      - { id: deal-dead-wall, icon: dead_wall, tiles: [3p] }
+  3p:
+    faceSeats: false
+    reminders:
+      - { id: remove-manzu, icon: tiles, tiles: [2m, 8m] }
+      - { id: no-chii, icon: no_chii }
+      - { id: kita, icon: kita, tiles: [4z] }
+      - { id: setup-note, icon: dice }

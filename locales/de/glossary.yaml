@@ -1,0 +1,217 @@
+entries:
+  - id: aka-dora
+    term: "Aka-Dora (Rote Fünf)"
+    reading: "赤ドラ"
+    shortMeaning: "Komplett rote 5 im Wert von +1 Bonus-Han"
+    definition: "Zusätzliche komplett rote Fünfer in unserer Box (eine pro Zahlenfarbe). In den Schritten 1–9 bleiben sie beiseite; ab Schritt 10 ersetzt du je eine normale 5 pro Farbe durch ihre Rote Fünf für +1 Bonus-Han pro Stück (zählt aber allein niemals als Yaku)."
+    introducedStep: 10
+  - id: chii
+    term: "Chii"
+    reading: "チー"
+    shortMeaning: "Abwurf der Person LINKS von dir für eine Folge rufen"
+    definition: "Den gerade abgelegten Stein der Person direkt links von dir nehmen, um eine dreistellige Folge zu vervollständigen. Kommt offen in deine rechte Ecke mit dem genommenen Stein quer ganz links. Öffnet deine Hand; im 3-Personen-Sanma nicht erlaubt."
+    introducedStep: 2
+  - id: dora
+    term: "Dora"
+    reading: "ドラ"
+    shortMeaning: "Bonusstein (+1 Han), angezeigt auf der Toten Mauer"
+    definition: "Der Stein unmittelbar nach dem offenen Dora-Anzeiger auf der Toten Mauer (mit Umbruch 9→1, Nord→Ost, Rot→Weiß). Bringt +1 Han pro Exemplar in einer Gewinnhand, ersetzt aber niemals ein Yaku."
+    introducedStep: 10
+  - id: honors
+    term: "Ehrensteine (Jihai)"
+    reading: "字牌"
+    shortMeaning: "Die 7 Steine ohne Zahlen (4 Winde & 3 Drachen)"
+    definition: "Winde und Drachen tragen keine Zahlen, weshalb sie niemals Folgen bilden können – sondern ausschließlich Paare und Drillinge."
+    introducedStep: 3
+  - id: meld
+    term: "Figur / Dreiergruppe (Meld)"
+    reading: "面子"
+    shortMeaning: "Vollständige Gruppe aus 3 Steinen (Folge oder Drilling)"
+    definition: "Entweder drei aufeinanderfolgende Zahlen derselben Farbe (Folge) oder drei identische Steine (Drilling). Eine normale Gewinnhand braucht 4 Figuren + 1 Paar."
+    introducedStep: 1
+  - id: fu
+    term: "Fu"
+    reading: "符"
+    shortMeaning: "Minipunkte für exakte Wertung bei 1–4 Han"
+    definition: "Kleine Strukturpunkte je nach Figuren, Paar und Art des Wartens (meist 30 oder 40 Fu, bzw. 25 Fu bei Sieben Paaren). Werden unterhalb von Mangan mit den Han kombiniert."
+    introducedStep: 9
+  - id: furiten
+    term: "Furiten"
+    reading: "振聴"
+    shortMeaning: "Heilige Abwurfregel – kein Sieg per Ron möglich"
+    definition: "Du darfst den Abwurf einer anderen Person nicht per Ron beanspruchen, wenn einer deiner Siegessteine bereits in deinem eigenen Abwurf liegt (oder du einen früheren Siegesstein hast verstreichen lassen). Ein Sieg per Tsumo bleibt immer erlaubt."
+    introducedStep: 11
+  - id: genbutsu
+    term: "Genbutsu"
+    reading: "現物"
+    shortMeaning: "Zu 100 % sicherer Stein gegen eine Riichi-Person"
+    definition: "Jeder Stein, der bereits im Abwurf einer Person im Riichi liegt (oder nach deren Riichi-Ansage abgeworfen wurde). Wegen Furiten kann sie darauf niemals Ron rufen."
+    introducedStep: 11
+  - id: closed-hand
+    term: "Geschlossene Hand (Menzen)"
+    reading: "門前"
+    shortMeaning: "Hand ohne offen gerufene Figuren"
+    definition: "Eine Hand, die ausschließlich durch eigene Züge aufgebaut wurde (ein verdecktes Kan hält die Hand geschlossen). Voraussetzung für Riichi, Pinfu, Sieben Paare und Menzen Tsumo."
+    introducedStep: 2
+  - id: han
+    term: "Han"
+    reading: "翻"
+    shortMeaning: "Haupt-Wertungseinheit (verdoppelt den Handwert)"
+    definition: "Wertungspunkte aus Yaku und Bonus-Dora. Jedes weitere Han verdoppelt den Punktwert deiner Hand grob bis zur Mangan-Grenze (5 Han) und darüber hinaus."
+    introducedStep: 7
+  - id: hanchan
+    term: "Hanchan"
+    reading: "半荘"
+    shortMeaning: "Standard-Vollpartie aus Ost-Runde + Süd-Runde"
+    definition: "Eine komplette Partie über eine volle Ost-Runde und eine volle Süd-Runde (mindestens 8 Hände zu viert, 6 zu dritt, zuzüglich Geber-Wiederholungen)."
+    introducedStep: 11
+  - id: honba
+    term: "Honba"
+    reading: "本場"
+    shortMeaning: "Wiederholungszähler (+300 Punkte)"
+    definition: "Ein 100-Punkte-Stäbchen, das der Geber bei jeder Geber-Wiederholung oder jedem Unentschieden ablegt. Jedes Honba bringt dem nächsten Sieger +300 Punkte bei Ron (oder +100 pro zahlender Person bei Tsumo)."
+    introducedStep: 11
+  - id: ippatsu
+    term: "Ippatsu"
+    reading: "一発"
+    shortMeaning: "+1 Han bei Sieg innerhalb einer Runde nach Riichi"
+    definition: "Ein 1-Han-Bonus-Yaku, wenn du Riichi ansagst und vor deinem allerersten nächsten Zug gewinnst – vorausgesetzt, niemand ruft zwischendurch Pon, Chii, Kan oder Kita."
+    introducedStep: 11
+  - id: kan
+    term: "Kan"
+    reading: "カン"
+    shortMeaning: "Figur aus vier identischen Steinen"
+    definition: "Ansagen aller vier Exemplare eines Steins (verdeckt, offen oder zu einem offenen Pon ergänzt). Du ziehst sofort einen Ersatzstein aus der Toten Mauer und deckst einen neuen Kan-Dora-Anzeiger auf."
+    introducedStep: 11
+  - id: kita
+    term: "Kita (Nordwind-Bonus)"
+    reading: "抜きドラ"
+    shortMeaning: "Nordwind im Sanma für +1 Dora beiseitelegen"
+    definition: "Im 3-Personen-Sanma legst du in deinem Zug einen Nordwind offen neben deine Hand für +1 Bonus-Dora und ziehst einen Ersatzstein aus der Toten Mauer. Deine Hand bleibt geschlossen."
+    introducedStep: 10
+  - id: mangan
+    term: "Mangan"
+    reading: "満貫"
+    shortMeaning: "Erste große Limit-Auszahlung (8.000 / 12.000 Pkt.)"
+    definition: "Erreicht ab 5 Han (oder 4 Han mit 40+ Fu). Bringt 8.000 Punkte für Nicht-Geber und 12.000 Punkte für den Geber (Ost)."
+    introducedStep: 9
+  - id: manzu
+    term: "Manzu (Zeichen)"
+    reading: "萬子"
+    shortMeaning: "Zahlenfarbe mit chinesischen Ziffern 1–9 über 萬"
+    definition: "Eine der drei Zahlenfarben, erkennbar an der schwarzen chinesischen Zahl oben (inklusive formellem Bankier-Zeichen 伍 für 5) und dem roten Zeichen 萬 darunter."
+    introducedStep: 5
+  - id: simples
+    term: "Mittelsteine (Chunchanpai)"
+    reading: "中張牌"
+    shortMeaning: "Mittlere Zahlensteine von 2 bis 8"
+    definition: "Alle Zahlensteine von 2 bis 8 in Kreise, Bambus und Zeichen – ohne Randsteine (1 und 9) und ohne Ehrensteine (Winde und Drachen). Voraussetzung für Tanyao (Nur Mittelsteine)."
+    introducedStep: 2
+  - id: open-hand
+    term: "Offene Hand"
+    reading: "副露"
+    shortMeaning: "Hand mit mindestens einem gerufenen Pon, Chii oder offenen Kan"
+    definition: "Eine Hand, bei der du einen fremden Abwurf gerufen und die Figur offen in deine rechte Ecke gelegt hast. Schneller fertig, schließt aber rein geschlossene Yaku wie Riichi und Pinfu aus."
+    introducedStep: 2
+  - id: pinzu
+    term: "Pinzu (Kreise)"
+    reading: "筒子"
+    shortMeaning: "Zahlenfarbe mit 1 bis 9 runden Kreisen"
+    definition: "Eine der drei Zahlenfarben – einfach die runden Münzen beziehungsweise Kreise von 1 bis 9 abzählen."
+    introducedStep: 1
+  - id: pon
+    term: "Pon"
+    reading: "ポン"
+    shortMeaning: "Abwurf BELIEBIGER Personen für einen Drilling rufen"
+    definition: "Einen gerade abgeworfenen Stein von einer beliebigen Person beanspruchen, um einen Drilling aus drei gleichen Steinen zu vollenden. Kommt in deine rechte Ecke mit einem quer gedrehten Stein in Richtung der abwerfenden Person."
+    introducedStep: 3
+  - id: terminals
+    term: "Randsteine (Routouhai)"
+    reading: "老頭牌"
+    shortMeaning: "Die 1er und 9er an den Enden der drei Zahlenfarben"
+    definition: "Die Steine 1 und 9 von Kreise, Bambus und Zeichen. Anders als Mittelsteine (2–8) stehen Randsteine an den Enden jeder Farbe und können über den Rand keine Folge bilden."
+    introducedStep: 2
+  - id: renchan
+    term: "Renchan"
+    reading: "連荘"
+    shortMeaning: "Geber bleibt für eine weitere Hand Ost"
+    definition: "Geschieht, wenn der Geber (Ost) gewinnt oder bei einem Unentschieden im Tenpai steht. Ost bleibt Geber und legt ein Honba-Wiederholungsstäbchen dazu."
+    introducedStep: 11
+  - id: riichi
+    term: "Riichi"
+    reading: "立直"
+    shortMeaning: "Fertig-Einsatz mit geschlossener Hand (+1 Han Yaku)"
+    definition: "Ansage, dass deiner geschlossenen Hand genau ein Stein zum Sieg fehlt (Tenpai), mit quer gelegtem Abwurf und einem 1.000-Punkte-Stäbchen. Friert die Hand ein, sichert +1 Han und schaltet Ura-Dora sowie Ippatsu frei."
+    introducedStep: 9
+  - id: ron
+    term: "Ron"
+    reading: "ロン"
+    shortMeaning: "Sieg durch den Abwurf einer anderen Person"
+    definition: "„Ron!“ rufen, wenn jemand anderes genau den letzten Stein abwirft, der deine Gewinnhand vollendet. Diese Person zahlt die gesamte Punktsumme."
+    introducedStep: 1
+  - id: ryuukyoku
+    term: "Ryuukyoku (Unentschieden)"
+    reading: "流局"
+    shortMeaning: "Runde endet, wenn die lebende Mauer leer ist"
+    definition: "Wenn der letzte spielbare Stein gezogen wurde und niemand gewonnen hat, zeigen alle an, ob sie im Tenpai stehen; wer nicht im Tenpai ist, zahlt eine kleine gemeinsame Ausgleichssumme an die Tenpai-Hände."
+    introducedStep: 11
+  - id: sanma
+    term: "Sanma"
+    reading: "三麻"
+    shortMeaning: "Offizielles japanisches 3-Personen-Riichi-Mahjong"
+    definition: "Flotte 3-Personen-Variante mit 108 Steinen (2m–8m aussortiert, 3 Mauern × 18 Stapel), Dreieckskompass, ohne Nordplatz, ohne Chii, 35.000 Startpunkten und Kita-Nordwind-Bonus."
+    introducedStep: 8
+  - id: souzu
+    term: "Souzu (Bambus)"
+    reading: "索子"
+    shortMeaning: "Zahlenfarbe mit Pfau (1) und 2–9 Bambusstäben"
+    definition: "Eine der drei Zahlenfarben. Zähle die Bambusstäbe für 2–9; die 1 von Bambus zeigt einen stolzen kleinen Pfau."
+    introducedStep: 1
+  - id: tenbou
+    term: "Tenbou (Punktestäbchen)"
+    reading: "点棒"
+    shortMeaning: "Gepunktete Punktestäbchen (10.000 / 5.000 / 1.000 / 100)"
+    definition: "Schlanke elfenbeinfarbene Stäbchen, die wie Spielchips Punkte zählen, 1.000-Punkte-Riichi-Einsätze markieren und 100-Punkte-Honba-Wiederholungen anzeigen."
+    introducedStep: 9
+  - id: tenpai
+    term: "Tenpai (Warten)"
+    reading: "聴牌"
+    shortMeaning: "Fertige Hand – nur noch ein Stein bis zum Sieg"
+    definition: "Deine Hand ist bis auf einen einzigen letzten Stein komplett geformt. Jeder Stein, der sie vollendet, ist dein Warten."
+    introducedStep: 1
+  - id: tonpuusen
+    term: "Tonpuusen (Ost-Runde)"
+    reading: "東風戦"
+    shortMeaning: "Kurze Halbpartie über genau eine Ost-Runde"
+    definition: "Eine knackige Partie, in der jede Person genau einmal als Geber (Ost) an der Reihe ist (4 Hände zu viert, 3 zu dritt, plus Wiederholungen)."
+    introducedStep: 9
+  - id: dead-wall
+    term: "Tote Mauer (Wanpai)"
+    reading: "王牌"
+    shortMeaning: "Die 14 reservierten Steine am Ende der Mauer"
+    definition: "Sieben zweistöckige Stapel (14 Steine), die von normalen Zügen unberührt bleiben. Hier liegen die Dora-Anzeiger, darunter die Ura-Dora sowie 4 Ersatzsteine für Kan und Kita."
+    introducedStep: 6
+  - id: tsumo
+    term: "Tsumo"
+    reading: "ツモ"
+    shortMeaning: "Sieg durch eigenen Zug aus der Mauer"
+    definition: "„Tsumo!“ rufen, wenn der selbst gezogene Stein aus der Mauer deine Gewinnhand vollendet. Alle anderen Mitspielenden teilen sich die Auszahlung."
+    introducedStep: 1
+  - id: ura-dora
+    term: "Ura-Dora"
+    reading: "裏ドラ"
+    shortMeaning: "Geheime Bonus-Dora unter dem Anzeiger bei Riichi-Siegen"
+    definition: "Immer wenn du nach einer Riichi-Ansage gewinnst, deckst du den Stein direkt unter dem Dora-Anzeiger auf der Toten Mauer für einen überraschenden Extra-Dora-Bonus auf."
+    introducedStep: 11
+  - id: yaku
+    term: "Yaku"
+    reading: "役"
+    shortMeaning: "Erforderliches Gewinnmuster einer Hand"
+    definition: "Ein anerkanntes Muster oder eine Siegbedingung (wie Tanyao Nur Mittelsteine, Yakuhai Drachen-/Wind-Drilling oder Riichi), das jede echte Riichi-Gewinnhand braucht."
+    introducedStep: 2
+  - id: yonma
+    term: "Yonma"
+    reading: "四麻"
+    shortMeaning: "Klassisches 4-Personen-Riichi-Mahjong"
+    definition: "Standard-Riichi-Mahjong für 4 Personen mit allen 136 Steinen (4 Mauern × 17 Stapel), quadratischem Windkompass, vier Plätzen (Ost, Süd, West, Nord) und 25.000 Startpunkten."
+    introducedStep: 6
