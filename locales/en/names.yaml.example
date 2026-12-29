@@ -1,6 +1,7 @@
 # Example names file - copy to names.yaml and customize
-player1: Alice
-player2: Bob
+# Tip: player1 & player4 use he/him pronouns in examples; player2 & player3 use she/her.
+player1: Bob
+player2: Alice
 player3: Carol
 player4: Dave
 grandma: Grandma

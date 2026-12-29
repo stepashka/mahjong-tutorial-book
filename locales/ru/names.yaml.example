@@ -1,16 +1,17 @@
 # Пример файла с именами - скопируйте в names.yaml и измените
-player1: Алиса
-player1_gen: Алисы
-player1_dat: Алисе
-player1_acc: Алису
-player1_ins: Алисой
-player1_prep: Алисе
-player2: Боб
-player2_gen: Боба
-player2_dat: Бобу
-player2_acc: Боба
-player2_ins: Бобом
-player2_prep: Бобе
+# Подсказка: для player1 и player4 используется мужской род; для player2 и player3 — женский.
+player1: Боб
+player1_gen: Боба
+player1_dat: Бобу
+player1_acc: Боба
+player1_ins: Бобом
+player1_prep: Бобе
+player2: Алиса
+player2_gen: Алисы
+player2_dat: Алисе
+player2_acc: Алису
+player2_ins: Алисой
+player2_prep: Алисе
 player3: Кэрол
 player3_gen: Кэрол
 player3_dat: Кэрол

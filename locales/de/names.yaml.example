@@ -1,6 +1,7 @@
-# Example names file - copy to names.yaml and customize
-player1: Alice
-player2: Bob
+# Beispiel-Namensdatei - nach names.yaml kopieren und anpassen
+# Hinweis: player1 & player4 nutzen männliche Pronomen; player2 & player3 weibliche.
+player1: Bob
+player2: Alice
 player3: Carol
 player4: Dave
 grandma: Oma

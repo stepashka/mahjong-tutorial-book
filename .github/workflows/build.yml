@@ -1,44 +1,141 @@
-name: Build PDFs
+name: Build & Release
 
 on:
   push:
     branches: [ main ]
+    tags: [ 'v*' ]
   pull_request:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      lang:
+        description: Language to build
+        type: choice
+        default: all
+        options: [ all, en, ru, de, fr ]
+      target:
+        description: Build target
+        type: choice
+        default: all
+        options: [ all, book, compass, cutout, yaku, answers ]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
 
 jobs:
-  build:
+  check:
+    name: Typecheck, validate & test
     runs-on: ubuntu-latest
-    
     steps:
-    - uses: actions/checkout@v4
-    
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '20'
-        
-    - name: Install dependencies
-      run: npm ci
-      
-    - name: Create example names files
-      run: |
-        for lang in en ru de fr; do
-          if [ ! -f "locales/$lang/names.yaml" ]; then
-            cp "locales/$lang/names.yaml.example" "locales/$lang/names.yaml"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Create sample names files
+        run: |
+          for lang in en ru de fr; do
+            if [ ! -f "locales/$lang/names.yaml" ]; then
+              cp "locales/$lang/names.yaml.example" "locales/$lang/names.yaml"
+            fi
+          done
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Validate content & locale parity
+        run: npm run validate
+
+      - name: Run tests (incl. 3D model manifold checks)
+        run: npm test
+
+  build-pdfs:
+    name: Build PDFs (${{ matrix.lang }})
+    needs: check
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ en, ru, de, fr ]
+    steps:
+      - name: Skip unselected language on manual run
+        if: github.event_name == 'workflow_dispatch' && inputs.lang != 'all' && inputs.lang != matrix.lang
+        run: echo "Skipping ${{ matrix.lang }} (requested ${{ inputs.lang }})"
+
+      - uses: actions/checkout@v4
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+
+      - uses: actions/setup-node@v4
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+        with:
+          node-version: '22'
+          cache: npm
+
+      - uses: browser-actions/setup-chrome@v1
+        id: setup-chrome
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+
+      - name: Install dependencies
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+        run: npm ci
+
+      - name: Create sample names file
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+        env:
+          BUILD_LANG: ${{ matrix.lang }}
+        run: |
+          if [ ! -f "locales/$BUILD_LANG/names.yaml" ]; then
+            cp "locales/$BUILD_LANG/names.yaml.example" "locales/$BUILD_LANG/names.yaml"
           fi
-        done
-    
-    - name: Run tests
-      run: npm test
-      
-    - name: Build PDFs
-      run: npm run build
-      
-    - name: Upload artifacts
-      uses: actions/upload-artifact@v4
-      with:
-        name: pdfs
-        path: dist/*.pdf
-        retention-days: 30
+
+      - name: Render PDFs (book, 2D compass, 1:1 cutouts, cheat sheet, answer key)
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+        env:
+          BUILD_LANG: ${{ matrix.lang }}
+          BUILD_TARGET: ${{ inputs.target || 'all' }}
+          CHROME_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
+        run: npx tsx src/build/cli.ts --target "$BUILD_TARGET" --lang "$BUILD_LANG"
+
+      - name: Upload PDFs (${{ matrix.lang }})
+        if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
+        uses: actions/upload-artifact@v4
+        with:
+          name: mahjong-pdfs-${{ matrix.lang }}
+          path: dist/*.pdf
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: Publish GitHub Release
+    needs: build-pdfs
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all built PDFs
+        uses: actions/download-artifact@v4
+        with:
+          pattern: mahjong-pdfs-*
+          path: release-assets
+          merge-multiple: true
+
+      - name: Bundle 3D printable models
+        run: cp models/3d/*.stl models/3d/*.scad models/3d/*.3mf release-assets/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release-assets/*

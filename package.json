@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Trilingual (EN/RU/FR) step-by-step Riichi Mahjong study book and printable tabletop companion pack",
+  "description": "Quadrilingual (EN/RU/FR/DE) step-by-step Riichi Mahjong study book and printable tabletop companion pack",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -11,6 +11,7 @@
     "validate": "tsx src/validate/cli.ts",
     "build:book": "tsx src/build/cli.ts --target book",
     "build:compass": "tsx src/build/cli.ts --target compass",
+    "build:cutout": "tsx src/build/cli.ts --target cutout",
     "build:yaku": "tsx src/build/cli.ts --target yaku",
     "build:answers": "tsx src/build/cli.ts --target answers",
     "build:all": "tsx src/build/cli.ts --target all",
