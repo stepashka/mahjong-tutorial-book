@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "description": "Quadrilingual (EN/RU/FR/DE) step-by-step Riichi Mahjong study book and printable tabletop companion pack",
   "scripts": {
     "typecheck": "tsc --noEmit",
@@ -21,17 +24,18 @@
     "build:3d": "tsx src/models3d/generate.ts"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0",
-    "zod": "^3.24.2"
+    "js-yaml": "^5.6.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
-    "@types/node": "^22.10.0",
+    "@types/node": "^24.19.5",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "^4.10.38",
+    "pdfjs-dist": "^6.5.438",
     "playwright-core": "^1.50.0",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.3",
-    "vitest": "^3.0.5"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }

@@ -31,11 +31,11 @@ jobs:
     name: Typecheck, validate & test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
           cache: npm
 
       - name: Install dependencies
@@ -71,16 +71,16 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && inputs.lang != 'all' && inputs.lang != matrix.lang
         run: echo "Skipping ${{ matrix.lang }} (requested ${{ inputs.lang }})"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
         with:
-          node-version: '22'
+          node-version: '24'
           cache: npm
 
-      - uses: browser-actions/setup-chrome@v1
+      - uses: browser-actions/setup-chrome@v2
         id: setup-chrome
         if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
 
@@ -107,7 +107,7 @@ jobs:
 
       - name: Upload PDFs (${{ matrix.lang }})
         if: github.event_name != 'workflow_dispatch' || inputs.lang == 'all' || inputs.lang == matrix.lang
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: mahjong-pdfs-${{ matrix.lang }}
           path: dist/*.pdf
@@ -122,10 +122,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download all built PDFs
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: mahjong-pdfs-*
           path: release-assets
@@ -135,7 +135,7 @@ jobs:
         run: cp models/3d/*.stl models/3d/*.scad models/3d/*.3mf release-assets/
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: true
           files: release-assets/*

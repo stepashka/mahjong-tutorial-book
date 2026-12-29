@@ -30,21 +30,23 @@ export function loadPdfjs(): Promise<PdfjsModule> {
 async function openPdf(pdfPath: string) {
   const pdfjs = await loadPdfjs();
   const data = new Uint8Array(readFileSync(pdfPath));
-  return pdfjs.getDocument({ data, disableFontFace: true, isEvalSupported: false, useSystemFonts: false, verbosity: 0 }).promise;
+  const task = pdfjs.getDocument({ data, disableFontFace: true, useSystemFonts: false, verbosity: 0 });
+  const doc = await task.promise;
+  return { task, doc };
 }
 
 export async function getPdfPageCount(pdfPath: string): Promise<number> {
-  const doc = await openPdf(pdfPath);
+  const { task, doc } = await openPdf(pdfPath);
   try {
     return doc.numPages;
   } finally {
-    await doc.destroy();
+    await task.destroy();
   }
 }
 
 /** Concatenated text of every page (index 0 = page 1). Items are joined without separators. */
 export async function extractPdfPageTexts(pdfPath: string): Promise<string[]> {
-  const doc = await openPdf(pdfPath);
+  const { task, doc } = await openPdf(pdfPath);
   try {
     const out: string[] = [];
     for (let i = 1; i <= doc.numPages; i++) {
@@ -55,7 +57,7 @@ export async function extractPdfPageTexts(pdfPath: string): Promise<string[]> {
     }
     return out;
   } finally {
-    await doc.destroy();
+    await task.destroy();
   }
 }
 

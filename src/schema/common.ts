@@ -40,9 +40,9 @@ export const HexColorSchema = z.string().regex(/^#[0-9A-Fa-f]{3}(?:[0-9A-Fa-f]{3
 /** Formats a ZodError as readable, path-prefixed lines. */
 export function formatZodError(error: z.ZodError, source?: string): string {
   const lines = error.issues.map((issue) => {
-    const path = issue.path.length > 0 ? issue.path.map((p) => (typeof p === 'number' ? `[${p}]` : `.${p}`)).join('').replace(/^\./, '') : '(root)';
+    const path = issue.path.length > 0 ? issue.path.map((p) => (typeof p === 'number' ? `[${p}]` : `.${String(p)}`)).join('').replace(/^\./, '') : '(root)';
     let message = issue.message;
-    if (issue.code === z.ZodIssueCode.invalid_union_discriminator) {
+    if (issue.code === 'invalid_union' && 'discriminator' in issue && 'options' in issue && Array.isArray(issue.options)) {
       message = `unknown block type; expected one of ${issue.options.map((o) => `"${String(o)}"`).join(', ')}`;
     }
     return `  • ${path}: ${message}`;

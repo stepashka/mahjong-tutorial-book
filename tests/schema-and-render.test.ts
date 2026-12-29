@@ -161,7 +161,7 @@ describe('schemas', () => {
     } catch (err) {
       expect(err).toBeInstanceOf(SchemaValidationError);
       expect((err as Error).message).toContain('Invalid locales/en/names.yaml:');
-      expect((err as Error).message).toContain('• player2: Required');
+      expect((err as Error).message).toContain('• player2: Invalid input: expected string, received undefined');
     }
   });
 });

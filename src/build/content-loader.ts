@@ -5,7 +5,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import type { z } from 'zod';
 import { type LocalizedChapter, type InterpolateOptions, type YakuRenderData, interpolate } from '../render/index.js';
 import {
