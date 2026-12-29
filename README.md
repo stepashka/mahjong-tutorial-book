@@ -41,7 +41,7 @@ cp locales/fr/names.yaml.example locales/fr/names.yaml
 
 ## Building Locally
 
-Requires **Node.js 22.13+** (24 LTS recommended) and **Google Chrome** (or set `CHROME_PATH` to any Chromium-based browser).
+Requires **Node.js 22.13+** (26 LTS recommended) and **Google Chrome** (or set `CHROME_PATH` to any Chromium-based browser).
 
 ```bash
 npm ci
